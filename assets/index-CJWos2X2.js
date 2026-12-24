@@ -1,4 +1,4 @@
-(function(){const i=document.createElement("link").relList;if(i&&i.supports&&i.supports("modulepreload"))return;for(const f of document.querySelectorAll('link[rel="modulepreload"]'))l(f);new MutationObserver(f=>{for(const h of f)if(h.type==="childList")for(const y of h.addedNodes)y.tagName==="LINK"&&y.rel==="modulepreload"&&l(y)}).observe(document,{childList:!0,subtree:!0});function u(f){const h={};return f.integrity&&(h.integrity=f.integrity),f.referrerPolicy&&(h.referrerPolicy=f.referrerPolicy),f.crossOrigin==="use-credentials"?h.credentials="include":f.crossOrigin==="anonymous"?h.credentials="omit":h.credentials="same-origin",h}function l(f){if(f.ep)return;f.ep=!0;const h=u(f);fetch(f.href,h)}})();var W2={exports:{}},$o={};/**
+(function(){const i=document.createElement("link").relList;if(i&&i.supports&&i.supports("modulepreload"))return;for(const s of document.querySelectorAll('link[rel="modulepreload"]'))l(s);new MutationObserver(s=>{for(const m of s)if(m.type==="childList")for(const y of m.addedNodes)y.tagName==="LINK"&&y.rel==="modulepreload"&&l(y)}).observe(document,{childList:!0,subtree:!0});function u(s){const m={};return s.integrity&&(m.integrity=s.integrity),s.referrerPolicy&&(m.referrerPolicy=s.referrerPolicy),s.crossOrigin==="use-credentials"?m.credentials="include":s.crossOrigin==="anonymous"?m.credentials="omit":m.credentials="same-origin",m}function l(s){if(s.ep)return;s.ep=!0;const m=u(s);fetch(s.href,m)}})();var $2={exports:{}},Wo={};/**
  * @license React
  * react-jsx-runtime.production.js
  *
@@ -6,7 +6,7 @@
  *
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
- */var Cf;function ky(){if(Cf)return $o;Cf=1;var r=Symbol.for("react.transitional.element"),i=Symbol.for("react.fragment");function u(l,f,h){var y=null;if(h!==void 0&&(y=""+h),f.key!==void 0&&(y=""+f.key),"key"in f){h={};for(var d in f)d!=="key"&&(h[d]=f[d])}else h=f;return f=h.ref,{$$typeof:r,type:l,key:y,ref:f!==void 0?f:null,props:h}}return $o.Fragment=i,$o.jsx=u,$o.jsxs=u,$o}var Mf;function Jy(){return Mf||(Mf=1,W2.exports=ky()),W2.exports}var s=Jy(),I2={exports:{}},an={};/**
+ */var js;function Fy(){if(js)return Wo;js=1;var r=Symbol.for("react.transitional.element"),i=Symbol.for("react.fragment");function u(l,s,m){var y=null;if(m!==void 0&&(y=""+m),s.key!==void 0&&(y=""+s.key),"key"in s){m={};for(var d in s)d!=="key"&&(m[d]=s[d])}else m=s;return s=m.ref,{$$typeof:r,type:l,key:y,ref:s!==void 0?s:null,props:m}}return Wo.Fragment=i,Wo.jsx=u,Wo.jsxs=u,Wo}var Ms;function Jy(){return Ms||(Ms=1,$2.exports=Fy()),$2.exports}var f=Jy(),I2={exports:{}},an={};/**
  * @license React
  * react.production.js
  *
@@ -14,7 +14,7 @@
  *
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
- */var zf;function $y(){if(zf)return an;zf=1;var r=Symbol.for("react.transitional.element"),i=Symbol.for("react.portal"),u=Symbol.for("react.fragment"),l=Symbol.for("react.strict_mode"),f=Symbol.for("react.profiler"),h=Symbol.for("react.consumer"),y=Symbol.for("react.context"),d=Symbol.for("react.forward_ref"),q=Symbol.for("react.suspense"),X=Symbol.for("react.memo"),E=Symbol.for("react.lazy"),v=Symbol.for("react.activity"),T=Symbol.iterator;function C(m){return m===null||typeof m!="object"?null:(m=T&&m[T]||m["@@iterator"],typeof m=="function"?m:null)}var D={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},B=Object.assign,$={};function en(m,N,L){this.props=m,this.context=N,this.refs=$,this.updater=L||D}en.prototype.isReactComponent={},en.prototype.setState=function(m,N){if(typeof m!="object"&&typeof m!="function"&&m!=null)throw Error("takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,m,N,"setState")},en.prototype.forceUpdate=function(m){this.updater.enqueueForceUpdate(this,m,"forceUpdate")};function Q(){}Q.prototype=en.prototype;function tn(m,N,L){this.props=m,this.context=N,this.refs=$,this.updater=L||D}var un=tn.prototype=new Q;un.constructor=tn,B(un,en.prototype),un.isPureReactComponent=!0;var on=Array.isArray;function Y(){}var V={H:null,A:null,T:null,S:null},U=Object.prototype.hasOwnProperty;function vn(m,N,L){var K=L.ref;return{$$typeof:r,type:m,key:N,ref:K!==void 0?K:null,props:L}}function ye(m,N){return vn(m.type,N,m.props)}function gn(m){return typeof m=="object"&&m!==null&&m.$$typeof===r}function zn(m){var N={"=":"=0",":":"=2"};return"$"+m.replace(/[=:]/g,function(L){return N[L]})}var oe=/\/+/g;function ae(m,N){return typeof m=="object"&&m!==null&&m.key!=null?zn(""+m.key):N.toString(36)}function Pn(m){switch(m.status){case"fulfilled":return m.value;case"rejected":throw m.reason;default:switch(typeof m.status=="string"?m.then(Y,Y):(m.status="pending",m.then(function(N){m.status==="pending"&&(m.status="fulfilled",m.value=N)},function(N){m.status==="pending"&&(m.status="rejected",m.reason=N)})),m.status){case"fulfilled":return m.value;case"rejected":throw m.reason}}throw m}function M(m,N,L,K,G){var J=typeof m;(J==="undefined"||J==="boolean")&&(m=null);var rn=!1;if(m===null)rn=!0;else switch(J){case"bigint":case"string":case"number":rn=!0;break;case"object":switch(m.$$typeof){case r:case i:rn=!0;break;case E:return rn=m._init,M(rn(m._payload),N,L,K,G)}}if(rn)return G=G(m),rn=K===""?"."+ae(m,0):K,on(G)?(L="",rn!=null&&(L=rn.replace(oe,"$&/")+"/"),M(G,N,L,"",function(to){return to})):G!=null&&(gn(G)&&(G=ye(G,L+(G.key==null||m&&m.key===G.key?"":(""+G.key).replace(oe,"$&/")+"/")+rn)),N.push(G)),1;rn=0;var mn=K===""?".":K+":";if(on(m))for(var Tn=0;Tn<m.length;Tn++)K=m[Tn],J=mn+ae(K,Tn),rn+=M(K,N,L,J,G);else if(Tn=C(m),typeof Tn=="function")for(m=Tn.call(m),Tn=0;!(K=m.next()).done;)K=K.value,J=mn+ae(K,Tn++),rn+=M(K,N,L,J,G);else if(J==="object"){if(typeof m.then=="function")return M(Pn(m),N,L,K,G);throw N=String(m),Error("Objects are not valid as a React child (found: "+(N==="[object Object]"?"object with keys {"+Object.keys(m).join(", ")+"}":N)+"). If you meant to render a collection of children, use an array instead.")}return rn}function H(m,N,L){if(m==null)return m;var K=[],G=0;return M(m,K,"","",function(J){return N.call(L,J,G++)}),K}function F(m){if(m._status===-1){var N=m._result;N=N(),N.then(function(L){(m._status===0||m._status===-1)&&(m._status=1,m._result=L)},function(L){(m._status===0||m._status===-1)&&(m._status=2,m._result=L)}),m._status===-1&&(m._status=0,m._result=N)}if(m._status===1)return m._result.default;throw m._result}var xn=typeof reportError=="function"?reportError:function(m){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var N=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof m=="object"&&m!==null&&typeof m.message=="string"?String(m.message):String(m),error:m});if(!window.dispatchEvent(N))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",m);return}console.error(m)},qn={map:H,forEach:function(m,N,L){H(m,function(){N.apply(this,arguments)},L)},count:function(m){var N=0;return H(m,function(){N++}),N},toArray:function(m){return H(m,function(N){return N})||[]},only:function(m){if(!gn(m))throw Error("React.Children.only expected to receive a single React element child.");return m}};return an.Activity=v,an.Children=qn,an.Component=en,an.Fragment=u,an.Profiler=f,an.PureComponent=tn,an.StrictMode=l,an.Suspense=q,an.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=V,an.__COMPILER_RUNTIME={__proto__:null,c:function(m){return V.H.useMemoCache(m)}},an.cache=function(m){return function(){return m.apply(null,arguments)}},an.cacheSignal=function(){return null},an.cloneElement=function(m,N,L){if(m==null)throw Error("The argument must be a React element, but you passed "+m+".");var K=B({},m.props),G=m.key;if(N!=null)for(J in N.key!==void 0&&(G=""+N.key),N)!U.call(N,J)||J==="key"||J==="__self"||J==="__source"||J==="ref"&&N.ref===void 0||(K[J]=N[J]);var J=arguments.length-2;if(J===1)K.children=L;else if(1<J){for(var rn=Array(J),mn=0;mn<J;mn++)rn[mn]=arguments[mn+2];K.children=rn}return vn(m.type,G,K)},an.createContext=function(m){return m={$$typeof:y,_currentValue:m,_currentValue2:m,_threadCount:0,Provider:null,Consumer:null},m.Provider=m,m.Consumer={$$typeof:h,_context:m},m},an.createElement=function(m,N,L){var K,G={},J=null;if(N!=null)for(K in N.key!==void 0&&(J=""+N.key),N)U.call(N,K)&&K!=="key"&&K!=="__self"&&K!=="__source"&&(G[K]=N[K]);var rn=arguments.length-2;if(rn===1)G.children=L;else if(1<rn){for(var mn=Array(rn),Tn=0;Tn<rn;Tn++)mn[Tn]=arguments[Tn+2];G.children=mn}if(m&&m.defaultProps)for(K in rn=m.defaultProps,rn)G[K]===void 0&&(G[K]=rn[K]);return vn(m,J,G)},an.createRef=function(){return{current:null}},an.forwardRef=function(m){return{$$typeof:d,render:m}},an.isValidElement=gn,an.lazy=function(m){return{$$typeof:E,_payload:{_status:-1,_result:m},_init:F}},an.memo=function(m,N){return{$$typeof:X,type:m,compare:N===void 0?null:N}},an.startTransition=function(m){var N=V.T,L={};V.T=L;try{var K=m(),G=V.S;G!==null&&G(L,K),typeof K=="object"&&K!==null&&typeof K.then=="function"&&K.then(Y,xn)}catch(J){xn(J)}finally{N!==null&&L.types!==null&&(N.types=L.types),V.T=N}},an.unstable_useCacheRefresh=function(){return V.H.useCacheRefresh()},an.use=function(m){return V.H.use(m)},an.useActionState=function(m,N,L){return V.H.useActionState(m,N,L)},an.useCallback=function(m,N){return V.H.useCallback(m,N)},an.useContext=function(m){return V.H.useContext(m)},an.useDebugValue=function(){},an.useDeferredValue=function(m,N){return V.H.useDeferredValue(m,N)},an.useEffect=function(m,N){return V.H.useEffect(m,N)},an.useEffectEvent=function(m){return V.H.useEffectEvent(m)},an.useId=function(){return V.H.useId()},an.useImperativeHandle=function(m,N,L){return V.H.useImperativeHandle(m,N,L)},an.useInsertionEffect=function(m,N){return V.H.useInsertionEffect(m,N)},an.useLayoutEffect=function(m,N){return V.H.useLayoutEffect(m,N)},an.useMemo=function(m,N){return V.H.useMemo(m,N)},an.useOptimistic=function(m,N){return V.H.useOptimistic(m,N)},an.useReducer=function(m,N,L){return V.H.useReducer(m,N,L)},an.useRef=function(m){return V.H.useRef(m)},an.useState=function(m){return V.H.useState(m)},an.useSyncExternalStore=function(m,N,L){return V.H.useSyncExternalStore(m,N,L)},an.useTransition=function(){return V.H.useTransition()},an.version="19.2.4",an}var wf;function Oi(){return wf||(wf=1,I2.exports=$y()),I2.exports}var W=Oi(),P2={exports:{}},Wo={},ni={exports:{}},ei={};/**
+ */var Cs;function Wy(){if(Cs)return an;Cs=1;var r=Symbol.for("react.transitional.element"),i=Symbol.for("react.portal"),u=Symbol.for("react.fragment"),l=Symbol.for("react.strict_mode"),s=Symbol.for("react.profiler"),m=Symbol.for("react.consumer"),y=Symbol.for("react.context"),d=Symbol.for("react.forward_ref"),q=Symbol.for("react.suspense"),X=Symbol.for("react.memo"),E=Symbol.for("react.lazy"),g=Symbol.for("react.activity"),T=Symbol.iterator;function M(h){return h===null||typeof h!="object"?null:(h=T&&h[T]||h["@@iterator"],typeof h=="function"?h:null)}var R={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},U=Object.assign,W={};function en(h,j,L){this.props=h,this.context=j,this.refs=W,this.updater=L||R}en.prototype.isReactComponent={},en.prototype.setState=function(h,j){if(typeof h!="object"&&typeof h!="function"&&h!=null)throw Error("takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,h,j,"setState")},en.prototype.forceUpdate=function(h){this.updater.enqueueForceUpdate(this,h,"forceUpdate")};function G(){}G.prototype=en.prototype;function tn(h,j,L){this.props=h,this.context=j,this.refs=W,this.updater=L||R}var un=tn.prototype=new G;un.constructor=tn,U(un,en.prototype),un.isPureReactComponent=!0;var on=Array.isArray;function K(){}var Q={H:null,A:null,T:null,S:null},B=Object.prototype.hasOwnProperty;function gn(h,j,L){var Y=L.ref;return{$$typeof:r,type:h,key:j,ref:Y!==void 0?Y:null,props:L}}function ye(h,j){return gn(h.type,j,h.props)}function vn(h){return typeof h=="object"&&h!==null&&h.$$typeof===r}function zn(h){var j={"=":"=0",":":"=2"};return"$"+h.replace(/[=:]/g,function(L){return j[L]})}var oe=/\/+/g;function ae(h,j){return typeof h=="object"&&h!==null&&h.key!=null?zn(""+h.key):j.toString(36)}function Pn(h){switch(h.status){case"fulfilled":return h.value;case"rejected":throw h.reason;default:switch(typeof h.status=="string"?h.then(K,K):(h.status="pending",h.then(function(j){h.status==="pending"&&(h.status="fulfilled",h.value=j)},function(j){h.status==="pending"&&(h.status="rejected",h.reason=j)})),h.status){case"fulfilled":return h.value;case"rejected":throw h.reason}}throw h}function C(h,j,L,Y,k){var J=typeof h;(J==="undefined"||J==="boolean")&&(h=null);var rn=!1;if(h===null)rn=!0;else switch(J){case"bigint":case"string":case"number":rn=!0;break;case"object":switch(h.$$typeof){case r:case i:rn=!0;break;case E:return rn=h._init,C(rn(h._payload),j,L,Y,k)}}if(rn)return k=k(h),rn=Y===""?"."+ae(h,0):Y,on(k)?(L="",rn!=null&&(L=rn.replace(oe,"$&/")+"/"),C(k,j,L,"",function(to){return to})):k!=null&&(vn(k)&&(k=ye(k,L+(k.key==null||h&&h.key===k.key?"":(""+k.key).replace(oe,"$&/")+"/")+rn)),j.push(k)),1;rn=0;var hn=Y===""?".":Y+":";if(on(h))for(var Tn=0;Tn<h.length;Tn++)Y=h[Tn],J=hn+ae(Y,Tn),rn+=C(Y,j,L,J,k);else if(Tn=M(h),typeof Tn=="function")for(h=Tn.call(h),Tn=0;!(Y=h.next()).done;)Y=Y.value,J=hn+ae(Y,Tn++),rn+=C(Y,j,L,J,k);else if(J==="object"){if(typeof h.then=="function")return C(Pn(h),j,L,Y,k);throw j=String(h),Error("Objects are not valid as a React child (found: "+(j==="[object Object]"?"object with keys {"+Object.keys(h).join(", ")+"}":j)+"). If you meant to render a collection of children, use an array instead.")}return rn}function H(h,j,L){if(h==null)return h;var Y=[],k=0;return C(h,Y,"","",function(J){return j.call(L,J,k++)}),Y}function Z(h){if(h._status===-1){var j=h._result;j=j(),j.then(function(L){(h._status===0||h._status===-1)&&(h._status=1,h._result=L)},function(L){(h._status===0||h._status===-1)&&(h._status=2,h._result=L)}),h._status===-1&&(h._status=0,h._result=j)}if(h._status===1)return h._result.default;throw h._result}var xn=typeof reportError=="function"?reportError:function(h){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var j=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof h=="object"&&h!==null&&typeof h.message=="string"?String(h.message):String(h),error:h});if(!window.dispatchEvent(j))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",h);return}console.error(h)},qn={map:H,forEach:function(h,j,L){H(h,function(){j.apply(this,arguments)},L)},count:function(h){var j=0;return H(h,function(){j++}),j},toArray:function(h){return H(h,function(j){return j})||[]},only:function(h){if(!vn(h))throw Error("React.Children.only expected to receive a single React element child.");return h}};return an.Activity=g,an.Children=qn,an.Component=en,an.Fragment=u,an.Profiler=s,an.PureComponent=tn,an.StrictMode=l,an.Suspense=q,an.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=Q,an.__COMPILER_RUNTIME={__proto__:null,c:function(h){return Q.H.useMemoCache(h)}},an.cache=function(h){return function(){return h.apply(null,arguments)}},an.cacheSignal=function(){return null},an.cloneElement=function(h,j,L){if(h==null)throw Error("The argument must be a React element, but you passed "+h+".");var Y=U({},h.props),k=h.key;if(j!=null)for(J in j.key!==void 0&&(k=""+j.key),j)!B.call(j,J)||J==="key"||J==="__self"||J==="__source"||J==="ref"&&j.ref===void 0||(Y[J]=j[J]);var J=arguments.length-2;if(J===1)Y.children=L;else if(1<J){for(var rn=Array(J),hn=0;hn<J;hn++)rn[hn]=arguments[hn+2];Y.children=rn}return gn(h.type,k,Y)},an.createContext=function(h){return h={$$typeof:y,_currentValue:h,_currentValue2:h,_threadCount:0,Provider:null,Consumer:null},h.Provider=h,h.Consumer={$$typeof:m,_context:h},h},an.createElement=function(h,j,L){var Y,k={},J=null;if(j!=null)for(Y in j.key!==void 0&&(J=""+j.key),j)B.call(j,Y)&&Y!=="key"&&Y!=="__self"&&Y!=="__source"&&(k[Y]=j[Y]);var rn=arguments.length-2;if(rn===1)k.children=L;else if(1<rn){for(var hn=Array(rn),Tn=0;Tn<rn;Tn++)hn[Tn]=arguments[Tn+2];k.children=hn}if(h&&h.defaultProps)for(Y in rn=h.defaultProps,rn)k[Y]===void 0&&(k[Y]=rn[Y]);return gn(h,J,k)},an.createRef=function(){return{current:null}},an.forwardRef=function(h){return{$$typeof:d,render:h}},an.isValidElement=vn,an.lazy=function(h){return{$$typeof:E,_payload:{_status:-1,_result:h},_init:Z}},an.memo=function(h,j){return{$$typeof:X,type:h,compare:j===void 0?null:j}},an.startTransition=function(h){var j=Q.T,L={};Q.T=L;try{var Y=h(),k=Q.S;k!==null&&k(L,Y),typeof Y=="object"&&Y!==null&&typeof Y.then=="function"&&Y.then(K,xn)}catch(J){xn(J)}finally{j!==null&&L.types!==null&&(j.types=L.types),Q.T=j}},an.unstable_useCacheRefresh=function(){return Q.H.useCacheRefresh()},an.use=function(h){return Q.H.use(h)},an.useActionState=function(h,j,L){return Q.H.useActionState(h,j,L)},an.useCallback=function(h,j){return Q.H.useCallback(h,j)},an.useContext=function(h){return Q.H.useContext(h)},an.useDebugValue=function(){},an.useDeferredValue=function(h,j){return Q.H.useDeferredValue(h,j)},an.useEffect=function(h,j){return Q.H.useEffect(h,j)},an.useEffectEvent=function(h){return Q.H.useEffectEvent(h)},an.useId=function(){return Q.H.useId()},an.useImperativeHandle=function(h,j,L){return Q.H.useImperativeHandle(h,j,L)},an.useInsertionEffect=function(h,j){return Q.H.useInsertionEffect(h,j)},an.useLayoutEffect=function(h,j){return Q.H.useLayoutEffect(h,j)},an.useMemo=function(h,j){return Q.H.useMemo(h,j)},an.useOptimistic=function(h,j){return Q.H.useOptimistic(h,j)},an.useReducer=function(h,j,L){return Q.H.useReducer(h,j,L)},an.useRef=function(h){return Q.H.useRef(h)},an.useState=function(h){return Q.H.useState(h)},an.useSyncExternalStore=function(h,j,L){return Q.H.useSyncExternalStore(h,j,L)},an.useTransition=function(){return Q.H.useTransition()},an.version="19.2.4",an}var zs;function Oi(){return zs||(zs=1,I2.exports=Wy()),I2.exports}var $=Oi(),P2={exports:{}},$o={},ni={exports:{}},ei={};/**
  * @license React
  * scheduler.production.js
  *
@@ -22,7 +22,7 @@
  *
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
- */var Rf;function Wy(){return Rf||(Rf=1,(function(r){function i(M,H){var F=M.length;M.push(H);n:for(;0<F;){var xn=F-1>>>1,qn=M[xn];if(0<f(qn,H))M[xn]=H,M[F]=qn,F=xn;else break n}}function u(M){return M.length===0?null:M[0]}function l(M){if(M.length===0)return null;var H=M[0],F=M.pop();if(F!==H){M[0]=F;n:for(var xn=0,qn=M.length,m=qn>>>1;xn<m;){var N=2*(xn+1)-1,L=M[N],K=N+1,G=M[K];if(0>f(L,F))K<qn&&0>f(G,L)?(M[xn]=G,M[K]=F,xn=K):(M[xn]=L,M[N]=F,xn=N);else if(K<qn&&0>f(G,F))M[xn]=G,M[K]=F,xn=K;else break n}}return H}function f(M,H){var F=M.sortIndex-H.sortIndex;return F!==0?F:M.id-H.id}if(r.unstable_now=void 0,typeof performance=="object"&&typeof performance.now=="function"){var h=performance;r.unstable_now=function(){return h.now()}}else{var y=Date,d=y.now();r.unstable_now=function(){return y.now()-d}}var q=[],X=[],E=1,v=null,T=3,C=!1,D=!1,B=!1,$=!1,en=typeof setTimeout=="function"?setTimeout:null,Q=typeof clearTimeout=="function"?clearTimeout:null,tn=typeof setImmediate<"u"?setImmediate:null;function un(M){for(var H=u(X);H!==null;){if(H.callback===null)l(X);else if(H.startTime<=M)l(X),H.sortIndex=H.expirationTime,i(q,H);else break;H=u(X)}}function on(M){if(B=!1,un(M),!D)if(u(q)!==null)D=!0,Y||(Y=!0,zn());else{var H=u(X);H!==null&&Pn(on,H.startTime-M)}}var Y=!1,V=-1,U=5,vn=-1;function ye(){return $?!0:!(r.unstable_now()-vn<U)}function gn(){if($=!1,Y){var M=r.unstable_now();vn=M;var H=!0;try{n:{D=!1,B&&(B=!1,Q(V),V=-1),C=!0;var F=T;try{e:{for(un(M),v=u(q);v!==null&&!(v.expirationTime>M&&ye());){var xn=v.callback;if(typeof xn=="function"){v.callback=null,T=v.priorityLevel;var qn=xn(v.expirationTime<=M);if(M=r.unstable_now(),typeof qn=="function"){v.callback=qn,un(M),H=!0;break e}v===u(q)&&l(q),un(M)}else l(q);v=u(q)}if(v!==null)H=!0;else{var m=u(X);m!==null&&Pn(on,m.startTime-M),H=!1}}break n}finally{v=null,T=F,C=!1}H=void 0}}finally{H?zn():Y=!1}}}var zn;if(typeof tn=="function")zn=function(){tn(gn)};else if(typeof MessageChannel<"u"){var oe=new MessageChannel,ae=oe.port2;oe.port1.onmessage=gn,zn=function(){ae.postMessage(null)}}else zn=function(){en(gn,0)};function Pn(M,H){V=en(function(){M(r.unstable_now())},H)}r.unstable_IdlePriority=5,r.unstable_ImmediatePriority=1,r.unstable_LowPriority=4,r.unstable_NormalPriority=3,r.unstable_Profiling=null,r.unstable_UserBlockingPriority=2,r.unstable_cancelCallback=function(M){M.callback=null},r.unstable_forceFrameRate=function(M){0>M||125<M?console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"):U=0<M?Math.floor(1e3/M):5},r.unstable_getCurrentPriorityLevel=function(){return T},r.unstable_next=function(M){switch(T){case 1:case 2:case 3:var H=3;break;default:H=T}var F=T;T=H;try{return M()}finally{T=F}},r.unstable_requestPaint=function(){$=!0},r.unstable_runWithPriority=function(M,H){switch(M){case 1:case 2:case 3:case 4:case 5:break;default:M=3}var F=T;T=M;try{return H()}finally{T=F}},r.unstable_scheduleCallback=function(M,H,F){var xn=r.unstable_now();switch(typeof F=="object"&&F!==null?(F=F.delay,F=typeof F=="number"&&0<F?xn+F:xn):F=xn,M){case 1:var qn=-1;break;case 2:qn=250;break;case 5:qn=1073741823;break;case 4:qn=1e4;break;default:qn=5e3}return qn=F+qn,M={id:E++,callback:H,priorityLevel:M,startTime:F,expirationTime:qn,sortIndex:-1},F>xn?(M.sortIndex=F,i(X,M),u(q)===null&&M===u(X)&&(B?(Q(V),V=-1):B=!0,Pn(on,F-xn))):(M.sortIndex=qn,i(q,M),D||C||(D=!0,Y||(Y=!0,zn()))),M},r.unstable_shouldYield=ye,r.unstable_wrapCallback=function(M){var H=T;return function(){var F=T;T=H;try{return M.apply(this,arguments)}finally{T=F}}}})(ei)),ei}var Df;function Iy(){return Df||(Df=1,ni.exports=Wy()),ni.exports}var ti={exports:{}},ne={};/**
+ */var ws;function $y(){return ws||(ws=1,(function(r){function i(C,H){var Z=C.length;C.push(H);n:for(;0<Z;){var xn=Z-1>>>1,qn=C[xn];if(0<s(qn,H))C[xn]=H,C[Z]=qn,Z=xn;else break n}}function u(C){return C.length===0?null:C[0]}function l(C){if(C.length===0)return null;var H=C[0],Z=C.pop();if(Z!==H){C[0]=Z;n:for(var xn=0,qn=C.length,h=qn>>>1;xn<h;){var j=2*(xn+1)-1,L=C[j],Y=j+1,k=C[Y];if(0>s(L,Z))Y<qn&&0>s(k,L)?(C[xn]=k,C[Y]=Z,xn=Y):(C[xn]=L,C[j]=Z,xn=j);else if(Y<qn&&0>s(k,Z))C[xn]=k,C[Y]=Z,xn=Y;else break n}}return H}function s(C,H){var Z=C.sortIndex-H.sortIndex;return Z!==0?Z:C.id-H.id}if(r.unstable_now=void 0,typeof performance=="object"&&typeof performance.now=="function"){var m=performance;r.unstable_now=function(){return m.now()}}else{var y=Date,d=y.now();r.unstable_now=function(){return y.now()-d}}var q=[],X=[],E=1,g=null,T=3,M=!1,R=!1,U=!1,W=!1,en=typeof setTimeout=="function"?setTimeout:null,G=typeof clearTimeout=="function"?clearTimeout:null,tn=typeof setImmediate<"u"?setImmediate:null;function un(C){for(var H=u(X);H!==null;){if(H.callback===null)l(X);else if(H.startTime<=C)l(X),H.sortIndex=H.expirationTime,i(q,H);else break;H=u(X)}}function on(C){if(U=!1,un(C),!R)if(u(q)!==null)R=!0,K||(K=!0,zn());else{var H=u(X);H!==null&&Pn(on,H.startTime-C)}}var K=!1,Q=-1,B=5,gn=-1;function ye(){return W?!0:!(r.unstable_now()-gn<B)}function vn(){if(W=!1,K){var C=r.unstable_now();gn=C;var H=!0;try{n:{R=!1,U&&(U=!1,G(Q),Q=-1),M=!0;var Z=T;try{e:{for(un(C),g=u(q);g!==null&&!(g.expirationTime>C&&ye());){var xn=g.callback;if(typeof xn=="function"){g.callback=null,T=g.priorityLevel;var qn=xn(g.expirationTime<=C);if(C=r.unstable_now(),typeof qn=="function"){g.callback=qn,un(C),H=!0;break e}g===u(q)&&l(q),un(C)}else l(q);g=u(q)}if(g!==null)H=!0;else{var h=u(X);h!==null&&Pn(on,h.startTime-C),H=!1}}break n}finally{g=null,T=Z,M=!1}H=void 0}}finally{H?zn():K=!1}}}var zn;if(typeof tn=="function")zn=function(){tn(vn)};else if(typeof MessageChannel<"u"){var oe=new MessageChannel,ae=oe.port2;oe.port1.onmessage=vn,zn=function(){ae.postMessage(null)}}else zn=function(){en(vn,0)};function Pn(C,H){Q=en(function(){C(r.unstable_now())},H)}r.unstable_IdlePriority=5,r.unstable_ImmediatePriority=1,r.unstable_LowPriority=4,r.unstable_NormalPriority=3,r.unstable_Profiling=null,r.unstable_UserBlockingPriority=2,r.unstable_cancelCallback=function(C){C.callback=null},r.unstable_forceFrameRate=function(C){0>C||125<C?console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"):B=0<C?Math.floor(1e3/C):5},r.unstable_getCurrentPriorityLevel=function(){return T},r.unstable_next=function(C){switch(T){case 1:case 2:case 3:var H=3;break;default:H=T}var Z=T;T=H;try{return C()}finally{T=Z}},r.unstable_requestPaint=function(){W=!0},r.unstable_runWithPriority=function(C,H){switch(C){case 1:case 2:case 3:case 4:case 5:break;default:C=3}var Z=T;T=C;try{return H()}finally{T=Z}},r.unstable_scheduleCallback=function(C,H,Z){var xn=r.unstable_now();switch(typeof Z=="object"&&Z!==null?(Z=Z.delay,Z=typeof Z=="number"&&0<Z?xn+Z:xn):Z=xn,C){case 1:var qn=-1;break;case 2:qn=250;break;case 5:qn=1073741823;break;case 4:qn=1e4;break;default:qn=5e3}return qn=Z+qn,C={id:E++,callback:H,priorityLevel:C,startTime:Z,expirationTime:qn,sortIndex:-1},Z>xn?(C.sortIndex=Z,i(X,C),u(q)===null&&C===u(X)&&(U?(G(Q),Q=-1):U=!0,Pn(on,Z-xn))):(C.sortIndex=qn,i(q,C),R||M||(R=!0,K||(K=!0,zn()))),C},r.unstable_shouldYield=ye,r.unstable_wrapCallback=function(C){var H=T;return function(){var Z=T;T=H;try{return C.apply(this,arguments)}finally{T=Z}}}})(ei)),ei}var Ds;function Iy(){return Ds||(Ds=1,ni.exports=$y()),ni.exports}var ti={exports:{}},ne={};/**
  * @license React
  * react-dom.production.js
  *
@@ -30,7 +30,7 @@
  *
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
- */var Uf;function Py(){if(Uf)return ne;Uf=1;var r=Oi();function i(q){var X="https://react.dev/errors/"+q;if(1<arguments.length){X+="?args[]="+encodeURIComponent(arguments[1]);for(var E=2;E<arguments.length;E++)X+="&args[]="+encodeURIComponent(arguments[E])}return"Minified React error #"+q+"; visit "+X+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function u(){}var l={d:{f:u,r:function(){throw Error(i(522))},D:u,C:u,L:u,m:u,X:u,S:u,M:u},p:0,findDOMNode:null},f=Symbol.for("react.portal");function h(q,X,E){var v=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null;return{$$typeof:f,key:v==null?null:""+v,children:q,containerInfo:X,implementation:E}}var y=r.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;function d(q,X){if(q==="font")return"";if(typeof X=="string")return X==="use-credentials"?X:""}return ne.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=l,ne.createPortal=function(q,X){var E=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!X||X.nodeType!==1&&X.nodeType!==9&&X.nodeType!==11)throw Error(i(299));return h(q,X,null,E)},ne.flushSync=function(q){var X=y.T,E=l.p;try{if(y.T=null,l.p=2,q)return q()}finally{y.T=X,l.p=E,l.d.f()}},ne.preconnect=function(q,X){typeof q=="string"&&(X?(X=X.crossOrigin,X=typeof X=="string"?X==="use-credentials"?X:"":void 0):X=null,l.d.C(q,X))},ne.prefetchDNS=function(q){typeof q=="string"&&l.d.D(q)},ne.preinit=function(q,X){if(typeof q=="string"&&X&&typeof X.as=="string"){var E=X.as,v=d(E,X.crossOrigin),T=typeof X.integrity=="string"?X.integrity:void 0,C=typeof X.fetchPriority=="string"?X.fetchPriority:void 0;E==="style"?l.d.S(q,typeof X.precedence=="string"?X.precedence:void 0,{crossOrigin:v,integrity:T,fetchPriority:C}):E==="script"&&l.d.X(q,{crossOrigin:v,integrity:T,fetchPriority:C,nonce:typeof X.nonce=="string"?X.nonce:void 0})}},ne.preinitModule=function(q,X){if(typeof q=="string")if(typeof X=="object"&&X!==null){if(X.as==null||X.as==="script"){var E=d(X.as,X.crossOrigin);l.d.M(q,{crossOrigin:E,integrity:typeof X.integrity=="string"?X.integrity:void 0,nonce:typeof X.nonce=="string"?X.nonce:void 0})}}else X==null&&l.d.M(q)},ne.preload=function(q,X){if(typeof q=="string"&&typeof X=="object"&&X!==null&&typeof X.as=="string"){var E=X.as,v=d(E,X.crossOrigin);l.d.L(q,E,{crossOrigin:v,integrity:typeof X.integrity=="string"?X.integrity:void 0,nonce:typeof X.nonce=="string"?X.nonce:void 0,type:typeof X.type=="string"?X.type:void 0,fetchPriority:typeof X.fetchPriority=="string"?X.fetchPriority:void 0,referrerPolicy:typeof X.referrerPolicy=="string"?X.referrerPolicy:void 0,imageSrcSet:typeof X.imageSrcSet=="string"?X.imageSrcSet:void 0,imageSizes:typeof X.imageSizes=="string"?X.imageSizes:void 0,media:typeof X.media=="string"?X.media:void 0})}},ne.preloadModule=function(q,X){if(typeof q=="string")if(X){var E=d(X.as,X.crossOrigin);l.d.m(q,{as:typeof X.as=="string"&&X.as!=="script"?X.as:void 0,crossOrigin:E,integrity:typeof X.integrity=="string"?X.integrity:void 0})}else l.d.m(q)},ne.requestFormReset=function(q){l.d.r(q)},ne.unstable_batchedUpdates=function(q,X){return q(X)},ne.useFormState=function(q,X,E){return y.H.useFormState(q,X,E)},ne.useFormStatus=function(){return y.H.useHostTransitionStatus()},ne.version="19.2.4",ne}var Bf;function n3(){if(Bf)return ti.exports;Bf=1;function r(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(r)}catch(i){console.error(i)}}return r(),ti.exports=Py(),ti.exports}/**
+ */var Rs;function Py(){if(Rs)return ne;Rs=1;var r=Oi();function i(q){var X="https://react.dev/errors/"+q;if(1<arguments.length){X+="?args[]="+encodeURIComponent(arguments[1]);for(var E=2;E<arguments.length;E++)X+="&args[]="+encodeURIComponent(arguments[E])}return"Minified React error #"+q+"; visit "+X+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function u(){}var l={d:{f:u,r:function(){throw Error(i(522))},D:u,C:u,L:u,m:u,X:u,S:u,M:u},p:0,findDOMNode:null},s=Symbol.for("react.portal");function m(q,X,E){var g=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null;return{$$typeof:s,key:g==null?null:""+g,children:q,containerInfo:X,implementation:E}}var y=r.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;function d(q,X){if(q==="font")return"";if(typeof X=="string")return X==="use-credentials"?X:""}return ne.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=l,ne.createPortal=function(q,X){var E=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!X||X.nodeType!==1&&X.nodeType!==9&&X.nodeType!==11)throw Error(i(299));return m(q,X,null,E)},ne.flushSync=function(q){var X=y.T,E=l.p;try{if(y.T=null,l.p=2,q)return q()}finally{y.T=X,l.p=E,l.d.f()}},ne.preconnect=function(q,X){typeof q=="string"&&(X?(X=X.crossOrigin,X=typeof X=="string"?X==="use-credentials"?X:"":void 0):X=null,l.d.C(q,X))},ne.prefetchDNS=function(q){typeof q=="string"&&l.d.D(q)},ne.preinit=function(q,X){if(typeof q=="string"&&X&&typeof X.as=="string"){var E=X.as,g=d(E,X.crossOrigin),T=typeof X.integrity=="string"?X.integrity:void 0,M=typeof X.fetchPriority=="string"?X.fetchPriority:void 0;E==="style"?l.d.S(q,typeof X.precedence=="string"?X.precedence:void 0,{crossOrigin:g,integrity:T,fetchPriority:M}):E==="script"&&l.d.X(q,{crossOrigin:g,integrity:T,fetchPriority:M,nonce:typeof X.nonce=="string"?X.nonce:void 0})}},ne.preinitModule=function(q,X){if(typeof q=="string")if(typeof X=="object"&&X!==null){if(X.as==null||X.as==="script"){var E=d(X.as,X.crossOrigin);l.d.M(q,{crossOrigin:E,integrity:typeof X.integrity=="string"?X.integrity:void 0,nonce:typeof X.nonce=="string"?X.nonce:void 0})}}else X==null&&l.d.M(q)},ne.preload=function(q,X){if(typeof q=="string"&&typeof X=="object"&&X!==null&&typeof X.as=="string"){var E=X.as,g=d(E,X.crossOrigin);l.d.L(q,E,{crossOrigin:g,integrity:typeof X.integrity=="string"?X.integrity:void 0,nonce:typeof X.nonce=="string"?X.nonce:void 0,type:typeof X.type=="string"?X.type:void 0,fetchPriority:typeof X.fetchPriority=="string"?X.fetchPriority:void 0,referrerPolicy:typeof X.referrerPolicy=="string"?X.referrerPolicy:void 0,imageSrcSet:typeof X.imageSrcSet=="string"?X.imageSrcSet:void 0,imageSizes:typeof X.imageSizes=="string"?X.imageSizes:void 0,media:typeof X.media=="string"?X.media:void 0})}},ne.preloadModule=function(q,X){if(typeof q=="string")if(X){var E=d(X.as,X.crossOrigin);l.d.m(q,{as:typeof X.as=="string"&&X.as!=="script"?X.as:void 0,crossOrigin:E,integrity:typeof X.integrity=="string"?X.integrity:void 0})}else l.d.m(q)},ne.requestFormReset=function(q){l.d.r(q)},ne.unstable_batchedUpdates=function(q,X){return q(X)},ne.useFormState=function(q,X,E){return y.H.useFormState(q,X,E)},ne.useFormStatus=function(){return y.H.useHostTransitionStatus()},ne.version="19.2.4",ne}var Bs;function n3(){if(Bs)return ti.exports;Bs=1;function r(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(r)}catch(i){console.error(i)}}return r(),ti.exports=Py(),ti.exports}/**
  * @license React
  * react-dom-client.production.js
  *
@@ -38,15 +38,15 @@
  *
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
- */var Hf;function e3(){if(Hf)return Wo;Hf=1;var r=Iy(),i=Oi(),u=n3();function l(n){var e="https://react.dev/errors/"+n;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var t=2;t<arguments.length;t++)e+="&args[]="+encodeURIComponent(arguments[t])}return"Minified React error #"+n+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function f(n){return!(!n||n.nodeType!==1&&n.nodeType!==9&&n.nodeType!==11)}function h(n){var e=n,t=n;if(n.alternate)for(;e.return;)e=e.return;else{n=e;do e=n,(e.flags&4098)!==0&&(t=e.return),n=e.return;while(n)}return e.tag===3?t:null}function y(n){if(n.tag===13){var e=n.memoizedState;if(e===null&&(n=n.alternate,n!==null&&(e=n.memoizedState)),e!==null)return e.dehydrated}return null}function d(n){if(n.tag===31){var e=n.memoizedState;if(e===null&&(n=n.alternate,n!==null&&(e=n.memoizedState)),e!==null)return e.dehydrated}return null}function q(n){if(h(n)!==n)throw Error(l(188))}function X(n){var e=n.alternate;if(!e){if(e=h(n),e===null)throw Error(l(188));return e!==n?null:n}for(var t=n,o=e;;){var a=t.return;if(a===null)break;var c=a.alternate;if(c===null){if(o=a.return,o!==null){t=o;continue}break}if(a.child===c.child){for(c=a.child;c;){if(c===t)return q(a),n;if(c===o)return q(a),e;c=c.sibling}throw Error(l(188))}if(t.return!==o.return)t=a,o=c;else{for(var x=!1,p=a.child;p;){if(p===t){x=!0,t=a,o=c;break}if(p===o){x=!0,o=a,t=c;break}p=p.sibling}if(!x){for(p=c.child;p;){if(p===t){x=!0,t=c,o=a;break}if(p===o){x=!0,o=c,t=a;break}p=p.sibling}if(!x)throw Error(l(189))}}if(t.alternate!==o)throw Error(l(190))}if(t.tag!==3)throw Error(l(188));return t.stateNode.current===t?n:e}function E(n){var e=n.tag;if(e===5||e===26||e===27||e===6)return n;for(n=n.child;n!==null;){if(e=E(n),e!==null)return e;n=n.sibling}return null}var v=Object.assign,T=Symbol.for("react.element"),C=Symbol.for("react.transitional.element"),D=Symbol.for("react.portal"),B=Symbol.for("react.fragment"),$=Symbol.for("react.strict_mode"),en=Symbol.for("react.profiler"),Q=Symbol.for("react.consumer"),tn=Symbol.for("react.context"),un=Symbol.for("react.forward_ref"),on=Symbol.for("react.suspense"),Y=Symbol.for("react.suspense_list"),V=Symbol.for("react.memo"),U=Symbol.for("react.lazy"),vn=Symbol.for("react.activity"),ye=Symbol.for("react.memo_cache_sentinel"),gn=Symbol.iterator;function zn(n){return n===null||typeof n!="object"?null:(n=gn&&n[gn]||n["@@iterator"],typeof n=="function"?n:null)}var oe=Symbol.for("react.client.reference");function ae(n){if(n==null)return null;if(typeof n=="function")return n.$$typeof===oe?null:n.displayName||n.name||null;if(typeof n=="string")return n;switch(n){case B:return"Fragment";case en:return"Profiler";case $:return"StrictMode";case on:return"Suspense";case Y:return"SuspenseList";case vn:return"Activity"}if(typeof n=="object")switch(n.$$typeof){case D:return"Portal";case tn:return n.displayName||"Context";case Q:return(n._context.displayName||"Context")+".Consumer";case un:var e=n.render;return n=n.displayName,n||(n=e.displayName||e.name||"",n=n!==""?"ForwardRef("+n+")":"ForwardRef"),n;case V:return e=n.displayName||null,e!==null?e:ae(n.type)||"Memo";case U:e=n._payload,n=n._init;try{return ae(n(e))}catch{}}return null}var Pn=Array.isArray,M=i.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,H=u.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,F={pending:!1,data:null,method:null,action:null},xn=[],qn=-1;function m(n){return{current:n}}function N(n){0>qn||(n.current=xn[qn],xn[qn]=null,qn--)}function L(n,e){qn++,xn[qn]=n.current,n.current=e}var K=m(null),G=m(null),J=m(null),rn=m(null);function mn(n,e){switch(L(J,e),L(G,n),L(K,null),e.nodeType){case 9:case 11:n=(n=e.documentElement)&&(n=n.namespaceURI)?Px(n):0;break;default:if(n=e.tagName,e=e.namespaceURI)e=Px(e),n=nf(e,n);else switch(n){case"svg":n=1;break;case"math":n=2;break;default:n=0}}N(K),L(K,n)}function Tn(){N(K),N(G),N(J)}function to(n){n.memoizedState!==null&&L(rn,n);var e=K.current,t=nf(e,n.type);e!==t&&(L(G,n),L(K,t))}function c0(n){G.current===n&&(N(K),N(G)),rn.current===n&&(N(rn),Zo._currentValue=F)}var za,ji;function Ht(n){if(za===void 0)try{throw Error()}catch(t){var e=t.stack.trim().match(/\n( *(at )?)/);za=e&&e[1]||"",ji=-1<t.stack.indexOf(`
+ */var Us;function e3(){if(Us)return $o;Us=1;var r=Iy(),i=Oi(),u=n3();function l(n){var e="https://react.dev/errors/"+n;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var t=2;t<arguments.length;t++)e+="&args[]="+encodeURIComponent(arguments[t])}return"Minified React error #"+n+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function s(n){return!(!n||n.nodeType!==1&&n.nodeType!==9&&n.nodeType!==11)}function m(n){var e=n,t=n;if(n.alternate)for(;e.return;)e=e.return;else{n=e;do e=n,(e.flags&4098)!==0&&(t=e.return),n=e.return;while(n)}return e.tag===3?t:null}function y(n){if(n.tag===13){var e=n.memoizedState;if(e===null&&(n=n.alternate,n!==null&&(e=n.memoizedState)),e!==null)return e.dehydrated}return null}function d(n){if(n.tag===31){var e=n.memoizedState;if(e===null&&(n=n.alternate,n!==null&&(e=n.memoizedState)),e!==null)return e.dehydrated}return null}function q(n){if(m(n)!==n)throw Error(l(188))}function X(n){var e=n.alternate;if(!e){if(e=m(n),e===null)throw Error(l(188));return e!==n?null:n}for(var t=n,o=e;;){var a=t.return;if(a===null)break;var c=a.alternate;if(c===null){if(o=a.return,o!==null){t=o;continue}break}if(a.child===c.child){for(c=a.child;c;){if(c===t)return q(a),n;if(c===o)return q(a),e;c=c.sibling}throw Error(l(188))}if(t.return!==o.return)t=a,o=c;else{for(var x=!1,p=a.child;p;){if(p===t){x=!0,t=a,o=c;break}if(p===o){x=!0,o=a,t=c;break}p=p.sibling}if(!x){for(p=c.child;p;){if(p===t){x=!0,t=c,o=a;break}if(p===o){x=!0,o=c,t=a;break}p=p.sibling}if(!x)throw Error(l(189))}}if(t.alternate!==o)throw Error(l(190))}if(t.tag!==3)throw Error(l(188));return t.stateNode.current===t?n:e}function E(n){var e=n.tag;if(e===5||e===26||e===27||e===6)return n;for(n=n.child;n!==null;){if(e=E(n),e!==null)return e;n=n.sibling}return null}var g=Object.assign,T=Symbol.for("react.element"),M=Symbol.for("react.transitional.element"),R=Symbol.for("react.portal"),U=Symbol.for("react.fragment"),W=Symbol.for("react.strict_mode"),en=Symbol.for("react.profiler"),G=Symbol.for("react.consumer"),tn=Symbol.for("react.context"),un=Symbol.for("react.forward_ref"),on=Symbol.for("react.suspense"),K=Symbol.for("react.suspense_list"),Q=Symbol.for("react.memo"),B=Symbol.for("react.lazy"),gn=Symbol.for("react.activity"),ye=Symbol.for("react.memo_cache_sentinel"),vn=Symbol.iterator;function zn(n){return n===null||typeof n!="object"?null:(n=vn&&n[vn]||n["@@iterator"],typeof n=="function"?n:null)}var oe=Symbol.for("react.client.reference");function ae(n){if(n==null)return null;if(typeof n=="function")return n.$$typeof===oe?null:n.displayName||n.name||null;if(typeof n=="string")return n;switch(n){case U:return"Fragment";case en:return"Profiler";case W:return"StrictMode";case on:return"Suspense";case K:return"SuspenseList";case gn:return"Activity"}if(typeof n=="object")switch(n.$$typeof){case R:return"Portal";case tn:return n.displayName||"Context";case G:return(n._context.displayName||"Context")+".Consumer";case un:var e=n.render;return n=n.displayName,n||(n=e.displayName||e.name||"",n=n!==""?"ForwardRef("+n+")":"ForwardRef"),n;case Q:return e=n.displayName||null,e!==null?e:ae(n.type)||"Memo";case B:e=n._payload,n=n._init;try{return ae(n(e))}catch{}}return null}var Pn=Array.isArray,C=i.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,H=u.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,Z={pending:!1,data:null,method:null,action:null},xn=[],qn=-1;function h(n){return{current:n}}function j(n){0>qn||(n.current=xn[qn],xn[qn]=null,qn--)}function L(n,e){qn++,xn[qn]=n.current,n.current=e}var Y=h(null),k=h(null),J=h(null),rn=h(null);function hn(n,e){switch(L(J,e),L(k,n),L(Y,null),e.nodeType){case 9:case 11:n=(n=e.documentElement)&&(n=n.namespaceURI)?Px(n):0;break;default:if(n=e.tagName,e=e.namespaceURI)e=Px(e),n=ns(e,n);else switch(n){case"svg":n=1;break;case"math":n=2;break;default:n=0}}j(Y),L(Y,n)}function Tn(){j(Y),j(k),j(J)}function to(n){n.memoizedState!==null&&L(rn,n);var e=Y.current,t=ns(e,n.type);e!==t&&(L(k,n),L(Y,t))}function c0(n){k.current===n&&(j(Y),j(k)),rn.current===n&&(j(rn),Vo._currentValue=Z)}var za,Ni;function Ht(n){if(za===void 0)try{throw Error()}catch(t){var e=t.stack.trim().match(/\n( *(at )?)/);za=e&&e[1]||"",Ni=-1<t.stack.indexOf(`
     at`)?" (<anonymous>)":-1<t.stack.indexOf("@")?"@unknown:0:0":""}return`
-`+za+n+ji}var wa=!1;function Ra(n,e){if(!n||wa)return"";wa=!0;var t=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var o={DetermineComponentFrameRoot:function(){try{if(e){var R=function(){throw Error()};if(Object.defineProperty(R.prototype,"props",{set:function(){throw Error()}}),typeof Reflect=="object"&&Reflect.construct){try{Reflect.construct(R,[])}catch(j){var _=j}Reflect.construct(n,[],R)}else{try{R.call()}catch(j){_=j}n.call(R.prototype)}}else{try{throw Error()}catch(j){_=j}(R=n())&&typeof R.catch=="function"&&R.catch(function(){})}}catch(j){if(j&&_&&typeof j.stack=="string")return[j.stack,_.stack]}return[null,null]}};o.DetermineComponentFrameRoot.displayName="DetermineComponentFrameRoot";var a=Object.getOwnPropertyDescriptor(o.DetermineComponentFrameRoot,"name");a&&a.configurable&&Object.defineProperty(o.DetermineComponentFrameRoot,"name",{value:"DetermineComponentFrameRoot"});var c=o.DetermineComponentFrameRoot(),x=c[0],p=c[1];if(x&&p){var O=x.split(`
+`+za+n+Ni}var wa=!1;function Da(n,e){if(!n||wa)return"";wa=!0;var t=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var o={DetermineComponentFrameRoot:function(){try{if(e){var D=function(){throw Error()};if(Object.defineProperty(D.prototype,"props",{set:function(){throw Error()}}),typeof Reflect=="object"&&Reflect.construct){try{Reflect.construct(D,[])}catch(N){var _=N}Reflect.construct(n,[],D)}else{try{D.call()}catch(N){_=N}n.call(D.prototype)}}else{try{throw Error()}catch(N){_=N}(D=n())&&typeof D.catch=="function"&&D.catch(function(){})}}catch(N){if(N&&_&&typeof N.stack=="string")return[N.stack,_.stack]}return[null,null]}};o.DetermineComponentFrameRoot.displayName="DetermineComponentFrameRoot";var a=Object.getOwnPropertyDescriptor(o.DetermineComponentFrameRoot,"name");a&&a.configurable&&Object.defineProperty(o.DetermineComponentFrameRoot,"name",{value:"DetermineComponentFrameRoot"});var c=o.DetermineComponentFrameRoot(),x=c[0],p=c[1];if(x&&p){var O=x.split(`
 `),A=p.split(`
 `);for(a=o=0;o<O.length&&!O[o].includes("DetermineComponentFrameRoot");)o++;for(;a<A.length&&!A[a].includes("DetermineComponentFrameRoot");)a++;if(o===O.length||a===A.length)for(o=O.length-1,a=A.length-1;1<=o&&0<=a&&O[o]!==A[a];)a--;for(;1<=o&&0<=a;o--,a--)if(O[o]!==A[a]){if(o!==1||a!==1)do if(o--,a--,0>a||O[o]!==A[a]){var z=`
-`+O[o].replace(" at new "," at ");return n.displayName&&z.includes("<anonymous>")&&(z=z.replace("<anonymous>",n.displayName)),z}while(1<=o&&0<=a);break}}}finally{wa=!1,Error.prepareStackTrace=t}return(t=n?n.displayName||n.name:"")?Ht(t):""}function A1(n,e){switch(n.tag){case 26:case 27:case 5:return Ht(n.type);case 16:return Ht("Lazy");case 13:return n.child!==e&&e!==null?Ht("Suspense Fallback"):Ht("Suspense");case 19:return Ht("SuspenseList");case 0:case 15:return Ra(n.type,!1);case 11:return Ra(n.type.render,!1);case 1:return Ra(n.type,!0);case 31:return Ht("Activity");default:return""}}function Ni(n){try{var e="",t=null;do e+=A1(n,t),t=n,n=n.return;while(n);return e}catch(o){return`
+`+O[o].replace(" at new "," at ");return n.displayName&&z.includes("<anonymous>")&&(z=z.replace("<anonymous>",n.displayName)),z}while(1<=o&&0<=a);break}}}finally{wa=!1,Error.prepareStackTrace=t}return(t=n?n.displayName||n.name:"")?Ht(t):""}function A1(n,e){switch(n.tag){case 26:case 27:case 5:return Ht(n.type);case 16:return Ht("Lazy");case 13:return n.child!==e&&e!==null?Ht("Suspense Fallback"):Ht("Suspense");case 19:return Ht("SuspenseList");case 0:case 15:return Da(n.type,!1);case 11:return Da(n.type.render,!1);case 1:return Da(n.type,!0);case 31:return Ht("Activity");default:return""}}function ji(n){try{var e="",t=null;do e+=A1(n,t),t=n,n=n.return;while(n);return e}catch(o){return`
 Error generating stack: `+o.message+`
-`+o.stack}}var Da=Object.prototype.hasOwnProperty,Ua=r.unstable_scheduleCallback,Ba=r.unstable_cancelCallback,_1=r.unstable_shouldYield,E1=r.unstable_requestPaint,he=r.unstable_now,T1=r.unstable_getCurrentPriorityLevel,Ci=r.unstable_ImmediatePriority,Mi=r.unstable_UserBlockingPriority,i0=r.unstable_NormalPriority,j1=r.unstable_LowPriority,zi=r.unstable_IdlePriority,N1=r.log,C1=r.unstable_setDisableYieldValue,ro=null,me=null;function ft(n){if(typeof N1=="function"&&C1(n),me&&typeof me.setStrictMode=="function")try{me.setStrictMode(ro,n)}catch{}}var qe=Math.clz32?Math.clz32:w1,M1=Math.log,z1=Math.LN2;function w1(n){return n>>>=0,n===0?32:31-(M1(n)/z1|0)|0}var l0=256,u0=262144,x0=4194304;function Lt(n){var e=n&42;if(e!==0)return e;switch(n&-n){case 1:return 1;case 2:return 2;case 4:return 4;case 8:return 8;case 16:return 16;case 32:return 32;case 64:return 64;case 128:return 128;case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:return n&261888;case 262144:case 524288:case 1048576:case 2097152:return n&3932160;case 4194304:case 8388608:case 16777216:case 33554432:return n&62914560;case 67108864:return 67108864;case 134217728:return 134217728;case 268435456:return 268435456;case 536870912:return 536870912;case 1073741824:return 0;default:return n}}function f0(n,e,t){var o=n.pendingLanes;if(o===0)return 0;var a=0,c=n.suspendedLanes,x=n.pingedLanes;n=n.warmLanes;var p=o&134217727;return p!==0?(o=p&~c,o!==0?a=Lt(o):(x&=p,x!==0?a=Lt(x):t||(t=p&~n,t!==0&&(a=Lt(t))))):(p=o&~c,p!==0?a=Lt(p):x!==0?a=Lt(x):t||(t=o&~n,t!==0&&(a=Lt(t)))),a===0?0:e!==0&&e!==a&&(e&c)===0&&(c=a&-a,t=e&-e,c>=t||c===32&&(t&4194048)!==0)?e:a}function oo(n,e){return(n.pendingLanes&~(n.suspendedLanes&~n.pingedLanes)&e)===0}function R1(n,e){switch(n){case 1:case 2:case 4:case 8:case 64:return e+250;case 16:case 32:case 128:case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:return e+5e3;case 4194304:case 8388608:case 16777216:case 33554432:return-1;case 67108864:case 134217728:case 268435456:case 536870912:case 1073741824:return-1;default:return-1}}function wi(){var n=x0;return x0<<=1,(x0&62914560)===0&&(x0=4194304),n}function Ha(n){for(var e=[],t=0;31>t;t++)e.push(n);return e}function ao(n,e){n.pendingLanes|=e,e!==268435456&&(n.suspendedLanes=0,n.pingedLanes=0,n.warmLanes=0)}function D1(n,e,t,o,a,c){var x=n.pendingLanes;n.pendingLanes=t,n.suspendedLanes=0,n.pingedLanes=0,n.warmLanes=0,n.expiredLanes&=t,n.entangledLanes&=t,n.errorRecoveryDisabledLanes&=t,n.shellSuspendCounter=0;var p=n.entanglements,O=n.expirationTimes,A=n.hiddenUpdates;for(t=x&~t;0<t;){var z=31-qe(t),R=1<<z;p[z]=0,O[z]=-1;var _=A[z];if(_!==null)for(A[z]=null,z=0;z<_.length;z++){var j=_[z];j!==null&&(j.lane&=-536870913)}t&=~R}o!==0&&Ri(n,o,0),c!==0&&a===0&&n.tag!==0&&(n.suspendedLanes|=c&~(x&~e))}function Ri(n,e,t){n.pendingLanes|=e,n.suspendedLanes&=~e;var o=31-qe(e);n.entangledLanes|=e,n.entanglements[o]=n.entanglements[o]|1073741824|t&261930}function Di(n,e){var t=n.entangledLanes|=e;for(n=n.entanglements;t;){var o=31-qe(t),a=1<<o;a&e|n[o]&e&&(n[o]|=e),t&=~a}}function Ui(n,e){var t=e&-e;return t=(t&42)!==0?1:La(t),(t&(n.suspendedLanes|e))!==0?0:t}function La(n){switch(n){case 2:n=1;break;case 8:n=4;break;case 32:n=16;break;case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:case 4194304:case 8388608:case 16777216:case 33554432:n=128;break;case 268435456:n=134217728;break;default:n=0}return n}function Ya(n){return n&=-n,2<n?8<n?(n&134217727)!==0?32:268435456:8:2}function Bi(){var n=H.p;return n!==0?n:(n=window.event,n===void 0?32:bf(n.type))}function Hi(n,e){var t=H.p;try{return H.p=n,e()}finally{H.p=t}}var st=Math.random().toString(36).slice(2),Fn="__reactFiber$"+st,ce="__reactProps$"+st,lr="__reactContainer$"+st,Ka="__reactEvents$"+st,U1="__reactListeners$"+st,B1="__reactHandles$"+st,Li="__reactResources$"+st,co="__reactMarker$"+st;function Ga(n){delete n[Fn],delete n[ce],delete n[Ka],delete n[U1],delete n[B1]}function ur(n){var e=n[Fn];if(e)return e;for(var t=n.parentNode;t;){if(e=t[lr]||t[Fn]){if(t=e.alternate,e.child!==null||t!==null&&t.child!==null)for(n=lf(n);n!==null;){if(t=n[Fn])return t;n=lf(n)}return e}n=t,t=n.parentNode}return null}function xr(n){if(n=n[Fn]||n[lr]){var e=n.tag;if(e===5||e===6||e===13||e===31||e===26||e===27||e===3)return n}return null}function io(n){var e=n.tag;if(e===5||e===26||e===27||e===6)return n.stateNode;throw Error(l(33))}function fr(n){var e=n[Li];return e||(e=n[Li]={hoistableStyles:new Map,hoistableScripts:new Map}),e}function Vn(n){n[co]=!0}var Yi=new Set,Ki={};function Yt(n,e){sr(n,e),sr(n+"Capture",e)}function sr(n,e){for(Ki[n]=e,n=0;n<e.length;n++)Yi.add(e[n])}var H1=RegExp("^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$"),Gi={},Qi={};function L1(n){return Da.call(Qi,n)?!0:Da.call(Gi,n)?!1:H1.test(n)?Qi[n]=!0:(Gi[n]=!0,!1)}function s0(n,e,t){if(L1(e))if(t===null)n.removeAttribute(e);else{switch(typeof t){case"undefined":case"function":case"symbol":n.removeAttribute(e);return;case"boolean":var o=e.toLowerCase().slice(0,5);if(o!=="data-"&&o!=="aria-"){n.removeAttribute(e);return}}n.setAttribute(e,""+t)}}function p0(n,e,t){if(t===null)n.removeAttribute(e);else{switch(typeof t){case"undefined":case"function":case"symbol":case"boolean":n.removeAttribute(e);return}n.setAttribute(e,""+t)}}function Ve(n,e,t,o){if(o===null)n.removeAttribute(t);else{switch(typeof o){case"undefined":case"function":case"symbol":case"boolean":n.removeAttribute(t);return}n.setAttributeNS(e,t,""+o)}}function Ae(n){switch(typeof n){case"bigint":case"boolean":case"number":case"string":case"undefined":return n;case"object":return n;default:return""}}function Vi(n){var e=n.type;return(n=n.nodeName)&&n.toLowerCase()==="input"&&(e==="checkbox"||e==="radio")}function Y1(n,e,t){var o=Object.getOwnPropertyDescriptor(n.constructor.prototype,e);if(!n.hasOwnProperty(e)&&typeof o<"u"&&typeof o.get=="function"&&typeof o.set=="function"){var a=o.get,c=o.set;return Object.defineProperty(n,e,{configurable:!0,get:function(){return a.call(this)},set:function(x){t=""+x,c.call(this,x)}}),Object.defineProperty(n,e,{enumerable:o.enumerable}),{getValue:function(){return t},setValue:function(x){t=""+x},stopTracking:function(){n._valueTracker=null,delete n[e]}}}}function Qa(n){if(!n._valueTracker){var e=Vi(n)?"checked":"value";n._valueTracker=Y1(n,e,""+n[e])}}function Zi(n){if(!n)return!1;var e=n._valueTracker;if(!e)return!0;var t=e.getValue(),o="";return n&&(o=Vi(n)?n.checked?"true":"false":n.value),n=o,n!==t?(e.setValue(n),!0):!1}function y0(n){if(n=n||(typeof document<"u"?document:void 0),typeof n>"u")return null;try{return n.activeElement||n.body}catch{return n.body}}var K1=/[\n"\\]/g;function _e(n){return n.replace(K1,function(e){return"\\"+e.charCodeAt(0).toString(16)+" "})}function Va(n,e,t,o,a,c,x,p){n.name="",x!=null&&typeof x!="function"&&typeof x!="symbol"&&typeof x!="boolean"?n.type=x:n.removeAttribute("type"),e!=null?x==="number"?(e===0&&n.value===""||n.value!=e)&&(n.value=""+Ae(e)):n.value!==""+Ae(e)&&(n.value=""+Ae(e)):x!=="submit"&&x!=="reset"||n.removeAttribute("value"),e!=null?Za(n,x,Ae(e)):t!=null?Za(n,x,Ae(t)):o!=null&&n.removeAttribute("value"),a==null&&c!=null&&(n.defaultChecked=!!c),a!=null&&(n.checked=a&&typeof a!="function"&&typeof a!="symbol"),p!=null&&typeof p!="function"&&typeof p!="symbol"&&typeof p!="boolean"?n.name=""+Ae(p):n.removeAttribute("name")}function Fi(n,e,t,o,a,c,x,p){if(c!=null&&typeof c!="function"&&typeof c!="symbol"&&typeof c!="boolean"&&(n.type=c),e!=null||t!=null){if(!(c!=="submit"&&c!=="reset"||e!=null)){Qa(n);return}t=t!=null?""+Ae(t):"",e=e!=null?""+Ae(e):t,p||e===n.value||(n.value=e),n.defaultValue=e}o=o??a,o=typeof o!="function"&&typeof o!="symbol"&&!!o,n.checked=p?n.checked:!!o,n.defaultChecked=!!o,x!=null&&typeof x!="function"&&typeof x!="symbol"&&typeof x!="boolean"&&(n.name=x),Qa(n)}function Za(n,e,t){e==="number"&&y0(n.ownerDocument)===n||n.defaultValue===""+t||(n.defaultValue=""+t)}function pr(n,e,t,o){if(n=n.options,e){e={};for(var a=0;a<t.length;a++)e["$"+t[a]]=!0;for(t=0;t<n.length;t++)a=e.hasOwnProperty("$"+n[t].value),n[t].selected!==a&&(n[t].selected=a),a&&o&&(n[t].defaultSelected=!0)}else{for(t=""+Ae(t),e=null,a=0;a<n.length;a++){if(n[a].value===t){n[a].selected=!0,o&&(n[a].defaultSelected=!0);return}e!==null||n[a].disabled||(e=n[a])}e!==null&&(e.selected=!0)}}function ki(n,e,t){if(e!=null&&(e=""+Ae(e),e!==n.value&&(n.value=e),t==null)){n.defaultValue!==e&&(n.defaultValue=e);return}n.defaultValue=t!=null?""+Ae(t):""}function Ji(n,e,t,o){if(e==null){if(o!=null){if(t!=null)throw Error(l(92));if(Pn(o)){if(1<o.length)throw Error(l(93));o=o[0]}t=o}t==null&&(t=""),e=t}t=Ae(e),n.defaultValue=t,o=n.textContent,o===t&&o!==""&&o!==null&&(n.value=o),Qa(n)}function yr(n,e){if(e){var t=n.firstChild;if(t&&t===n.lastChild&&t.nodeType===3){t.nodeValue=e;return}}n.textContent=e}var G1=new Set("animationIterationCount aspectRatio borderImageOutset borderImageSlice borderImageWidth boxFlex boxFlexGroup boxOrdinalGroup columnCount columns flex flexGrow flexPositive flexShrink flexNegative flexOrder gridArea gridRow gridRowEnd gridRowSpan gridRowStart gridColumn gridColumnEnd gridColumnSpan gridColumnStart fontWeight lineClamp lineHeight opacity order orphans scale tabSize widows zIndex zoom fillOpacity floodOpacity stopOpacity strokeDasharray strokeDashoffset strokeMiterlimit strokeOpacity strokeWidth MozAnimationIterationCount MozBoxFlex MozBoxFlexGroup MozLineClamp msAnimationIterationCount msFlex msZoom msFlexGrow msFlexNegative msFlexOrder msFlexPositive msFlexShrink msGridColumn msGridColumnSpan msGridRow msGridRowSpan WebkitAnimationIterationCount WebkitBoxFlex WebKitBoxFlexGroup WebkitBoxOrdinalGroup WebkitColumnCount WebkitColumns WebkitFlex WebkitFlexGrow WebkitFlexPositive WebkitFlexShrink WebkitLineClamp".split(" "));function $i(n,e,t){var o=e.indexOf("--")===0;t==null||typeof t=="boolean"||t===""?o?n.setProperty(e,""):e==="float"?n.cssFloat="":n[e]="":o?n.setProperty(e,t):typeof t!="number"||t===0||G1.has(e)?e==="float"?n.cssFloat=t:n[e]=(""+t).trim():n[e]=t+"px"}function Wi(n,e,t){if(e!=null&&typeof e!="object")throw Error(l(62));if(n=n.style,t!=null){for(var o in t)!t.hasOwnProperty(o)||e!=null&&e.hasOwnProperty(o)||(o.indexOf("--")===0?n.setProperty(o,""):o==="float"?n.cssFloat="":n[o]="");for(var a in e)o=e[a],e.hasOwnProperty(a)&&t[a]!==o&&$i(n,a,o)}else for(var c in e)e.hasOwnProperty(c)&&$i(n,c,e[c])}function Fa(n){if(n.indexOf("-")===-1)return!1;switch(n){case"annotation-xml":case"color-profile":case"font-face":case"font-face-src":case"font-face-uri":case"font-face-format":case"font-face-name":case"missing-glyph":return!1;default:return!0}}var Q1=new Map([["acceptCharset","accept-charset"],["htmlFor","for"],["httpEquiv","http-equiv"],["crossOrigin","crossorigin"],["accentHeight","accent-height"],["alignmentBaseline","alignment-baseline"],["arabicForm","arabic-form"],["baselineShift","baseline-shift"],["capHeight","cap-height"],["clipPath","clip-path"],["clipRule","clip-rule"],["colorInterpolation","color-interpolation"],["colorInterpolationFilters","color-interpolation-filters"],["colorProfile","color-profile"],["colorRendering","color-rendering"],["dominantBaseline","dominant-baseline"],["enableBackground","enable-background"],["fillOpacity","fill-opacity"],["fillRule","fill-rule"],["floodColor","flood-color"],["floodOpacity","flood-opacity"],["fontFamily","font-family"],["fontSize","font-size"],["fontSizeAdjust","font-size-adjust"],["fontStretch","font-stretch"],["fontStyle","font-style"],["fontVariant","font-variant"],["fontWeight","font-weight"],["glyphName","glyph-name"],["glyphOrientationHorizontal","glyph-orientation-horizontal"],["glyphOrientationVertical","glyph-orientation-vertical"],["horizAdvX","horiz-adv-x"],["horizOriginX","horiz-origin-x"],["imageRendering","image-rendering"],["letterSpacing","letter-spacing"],["lightingColor","lighting-color"],["markerEnd","marker-end"],["markerMid","marker-mid"],["markerStart","marker-start"],["overlinePosition","overline-position"],["overlineThickness","overline-thickness"],["paintOrder","paint-order"],["panose-1","panose-1"],["pointerEvents","pointer-events"],["renderingIntent","rendering-intent"],["shapeRendering","shape-rendering"],["stopColor","stop-color"],["stopOpacity","stop-opacity"],["strikethroughPosition","strikethrough-position"],["strikethroughThickness","strikethrough-thickness"],["strokeDasharray","stroke-dasharray"],["strokeDashoffset","stroke-dashoffset"],["strokeLinecap","stroke-linecap"],["strokeLinejoin","stroke-linejoin"],["strokeMiterlimit","stroke-miterlimit"],["strokeOpacity","stroke-opacity"],["strokeWidth","stroke-width"],["textAnchor","text-anchor"],["textDecoration","text-decoration"],["textRendering","text-rendering"],["transformOrigin","transform-origin"],["underlinePosition","underline-position"],["underlineThickness","underline-thickness"],["unicodeBidi","unicode-bidi"],["unicodeRange","unicode-range"],["unitsPerEm","units-per-em"],["vAlphabetic","v-alphabetic"],["vHanging","v-hanging"],["vIdeographic","v-ideographic"],["vMathematical","v-mathematical"],["vectorEffect","vector-effect"],["vertAdvY","vert-adv-y"],["vertOriginX","vert-origin-x"],["vertOriginY","vert-origin-y"],["wordSpacing","word-spacing"],["writingMode","writing-mode"],["xmlnsXlink","xmlns:xlink"],["xHeight","x-height"]]),V1=/^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;function h0(n){return V1.test(""+n)?"javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')":n}function Ze(){}var ka=null;function Ja(n){return n=n.target||n.srcElement||window,n.correspondingUseElement&&(n=n.correspondingUseElement),n.nodeType===3?n.parentNode:n}var hr=null,mr=null;function Ii(n){var e=xr(n);if(e&&(n=e.stateNode)){var t=n[ce]||null;n:switch(n=e.stateNode,e.type){case"input":if(Va(n,t.value,t.defaultValue,t.defaultValue,t.checked,t.defaultChecked,t.type,t.name),e=t.name,t.type==="radio"&&e!=null){for(t=n;t.parentNode;)t=t.parentNode;for(t=t.querySelectorAll('input[name="'+_e(""+e)+'"][type="radio"]'),e=0;e<t.length;e++){var o=t[e];if(o!==n&&o.form===n.form){var a=o[ce]||null;if(!a)throw Error(l(90));Va(o,a.value,a.defaultValue,a.defaultValue,a.checked,a.defaultChecked,a.type,a.name)}}for(e=0;e<t.length;e++)o=t[e],o.form===n.form&&Zi(o)}break n;case"textarea":ki(n,t.value,t.defaultValue);break n;case"select":e=t.value,e!=null&&pr(n,!!t.multiple,e,!1)}}}var $a=!1;function Pi(n,e,t){if($a)return n(e,t);$a=!0;try{var o=n(e);return o}finally{if($a=!1,(hr!==null||mr!==null)&&(ta(),hr&&(e=hr,n=mr,mr=hr=null,Ii(e),n)))for(e=0;e<n.length;e++)Ii(n[e])}}function lo(n,e){var t=n.stateNode;if(t===null)return null;var o=t[ce]||null;if(o===null)return null;t=o[e];n:switch(e){case"onClick":case"onClickCapture":case"onDoubleClick":case"onDoubleClickCapture":case"onMouseDown":case"onMouseDownCapture":case"onMouseMove":case"onMouseMoveCapture":case"onMouseUp":case"onMouseUpCapture":case"onMouseEnter":(o=!o.disabled)||(n=n.type,o=!(n==="button"||n==="input"||n==="select"||n==="textarea")),n=!o;break n;default:n=!1}if(n)return null;if(t&&typeof t!="function")throw Error(l(231,e,typeof t));return t}var Fe=!(typeof window>"u"||typeof window.document>"u"||typeof window.document.createElement>"u"),Wa=!1;if(Fe)try{var uo={};Object.defineProperty(uo,"passive",{get:function(){Wa=!0}}),window.addEventListener("test",uo,uo),window.removeEventListener("test",uo,uo)}catch{Wa=!1}var pt=null,Ia=null,m0=null;function nl(){if(m0)return m0;var n,e=Ia,t=e.length,o,a="value"in pt?pt.value:pt.textContent,c=a.length;for(n=0;n<t&&e[n]===a[n];n++);var x=t-n;for(o=1;o<=x&&e[t-o]===a[c-o];o++);return m0=a.slice(n,1<o?1-o:void 0)}function q0(n){var e=n.keyCode;return"charCode"in n?(n=n.charCode,n===0&&e===13&&(n=13)):n=e,n===10&&(n=13),32<=n||n===13?n:0}function d0(){return!0}function el(){return!1}function ie(n){function e(t,o,a,c,x){this._reactName=t,this._targetInst=a,this.type=o,this.nativeEvent=c,this.target=x,this.currentTarget=null;for(var p in n)n.hasOwnProperty(p)&&(t=n[p],this[p]=t?t(c):c[p]);return this.isDefaultPrevented=(c.defaultPrevented!=null?c.defaultPrevented:c.returnValue===!1)?d0:el,this.isPropagationStopped=el,this}return v(e.prototype,{preventDefault:function(){this.defaultPrevented=!0;var t=this.nativeEvent;t&&(t.preventDefault?t.preventDefault():typeof t.returnValue!="unknown"&&(t.returnValue=!1),this.isDefaultPrevented=d0)},stopPropagation:function(){var t=this.nativeEvent;t&&(t.stopPropagation?t.stopPropagation():typeof t.cancelBubble!="unknown"&&(t.cancelBubble=!0),this.isPropagationStopped=d0)},persist:function(){},isPersistent:d0}),e}var Kt={eventPhase:0,bubbles:0,cancelable:0,timeStamp:function(n){return n.timeStamp||Date.now()},defaultPrevented:0,isTrusted:0},O0=ie(Kt),xo=v({},Kt,{view:0,detail:0}),Z1=ie(xo),Pa,nc,fo,X0=v({},xo,{screenX:0,screenY:0,clientX:0,clientY:0,pageX:0,pageY:0,ctrlKey:0,shiftKey:0,altKey:0,metaKey:0,getModifierState:tc,button:0,buttons:0,relatedTarget:function(n){return n.relatedTarget===void 0?n.fromElement===n.srcElement?n.toElement:n.fromElement:n.relatedTarget},movementX:function(n){return"movementX"in n?n.movementX:(n!==fo&&(fo&&n.type==="mousemove"?(Pa=n.screenX-fo.screenX,nc=n.screenY-fo.screenY):nc=Pa=0,fo=n),Pa)},movementY:function(n){return"movementY"in n?n.movementY:nc}}),tl=ie(X0),F1=v({},X0,{dataTransfer:0}),k1=ie(F1),J1=v({},xo,{relatedTarget:0}),ec=ie(J1),$1=v({},Kt,{animationName:0,elapsedTime:0,pseudoElement:0}),W1=ie($1),I1=v({},Kt,{clipboardData:function(n){return"clipboardData"in n?n.clipboardData:window.clipboardData}}),P1=ie(I1),np=v({},Kt,{data:0}),rl=ie(np),ep={Esc:"Escape",Spacebar:" ",Left:"ArrowLeft",Up:"ArrowUp",Right:"ArrowRight",Down:"ArrowDown",Del:"Delete",Win:"OS",Menu:"ContextMenu",Apps:"ContextMenu",Scroll:"ScrollLock",MozPrintableKey:"Unidentified"},tp={8:"Backspace",9:"Tab",12:"Clear",13:"Enter",16:"Shift",17:"Control",18:"Alt",19:"Pause",20:"CapsLock",27:"Escape",32:" ",33:"PageUp",34:"PageDown",35:"End",36:"Home",37:"ArrowLeft",38:"ArrowUp",39:"ArrowRight",40:"ArrowDown",45:"Insert",46:"Delete",112:"F1",113:"F2",114:"F3",115:"F4",116:"F5",117:"F6",118:"F7",119:"F8",120:"F9",121:"F10",122:"F11",123:"F12",144:"NumLock",145:"ScrollLock",224:"Meta"},rp={Alt:"altKey",Control:"ctrlKey",Meta:"metaKey",Shift:"shiftKey"};function op(n){var e=this.nativeEvent;return e.getModifierState?e.getModifierState(n):(n=rp[n])?!!e[n]:!1}function tc(){return op}var ap=v({},xo,{key:function(n){if(n.key){var e=ep[n.key]||n.key;if(e!=="Unidentified")return e}return n.type==="keypress"?(n=q0(n),n===13?"Enter":String.fromCharCode(n)):n.type==="keydown"||n.type==="keyup"?tp[n.keyCode]||"Unidentified":""},code:0,location:0,ctrlKey:0,shiftKey:0,altKey:0,metaKey:0,repeat:0,locale:0,getModifierState:tc,charCode:function(n){return n.type==="keypress"?q0(n):0},keyCode:function(n){return n.type==="keydown"||n.type==="keyup"?n.keyCode:0},which:function(n){return n.type==="keypress"?q0(n):n.type==="keydown"||n.type==="keyup"?n.keyCode:0}}),cp=ie(ap),ip=v({},X0,{pointerId:0,width:0,height:0,pressure:0,tangentialPressure:0,tiltX:0,tiltY:0,twist:0,pointerType:0,isPrimary:0}),ol=ie(ip),lp=v({},xo,{touches:0,targetTouches:0,changedTouches:0,altKey:0,metaKey:0,ctrlKey:0,shiftKey:0,getModifierState:tc}),up=ie(lp),xp=v({},Kt,{propertyName:0,elapsedTime:0,pseudoElement:0}),fp=ie(xp),sp=v({},X0,{deltaX:function(n){return"deltaX"in n?n.deltaX:"wheelDeltaX"in n?-n.wheelDeltaX:0},deltaY:function(n){return"deltaY"in n?n.deltaY:"wheelDeltaY"in n?-n.wheelDeltaY:"wheelDelta"in n?-n.wheelDelta:0},deltaZ:0,deltaMode:0}),pp=ie(sp),yp=v({},Kt,{newState:0,oldState:0}),hp=ie(yp),mp=[9,13,27,32],rc=Fe&&"CompositionEvent"in window,so=null;Fe&&"documentMode"in document&&(so=document.documentMode);var qp=Fe&&"TextEvent"in window&&!so,al=Fe&&(!rc||so&&8<so&&11>=so),cl=" ",il=!1;function ll(n,e){switch(n){case"keyup":return mp.indexOf(e.keyCode)!==-1;case"keydown":return e.keyCode!==229;case"keypress":case"mousedown":case"focusout":return!0;default:return!1}}function ul(n){return n=n.detail,typeof n=="object"&&"data"in n?n.data:null}var qr=!1;function dp(n,e){switch(n){case"compositionend":return ul(e);case"keypress":return e.which!==32?null:(il=!0,cl);case"textInput":return n=e.data,n===cl&&il?null:n;default:return null}}function Op(n,e){if(qr)return n==="compositionend"||!rc&&ll(n,e)?(n=nl(),m0=Ia=pt=null,qr=!1,n):null;switch(n){case"paste":return null;case"keypress":if(!(e.ctrlKey||e.altKey||e.metaKey)||e.ctrlKey&&e.altKey){if(e.char&&1<e.char.length)return e.char;if(e.which)return String.fromCharCode(e.which)}return null;case"compositionend":return al&&e.locale!=="ko"?null:e.data;default:return null}}var Xp={color:!0,date:!0,datetime:!0,"datetime-local":!0,email:!0,month:!0,number:!0,password:!0,range:!0,search:!0,tel:!0,text:!0,time:!0,url:!0,week:!0};function xl(n){var e=n&&n.nodeName&&n.nodeName.toLowerCase();return e==="input"?!!Xp[n.type]:e==="textarea"}function fl(n,e,t,o){hr?mr?mr.push(o):mr=[o]:hr=o,e=ua(e,"onChange"),0<e.length&&(t=new O0("onChange","change",null,t,o),n.push({event:t,listeners:e}))}var po=null,yo=null;function vp(n){Fx(n,0)}function v0(n){var e=io(n);if(Zi(e))return n}function sl(n,e){if(n==="change")return e}var pl=!1;if(Fe){var oc;if(Fe){var ac="oninput"in document;if(!ac){var yl=document.createElement("div");yl.setAttribute("oninput","return;"),ac=typeof yl.oninput=="function"}oc=ac}else oc=!1;pl=oc&&(!document.documentMode||9<document.documentMode)}function hl(){po&&(po.detachEvent("onpropertychange",ml),yo=po=null)}function ml(n){if(n.propertyName==="value"&&v0(yo)){var e=[];fl(e,yo,n,Ja(n)),Pi(vp,e)}}function gp(n,e,t){n==="focusin"?(hl(),po=e,yo=t,po.attachEvent("onpropertychange",ml)):n==="focusout"&&hl()}function Sp(n){if(n==="selectionchange"||n==="keyup"||n==="keydown")return v0(yo)}function bp(n,e){if(n==="click")return v0(e)}function Ap(n,e){if(n==="input"||n==="change")return v0(e)}function _p(n,e){return n===e&&(n!==0||1/n===1/e)||n!==n&&e!==e}var de=typeof Object.is=="function"?Object.is:_p;function ho(n,e){if(de(n,e))return!0;if(typeof n!="object"||n===null||typeof e!="object"||e===null)return!1;var t=Object.keys(n),o=Object.keys(e);if(t.length!==o.length)return!1;for(o=0;o<t.length;o++){var a=t[o];if(!Da.call(e,a)||!de(n[a],e[a]))return!1}return!0}function ql(n){for(;n&&n.firstChild;)n=n.firstChild;return n}function dl(n,e){var t=ql(n);n=0;for(var o;t;){if(t.nodeType===3){if(o=n+t.textContent.length,n<=e&&o>=e)return{node:t,offset:e-n};n=o}n:{for(;t;){if(t.nextSibling){t=t.nextSibling;break n}t=t.parentNode}t=void 0}t=ql(t)}}function Ol(n,e){return n&&e?n===e?!0:n&&n.nodeType===3?!1:e&&e.nodeType===3?Ol(n,e.parentNode):"contains"in n?n.contains(e):n.compareDocumentPosition?!!(n.compareDocumentPosition(e)&16):!1:!1}function Xl(n){n=n!=null&&n.ownerDocument!=null&&n.ownerDocument.defaultView!=null?n.ownerDocument.defaultView:window;for(var e=y0(n.document);e instanceof n.HTMLIFrameElement;){try{var t=typeof e.contentWindow.location.href=="string"}catch{t=!1}if(t)n=e.contentWindow;else break;e=y0(n.document)}return e}function cc(n){var e=n&&n.nodeName&&n.nodeName.toLowerCase();return e&&(e==="input"&&(n.type==="text"||n.type==="search"||n.type==="tel"||n.type==="url"||n.type==="password")||e==="textarea"||n.contentEditable==="true")}var Ep=Fe&&"documentMode"in document&&11>=document.documentMode,dr=null,ic=null,mo=null,lc=!1;function vl(n,e,t){var o=t.window===t?t.document:t.nodeType===9?t:t.ownerDocument;lc||dr==null||dr!==y0(o)||(o=dr,"selectionStart"in o&&cc(o)?o={start:o.selectionStart,end:o.selectionEnd}:(o=(o.ownerDocument&&o.ownerDocument.defaultView||window).getSelection(),o={anchorNode:o.anchorNode,anchorOffset:o.anchorOffset,focusNode:o.focusNode,focusOffset:o.focusOffset}),mo&&ho(mo,o)||(mo=o,o=ua(ic,"onSelect"),0<o.length&&(e=new O0("onSelect","select",null,e,t),n.push({event:e,listeners:o}),e.target=dr)))}function Gt(n,e){var t={};return t[n.toLowerCase()]=e.toLowerCase(),t["Webkit"+n]="webkit"+e,t["Moz"+n]="moz"+e,t}var Or={animationend:Gt("Animation","AnimationEnd"),animationiteration:Gt("Animation","AnimationIteration"),animationstart:Gt("Animation","AnimationStart"),transitionrun:Gt("Transition","TransitionRun"),transitionstart:Gt("Transition","TransitionStart"),transitioncancel:Gt("Transition","TransitionCancel"),transitionend:Gt("Transition","TransitionEnd")},uc={},gl={};Fe&&(gl=document.createElement("div").style,"AnimationEvent"in window||(delete Or.animationend.animation,delete Or.animationiteration.animation,delete Or.animationstart.animation),"TransitionEvent"in window||delete Or.transitionend.transition);function Qt(n){if(uc[n])return uc[n];if(!Or[n])return n;var e=Or[n],t;for(t in e)if(e.hasOwnProperty(t)&&t in gl)return uc[n]=e[t];return n}var Sl=Qt("animationend"),bl=Qt("animationiteration"),Al=Qt("animationstart"),Tp=Qt("transitionrun"),jp=Qt("transitionstart"),Np=Qt("transitioncancel"),_l=Qt("transitionend"),El=new Map,xc="abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(" ");xc.push("scrollEnd");function De(n,e){El.set(n,e),Yt(e,[n])}var g0=typeof reportError=="function"?reportError:function(n){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var e=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof n=="object"&&n!==null&&typeof n.message=="string"?String(n.message):String(n),error:n});if(!window.dispatchEvent(e))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",n);return}console.error(n)},Ee=[],Xr=0,fc=0;function S0(){for(var n=Xr,e=fc=Xr=0;e<n;){var t=Ee[e];Ee[e++]=null;var o=Ee[e];Ee[e++]=null;var a=Ee[e];Ee[e++]=null;var c=Ee[e];if(Ee[e++]=null,o!==null&&a!==null){var x=o.pending;x===null?a.next=a:(a.next=x.next,x.next=a),o.pending=a}c!==0&&Tl(t,a,c)}}function b0(n,e,t,o){Ee[Xr++]=n,Ee[Xr++]=e,Ee[Xr++]=t,Ee[Xr++]=o,fc|=o,n.lanes|=o,n=n.alternate,n!==null&&(n.lanes|=o)}function sc(n,e,t,o){return b0(n,e,t,o),A0(n)}function Vt(n,e){return b0(n,null,null,e),A0(n)}function Tl(n,e,t){n.lanes|=t;var o=n.alternate;o!==null&&(o.lanes|=t);for(var a=!1,c=n.return;c!==null;)c.childLanes|=t,o=c.alternate,o!==null&&(o.childLanes|=t),c.tag===22&&(n=c.stateNode,n===null||n._visibility&1||(a=!0)),n=c,c=c.return;return n.tag===3?(c=n.stateNode,a&&e!==null&&(a=31-qe(t),n=c.hiddenUpdates,o=n[a],o===null?n[a]=[e]:o.push(e),e.lane=t|536870912),c):null}function A0(n){if(50<Ho)throw Ho=0,v2=null,Error(l(185));for(var e=n.return;e!==null;)n=e,e=n.return;return n.tag===3?n.stateNode:null}var vr={};function Cp(n,e,t,o){this.tag=n,this.key=t,this.sibling=this.child=this.return=this.stateNode=this.type=this.elementType=null,this.index=0,this.refCleanup=this.ref=null,this.pendingProps=e,this.dependencies=this.memoizedState=this.updateQueue=this.memoizedProps=null,this.mode=o,this.subtreeFlags=this.flags=0,this.deletions=null,this.childLanes=this.lanes=0,this.alternate=null}function Oe(n,e,t,o){return new Cp(n,e,t,o)}function pc(n){return n=n.prototype,!(!n||!n.isReactComponent)}function ke(n,e){var t=n.alternate;return t===null?(t=Oe(n.tag,e,n.key,n.mode),t.elementType=n.elementType,t.type=n.type,t.stateNode=n.stateNode,t.alternate=n,n.alternate=t):(t.pendingProps=e,t.type=n.type,t.flags=0,t.subtreeFlags=0,t.deletions=null),t.flags=n.flags&65011712,t.childLanes=n.childLanes,t.lanes=n.lanes,t.child=n.child,t.memoizedProps=n.memoizedProps,t.memoizedState=n.memoizedState,t.updateQueue=n.updateQueue,e=n.dependencies,t.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext},t.sibling=n.sibling,t.index=n.index,t.ref=n.ref,t.refCleanup=n.refCleanup,t}function jl(n,e){n.flags&=65011714;var t=n.alternate;return t===null?(n.childLanes=0,n.lanes=e,n.child=null,n.subtreeFlags=0,n.memoizedProps=null,n.memoizedState=null,n.updateQueue=null,n.dependencies=null,n.stateNode=null):(n.childLanes=t.childLanes,n.lanes=t.lanes,n.child=t.child,n.subtreeFlags=0,n.deletions=null,n.memoizedProps=t.memoizedProps,n.memoizedState=t.memoizedState,n.updateQueue=t.updateQueue,n.type=t.type,e=t.dependencies,n.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext}),n}function _0(n,e,t,o,a,c){var x=0;if(o=n,typeof n=="function")pc(n)&&(x=1);else if(typeof n=="string")x=Dy(n,t,K.current)?26:n==="html"||n==="head"||n==="body"?27:5;else n:switch(n){case vn:return n=Oe(31,t,e,a),n.elementType=vn,n.lanes=c,n;case B:return Zt(t.children,a,c,e);case $:x=8,a|=24;break;case en:return n=Oe(12,t,e,a|2),n.elementType=en,n.lanes=c,n;case on:return n=Oe(13,t,e,a),n.elementType=on,n.lanes=c,n;case Y:return n=Oe(19,t,e,a),n.elementType=Y,n.lanes=c,n;default:if(typeof n=="object"&&n!==null)switch(n.$$typeof){case tn:x=10;break n;case Q:x=9;break n;case un:x=11;break n;case V:x=14;break n;case U:x=16,o=null;break n}x=29,t=Error(l(130,n===null?"null":typeof n,"")),o=null}return e=Oe(x,t,e,a),e.elementType=n,e.type=o,e.lanes=c,e}function Zt(n,e,t,o){return n=Oe(7,n,o,e),n.lanes=t,n}function yc(n,e,t){return n=Oe(6,n,null,e),n.lanes=t,n}function Nl(n){var e=Oe(18,null,null,0);return e.stateNode=n,e}function hc(n,e,t){return e=Oe(4,n.children!==null?n.children:[],n.key,e),e.lanes=t,e.stateNode={containerInfo:n.containerInfo,pendingChildren:null,implementation:n.implementation},e}var Cl=new WeakMap;function Te(n,e){if(typeof n=="object"&&n!==null){var t=Cl.get(n);return t!==void 0?t:(e={value:n,source:e,stack:Ni(e)},Cl.set(n,e),e)}return{value:n,source:e,stack:Ni(e)}}var gr=[],Sr=0,E0=null,qo=0,je=[],Ne=0,yt=null,Le=1,Ye="";function Je(n,e){gr[Sr++]=qo,gr[Sr++]=E0,E0=n,qo=e}function Ml(n,e,t){je[Ne++]=Le,je[Ne++]=Ye,je[Ne++]=yt,yt=n;var o=Le;n=Ye;var a=32-qe(o)-1;o&=~(1<<a),t+=1;var c=32-qe(e)+a;if(30<c){var x=a-a%5;c=(o&(1<<x)-1).toString(32),o>>=x,a-=x,Le=1<<32-qe(e)+a|t<<a|o,Ye=c+n}else Le=1<<c|t<<a|o,Ye=n}function mc(n){n.return!==null&&(Je(n,1),Ml(n,1,0))}function qc(n){for(;n===E0;)E0=gr[--Sr],gr[Sr]=null,qo=gr[--Sr],gr[Sr]=null;for(;n===yt;)yt=je[--Ne],je[Ne]=null,Ye=je[--Ne],je[Ne]=null,Le=je[--Ne],je[Ne]=null}function zl(n,e){je[Ne++]=Le,je[Ne++]=Ye,je[Ne++]=yt,Le=e.id,Ye=e.overflow,yt=n}var kn=null,Nn=null,hn=!1,ht=null,Ce=!1,dc=Error(l(519));function mt(n){var e=Error(l(418,1<arguments.length&&arguments[1]!==void 0&&arguments[1]?"text":"HTML",""));throw Oo(Te(e,n)),dc}function wl(n){var e=n.stateNode,t=n.type,o=n.memoizedProps;switch(e[Fn]=n,e[ce]=o,t){case"dialog":sn("cancel",e),sn("close",e);break;case"iframe":case"object":case"embed":sn("load",e);break;case"video":case"audio":for(t=0;t<Yo.length;t++)sn(Yo[t],e);break;case"source":sn("error",e);break;case"img":case"image":case"link":sn("error",e),sn("load",e);break;case"details":sn("toggle",e);break;case"input":sn("invalid",e),Fi(e,o.value,o.defaultValue,o.checked,o.defaultChecked,o.type,o.name,!0);break;case"select":sn("invalid",e);break;case"textarea":sn("invalid",e),Ji(e,o.value,o.defaultValue,o.children)}t=o.children,typeof t!="string"&&typeof t!="number"&&typeof t!="bigint"||e.textContent===""+t||o.suppressHydrationWarning===!0||Wx(e.textContent,t)?(o.popover!=null&&(sn("beforetoggle",e),sn("toggle",e)),o.onScroll!=null&&sn("scroll",e),o.onScrollEnd!=null&&sn("scrollend",e),o.onClick!=null&&(e.onclick=Ze),e=!0):e=!1,e||mt(n,!0)}function Rl(n){for(kn=n.return;kn;)switch(kn.tag){case 5:case 31:case 13:Ce=!1;return;case 27:case 3:Ce=!0;return;default:kn=kn.return}}function br(n){if(n!==kn)return!1;if(!hn)return Rl(n),hn=!0,!1;var e=n.tag,t;if((t=e!==3&&e!==27)&&((t=e===5)&&(t=n.type,t=!(t!=="form"&&t!=="button")||D2(n.type,n.memoizedProps)),t=!t),t&&Nn&&mt(n),Rl(n),e===13){if(n=n.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(317));Nn=cf(n)}else if(e===31){if(n=n.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(317));Nn=cf(n)}else e===27?(e=Nn,Nt(n.type)?(n=Y2,Y2=null,Nn=n):Nn=e):Nn=kn?ze(n.stateNode.nextSibling):null;return!0}function Ft(){Nn=kn=null,hn=!1}function Oc(){var n=ht;return n!==null&&(fe===null?fe=n:fe.push.apply(fe,n),ht=null),n}function Oo(n){ht===null?ht=[n]:ht.push(n)}var Xc=m(null),kt=null,$e=null;function qt(n,e,t){L(Xc,e._currentValue),e._currentValue=t}function We(n){n._currentValue=Xc.current,N(Xc)}function vc(n,e,t){for(;n!==null;){var o=n.alternate;if((n.childLanes&e)!==e?(n.childLanes|=e,o!==null&&(o.childLanes|=e)):o!==null&&(o.childLanes&e)!==e&&(o.childLanes|=e),n===t)break;n=n.return}}function gc(n,e,t,o){var a=n.child;for(a!==null&&(a.return=n);a!==null;){var c=a.dependencies;if(c!==null){var x=a.child;c=c.firstContext;n:for(;c!==null;){var p=c;c=a;for(var O=0;O<e.length;O++)if(p.context===e[O]){c.lanes|=t,p=c.alternate,p!==null&&(p.lanes|=t),vc(c.return,t,n),o||(x=null);break n}c=p.next}}else if(a.tag===18){if(x=a.return,x===null)throw Error(l(341));x.lanes|=t,c=x.alternate,c!==null&&(c.lanes|=t),vc(x,t,n),x=null}else x=a.child;if(x!==null)x.return=a;else for(x=a;x!==null;){if(x===n){x=null;break}if(a=x.sibling,a!==null){a.return=x.return,x=a;break}x=x.return}a=x}}function Ar(n,e,t,o){n=null;for(var a=e,c=!1;a!==null;){if(!c){if((a.flags&524288)!==0)c=!0;else if((a.flags&262144)!==0)break}if(a.tag===10){var x=a.alternate;if(x===null)throw Error(l(387));if(x=x.memoizedProps,x!==null){var p=a.type;de(a.pendingProps.value,x.value)||(n!==null?n.push(p):n=[p])}}else if(a===rn.current){if(x=a.alternate,x===null)throw Error(l(387));x.memoizedState.memoizedState!==a.memoizedState.memoizedState&&(n!==null?n.push(Zo):n=[Zo])}a=a.return}n!==null&&gc(e,n,t,o),e.flags|=262144}function T0(n){for(n=n.firstContext;n!==null;){if(!de(n.context._currentValue,n.memoizedValue))return!0;n=n.next}return!1}function Jt(n){kt=n,$e=null,n=n.dependencies,n!==null&&(n.firstContext=null)}function Jn(n){return Dl(kt,n)}function j0(n,e){return kt===null&&Jt(n),Dl(n,e)}function Dl(n,e){var t=e._currentValue;if(e={context:e,memoizedValue:t,next:null},$e===null){if(n===null)throw Error(l(308));$e=e,n.dependencies={lanes:0,firstContext:e},n.flags|=524288}else $e=$e.next=e;return t}var Mp=typeof AbortController<"u"?AbortController:function(){var n=[],e=this.signal={aborted:!1,addEventListener:function(t,o){n.push(o)}};this.abort=function(){e.aborted=!0,n.forEach(function(t){return t()})}},zp=r.unstable_scheduleCallback,wp=r.unstable_NormalPriority,Bn={$$typeof:tn,Consumer:null,Provider:null,_currentValue:null,_currentValue2:null,_threadCount:0};function Sc(){return{controller:new Mp,data:new Map,refCount:0}}function Xo(n){n.refCount--,n.refCount===0&&zp(wp,function(){n.controller.abort()})}var vo=null,bc=0,_r=0,Er=null;function Rp(n,e){if(vo===null){var t=vo=[];bc=0,_r=E2(),Er={status:"pending",value:void 0,then:function(o){t.push(o)}}}return bc++,e.then(Ul,Ul),e}function Ul(){if(--bc===0&&vo!==null){Er!==null&&(Er.status="fulfilled");var n=vo;vo=null,_r=0,Er=null;for(var e=0;e<n.length;e++)(0,n[e])()}}function Dp(n,e){var t=[],o={status:"pending",value:null,reason:null,then:function(a){t.push(a)}};return n.then(function(){o.status="fulfilled",o.value=e;for(var a=0;a<t.length;a++)(0,t[a])(e)},function(a){for(o.status="rejected",o.reason=a,a=0;a<t.length;a++)(0,t[a])(void 0)}),o}var Bl=M.S;M.S=function(n,e){vx=he(),typeof e=="object"&&e!==null&&typeof e.then=="function"&&Rp(n,e),Bl!==null&&Bl(n,e)};var $t=m(null);function Ac(){var n=$t.current;return n!==null?n:jn.pooledCache}function N0(n,e){e===null?L($t,$t.current):L($t,e.pool)}function Hl(){var n=Ac();return n===null?null:{parent:Bn._currentValue,pool:n}}var Tr=Error(l(460)),_c=Error(l(474)),C0=Error(l(542)),M0={then:function(){}};function Ll(n){return n=n.status,n==="fulfilled"||n==="rejected"}function Yl(n,e,t){switch(t=n[t],t===void 0?n.push(e):t!==e&&(e.then(Ze,Ze),e=t),e.status){case"fulfilled":return e.value;case"rejected":throw n=e.reason,Gl(n),n;default:if(typeof e.status=="string")e.then(Ze,Ze);else{if(n=jn,n!==null&&100<n.shellSuspendCounter)throw Error(l(482));n=e,n.status="pending",n.then(function(o){if(e.status==="pending"){var a=e;a.status="fulfilled",a.value=o}},function(o){if(e.status==="pending"){var a=e;a.status="rejected",a.reason=o}})}switch(e.status){case"fulfilled":return e.value;case"rejected":throw n=e.reason,Gl(n),n}throw It=e,Tr}}function Wt(n){try{var e=n._init;return e(n._payload)}catch(t){throw t!==null&&typeof t=="object"&&typeof t.then=="function"?(It=t,Tr):t}}var It=null;function Kl(){if(It===null)throw Error(l(459));var n=It;return It=null,n}function Gl(n){if(n===Tr||n===C0)throw Error(l(483))}var jr=null,go=0;function z0(n){var e=go;return go+=1,jr===null&&(jr=[]),Yl(jr,n,e)}function So(n,e){e=e.props.ref,n.ref=e!==void 0?e:null}function w0(n,e){throw e.$$typeof===T?Error(l(525)):(n=Object.prototype.toString.call(e),Error(l(31,n==="[object Object]"?"object with keys {"+Object.keys(e).join(", ")+"}":n)))}function Ql(n){function e(S,g){if(n){var b=S.deletions;b===null?(S.deletions=[g],S.flags|=16):b.push(g)}}function t(S,g){if(!n)return null;for(;g!==null;)e(S,g),g=g.sibling;return null}function o(S){for(var g=new Map;S!==null;)S.key!==null?g.set(S.key,S):g.set(S.index,S),S=S.sibling;return g}function a(S,g){return S=ke(S,g),S.index=0,S.sibling=null,S}function c(S,g,b){return S.index=b,n?(b=S.alternate,b!==null?(b=b.index,b<g?(S.flags|=67108866,g):b):(S.flags|=67108866,g)):(S.flags|=1048576,g)}function x(S){return n&&S.alternate===null&&(S.flags|=67108866),S}function p(S,g,b,w){return g===null||g.tag!==6?(g=yc(b,S.mode,w),g.return=S,g):(g=a(g,b),g.return=S,g)}function O(S,g,b,w){var P=b.type;return P===B?z(S,g,b.props.children,w,b.key):g!==null&&(g.elementType===P||typeof P=="object"&&P!==null&&P.$$typeof===U&&Wt(P)===g.type)?(g=a(g,b.props),So(g,b),g.return=S,g):(g=_0(b.type,b.key,b.props,null,S.mode,w),So(g,b),g.return=S,g)}function A(S,g,b,w){return g===null||g.tag!==4||g.stateNode.containerInfo!==b.containerInfo||g.stateNode.implementation!==b.implementation?(g=hc(b,S.mode,w),g.return=S,g):(g=a(g,b.children||[]),g.return=S,g)}function z(S,g,b,w,P){return g===null||g.tag!==7?(g=Zt(b,S.mode,w,P),g.return=S,g):(g=a(g,b),g.return=S,g)}function R(S,g,b){if(typeof g=="string"&&g!==""||typeof g=="number"||typeof g=="bigint")return g=yc(""+g,S.mode,b),g.return=S,g;if(typeof g=="object"&&g!==null){switch(g.$$typeof){case C:return b=_0(g.type,g.key,g.props,null,S.mode,b),So(b,g),b.return=S,b;case D:return g=hc(g,S.mode,b),g.return=S,g;case U:return g=Wt(g),R(S,g,b)}if(Pn(g)||zn(g))return g=Zt(g,S.mode,b,null),g.return=S,g;if(typeof g.then=="function")return R(S,z0(g),b);if(g.$$typeof===tn)return R(S,j0(S,g),b);w0(S,g)}return null}function _(S,g,b,w){var P=g!==null?g.key:null;if(typeof b=="string"&&b!==""||typeof b=="number"||typeof b=="bigint")return P!==null?null:p(S,g,""+b,w);if(typeof b=="object"&&b!==null){switch(b.$$typeof){case C:return b.key===P?O(S,g,b,w):null;case D:return b.key===P?A(S,g,b,w):null;case U:return b=Wt(b),_(S,g,b,w)}if(Pn(b)||zn(b))return P!==null?null:z(S,g,b,w,null);if(typeof b.then=="function")return _(S,g,z0(b),w);if(b.$$typeof===tn)return _(S,g,j0(S,b),w);w0(S,b)}return null}function j(S,g,b,w,P){if(typeof w=="string"&&w!==""||typeof w=="number"||typeof w=="bigint")return S=S.get(b)||null,p(g,S,""+w,P);if(typeof w=="object"&&w!==null){switch(w.$$typeof){case C:return S=S.get(w.key===null?b:w.key)||null,O(g,S,w,P);case D:return S=S.get(w.key===null?b:w.key)||null,A(g,S,w,P);case U:return w=Wt(w),j(S,g,b,w,P)}if(Pn(w)||zn(w))return S=S.get(b)||null,z(g,S,w,P,null);if(typeof w.then=="function")return j(S,g,b,z0(w),P);if(w.$$typeof===tn)return j(S,g,b,j0(g,w),P);w0(g,w)}return null}function Z(S,g,b,w){for(var P=null,dn=null,k=g,ln=g=0,yn=null;k!==null&&ln<b.length;ln++){k.index>ln?(yn=k,k=null):yn=k.sibling;var On=_(S,k,b[ln],w);if(On===null){k===null&&(k=yn);break}n&&k&&On.alternate===null&&e(S,k),g=c(On,g,ln),dn===null?P=On:dn.sibling=On,dn=On,k=yn}if(ln===b.length)return t(S,k),hn&&Je(S,ln),P;if(k===null){for(;ln<b.length;ln++)k=R(S,b[ln],w),k!==null&&(g=c(k,g,ln),dn===null?P=k:dn.sibling=k,dn=k);return hn&&Je(S,ln),P}for(k=o(k);ln<b.length;ln++)yn=j(k,S,ln,b[ln],w),yn!==null&&(n&&yn.alternate!==null&&k.delete(yn.key===null?ln:yn.key),g=c(yn,g,ln),dn===null?P=yn:dn.sibling=yn,dn=yn);return n&&k.forEach(function(Rt){return e(S,Rt)}),hn&&Je(S,ln),P}function nn(S,g,b,w){if(b==null)throw Error(l(151));for(var P=null,dn=null,k=g,ln=g=0,yn=null,On=b.next();k!==null&&!On.done;ln++,On=b.next()){k.index>ln?(yn=k,k=null):yn=k.sibling;var Rt=_(S,k,On.value,w);if(Rt===null){k===null&&(k=yn);break}n&&k&&Rt.alternate===null&&e(S,k),g=c(Rt,g,ln),dn===null?P=Rt:dn.sibling=Rt,dn=Rt,k=yn}if(On.done)return t(S,k),hn&&Je(S,ln),P;if(k===null){for(;!On.done;ln++,On=b.next())On=R(S,On.value,w),On!==null&&(g=c(On,g,ln),dn===null?P=On:dn.sibling=On,dn=On);return hn&&Je(S,ln),P}for(k=o(k);!On.done;ln++,On=b.next())On=j(k,S,ln,On.value,w),On!==null&&(n&&On.alternate!==null&&k.delete(On.key===null?ln:On.key),g=c(On,g,ln),dn===null?P=On:dn.sibling=On,dn=On);return n&&k.forEach(function(Fy){return e(S,Fy)}),hn&&Je(S,ln),P}function En(S,g,b,w){if(typeof b=="object"&&b!==null&&b.type===B&&b.key===null&&(b=b.props.children),typeof b=="object"&&b!==null){switch(b.$$typeof){case C:n:{for(var P=b.key;g!==null;){if(g.key===P){if(P=b.type,P===B){if(g.tag===7){t(S,g.sibling),w=a(g,b.props.children),w.return=S,S=w;break n}}else if(g.elementType===P||typeof P=="object"&&P!==null&&P.$$typeof===U&&Wt(P)===g.type){t(S,g.sibling),w=a(g,b.props),So(w,b),w.return=S,S=w;break n}t(S,g);break}else e(S,g);g=g.sibling}b.type===B?(w=Zt(b.props.children,S.mode,w,b.key),w.return=S,S=w):(w=_0(b.type,b.key,b.props,null,S.mode,w),So(w,b),w.return=S,S=w)}return x(S);case D:n:{for(P=b.key;g!==null;){if(g.key===P)if(g.tag===4&&g.stateNode.containerInfo===b.containerInfo&&g.stateNode.implementation===b.implementation){t(S,g.sibling),w=a(g,b.children||[]),w.return=S,S=w;break n}else{t(S,g);break}else e(S,g);g=g.sibling}w=hc(b,S.mode,w),w.return=S,S=w}return x(S);case U:return b=Wt(b),En(S,g,b,w)}if(Pn(b))return Z(S,g,b,w);if(zn(b)){if(P=zn(b),typeof P!="function")throw Error(l(150));return b=P.call(b),nn(S,g,b,w)}if(typeof b.then=="function")return En(S,g,z0(b),w);if(b.$$typeof===tn)return En(S,g,j0(S,b),w);w0(S,b)}return typeof b=="string"&&b!==""||typeof b=="number"||typeof b=="bigint"?(b=""+b,g!==null&&g.tag===6?(t(S,g.sibling),w=a(g,b),w.return=S,S=w):(t(S,g),w=yc(b,S.mode,w),w.return=S,S=w),x(S)):t(S,g)}return function(S,g,b,w){try{go=0;var P=En(S,g,b,w);return jr=null,P}catch(k){if(k===Tr||k===C0)throw k;var dn=Oe(29,k,null,S.mode);return dn.lanes=w,dn.return=S,dn}finally{}}}var Pt=Ql(!0),Vl=Ql(!1),dt=!1;function Ec(n){n.updateQueue={baseState:n.memoizedState,firstBaseUpdate:null,lastBaseUpdate:null,shared:{pending:null,lanes:0,hiddenCallbacks:null},callbacks:null}}function Tc(n,e){n=n.updateQueue,e.updateQueue===n&&(e.updateQueue={baseState:n.baseState,firstBaseUpdate:n.firstBaseUpdate,lastBaseUpdate:n.lastBaseUpdate,shared:n.shared,callbacks:null})}function Ot(n){return{lane:n,tag:0,payload:null,callback:null,next:null}}function Xt(n,e,t){var o=n.updateQueue;if(o===null)return null;if(o=o.shared,(Xn&2)!==0){var a=o.pending;return a===null?e.next=e:(e.next=a.next,a.next=e),o.pending=e,e=A0(n),Tl(n,null,t),e}return b0(n,o,e,t),A0(n)}function bo(n,e,t){if(e=e.updateQueue,e!==null&&(e=e.shared,(t&4194048)!==0)){var o=e.lanes;o&=n.pendingLanes,t|=o,e.lanes=t,Di(n,t)}}function jc(n,e){var t=n.updateQueue,o=n.alternate;if(o!==null&&(o=o.updateQueue,t===o)){var a=null,c=null;if(t=t.firstBaseUpdate,t!==null){do{var x={lane:t.lane,tag:t.tag,payload:t.payload,callback:null,next:null};c===null?a=c=x:c=c.next=x,t=t.next}while(t!==null);c===null?a=c=e:c=c.next=e}else a=c=e;t={baseState:o.baseState,firstBaseUpdate:a,lastBaseUpdate:c,shared:o.shared,callbacks:o.callbacks},n.updateQueue=t;return}n=t.lastBaseUpdate,n===null?t.firstBaseUpdate=e:n.next=e,t.lastBaseUpdate=e}var Nc=!1;function Ao(){if(Nc){var n=Er;if(n!==null)throw n}}function _o(n,e,t,o){Nc=!1;var a=n.updateQueue;dt=!1;var c=a.firstBaseUpdate,x=a.lastBaseUpdate,p=a.shared.pending;if(p!==null){a.shared.pending=null;var O=p,A=O.next;O.next=null,x===null?c=A:x.next=A,x=O;var z=n.alternate;z!==null&&(z=z.updateQueue,p=z.lastBaseUpdate,p!==x&&(p===null?z.firstBaseUpdate=A:p.next=A,z.lastBaseUpdate=O))}if(c!==null){var R=a.baseState;x=0,z=A=O=null,p=c;do{var _=p.lane&-536870913,j=_!==p.lane;if(j?(pn&_)===_:(o&_)===_){_!==0&&_===_r&&(Nc=!0),z!==null&&(z=z.next={lane:0,tag:p.tag,payload:p.payload,callback:null,next:null});n:{var Z=n,nn=p;_=e;var En=t;switch(nn.tag){case 1:if(Z=nn.payload,typeof Z=="function"){R=Z.call(En,R,_);break n}R=Z;break n;case 3:Z.flags=Z.flags&-65537|128;case 0:if(Z=nn.payload,_=typeof Z=="function"?Z.call(En,R,_):Z,_==null)break n;R=v({},R,_);break n;case 2:dt=!0}}_=p.callback,_!==null&&(n.flags|=64,j&&(n.flags|=8192),j=a.callbacks,j===null?a.callbacks=[_]:j.push(_))}else j={lane:_,tag:p.tag,payload:p.payload,callback:p.callback,next:null},z===null?(A=z=j,O=R):z=z.next=j,x|=_;if(p=p.next,p===null){if(p=a.shared.pending,p===null)break;j=p,p=j.next,j.next=null,a.lastBaseUpdate=j,a.shared.pending=null}}while(!0);z===null&&(O=R),a.baseState=O,a.firstBaseUpdate=A,a.lastBaseUpdate=z,c===null&&(a.shared.lanes=0),At|=x,n.lanes=x,n.memoizedState=R}}function Zl(n,e){if(typeof n!="function")throw Error(l(191,n));n.call(e)}function Fl(n,e){var t=n.callbacks;if(t!==null)for(n.callbacks=null,n=0;n<t.length;n++)Zl(t[n],e)}var Nr=m(null),R0=m(0);function kl(n,e){n=ct,L(R0,n),L(Nr,e),ct=n|e.baseLanes}function Cc(){L(R0,ct),L(Nr,Nr.current)}function Mc(){ct=R0.current,N(Nr),N(R0)}var Xe=m(null),Me=null;function vt(n){var e=n.alternate;L(Dn,Dn.current&1),L(Xe,n),Me===null&&(e===null||Nr.current!==null||e.memoizedState!==null)&&(Me=n)}function zc(n){L(Dn,Dn.current),L(Xe,n),Me===null&&(Me=n)}function Jl(n){n.tag===22?(L(Dn,Dn.current),L(Xe,n),Me===null&&(Me=n)):gt()}function gt(){L(Dn,Dn.current),L(Xe,Xe.current)}function ve(n){N(Xe),Me===n&&(Me=null),N(Dn)}var Dn=m(0);function D0(n){for(var e=n;e!==null;){if(e.tag===13){var t=e.memoizedState;if(t!==null&&(t=t.dehydrated,t===null||H2(t)||L2(t)))return e}else if(e.tag===19&&(e.memoizedProps.revealOrder==="forwards"||e.memoizedProps.revealOrder==="backwards"||e.memoizedProps.revealOrder==="unstable_legacy-backwards"||e.memoizedProps.revealOrder==="together")){if((e.flags&128)!==0)return e}else if(e.child!==null){e.child.return=e,e=e.child;continue}if(e===n)break;for(;e.sibling===null;){if(e.return===null||e.return===n)return null;e=e.return}e.sibling.return=e.return,e=e.sibling}return null}var Ie=0,cn=null,An=null,Hn=null,U0=!1,Cr=!1,nr=!1,B0=0,Eo=0,Mr=null,Up=0;function wn(){throw Error(l(321))}function wc(n,e){if(e===null)return!1;for(var t=0;t<e.length&&t<n.length;t++)if(!de(n[t],e[t]))return!1;return!0}function Rc(n,e,t,o,a,c){return Ie=c,cn=e,e.memoizedState=null,e.updateQueue=null,e.lanes=0,M.H=n===null||n.memoizedState===null?Mu:$c,nr=!1,c=t(o,a),nr=!1,Cr&&(c=Wl(e,t,o,a)),$l(n),c}function $l(n){M.H=No;var e=An!==null&&An.next!==null;if(Ie=0,Hn=An=cn=null,U0=!1,Eo=0,Mr=null,e)throw Error(l(300));n===null||Ln||(n=n.dependencies,n!==null&&T0(n)&&(Ln=!0))}function Wl(n,e,t,o){cn=n;var a=0;do{if(Cr&&(Mr=null),Eo=0,Cr=!1,25<=a)throw Error(l(301));if(a+=1,Hn=An=null,n.updateQueue!=null){var c=n.updateQueue;c.lastEffect=null,c.events=null,c.stores=null,c.memoCache!=null&&(c.memoCache.index=0)}M.H=zu,c=e(t,o)}while(Cr);return c}function Bp(){var n=M.H,e=n.useState()[0];return e=typeof e.then=="function"?To(e):e,n=n.useState()[0],(An!==null?An.memoizedState:null)!==n&&(cn.flags|=1024),e}function Dc(){var n=B0!==0;return B0=0,n}function Uc(n,e,t){e.updateQueue=n.updateQueue,e.flags&=-2053,n.lanes&=~t}function Bc(n){if(U0){for(n=n.memoizedState;n!==null;){var e=n.queue;e!==null&&(e.pending=null),n=n.next}U0=!1}Ie=0,Hn=An=cn=null,Cr=!1,Eo=B0=0,Mr=null}function te(){var n={memoizedState:null,baseState:null,baseQueue:null,queue:null,next:null};return Hn===null?cn.memoizedState=Hn=n:Hn=Hn.next=n,Hn}function Un(){if(An===null){var n=cn.alternate;n=n!==null?n.memoizedState:null}else n=An.next;var e=Hn===null?cn.memoizedState:Hn.next;if(e!==null)Hn=e,An=n;else{if(n===null)throw cn.alternate===null?Error(l(467)):Error(l(310));An=n,n={memoizedState:An.memoizedState,baseState:An.baseState,baseQueue:An.baseQueue,queue:An.queue,next:null},Hn===null?cn.memoizedState=Hn=n:Hn=Hn.next=n}return Hn}function H0(){return{lastEffect:null,events:null,stores:null,memoCache:null}}function To(n){var e=Eo;return Eo+=1,Mr===null&&(Mr=[]),n=Yl(Mr,n,e),e=cn,(Hn===null?e.memoizedState:Hn.next)===null&&(e=e.alternate,M.H=e===null||e.memoizedState===null?Mu:$c),n}function L0(n){if(n!==null&&typeof n=="object"){if(typeof n.then=="function")return To(n);if(n.$$typeof===tn)return Jn(n)}throw Error(l(438,String(n)))}function Hc(n){var e=null,t=cn.updateQueue;if(t!==null&&(e=t.memoCache),e==null){var o=cn.alternate;o!==null&&(o=o.updateQueue,o!==null&&(o=o.memoCache,o!=null&&(e={data:o.data.map(function(a){return a.slice()}),index:0})))}if(e==null&&(e={data:[],index:0}),t===null&&(t=H0(),cn.updateQueue=t),t.memoCache=e,t=e.data[e.index],t===void 0)for(t=e.data[e.index]=Array(n),o=0;o<n;o++)t[o]=ye;return e.index++,t}function Pe(n,e){return typeof e=="function"?e(n):e}function Y0(n){var e=Un();return Lc(e,An,n)}function Lc(n,e,t){var o=n.queue;if(o===null)throw Error(l(311));o.lastRenderedReducer=t;var a=n.baseQueue,c=o.pending;if(c!==null){if(a!==null){var x=a.next;a.next=c.next,c.next=x}e.baseQueue=a=c,o.pending=null}if(c=n.baseState,a===null)n.memoizedState=c;else{e=a.next;var p=x=null,O=null,A=e,z=!1;do{var R=A.lane&-536870913;if(R!==A.lane?(pn&R)===R:(Ie&R)===R){var _=A.revertLane;if(_===0)O!==null&&(O=O.next={lane:0,revertLane:0,gesture:null,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null}),R===_r&&(z=!0);else if((Ie&_)===_){A=A.next,_===_r&&(z=!0);continue}else R={lane:0,revertLane:A.revertLane,gesture:null,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null},O===null?(p=O=R,x=c):O=O.next=R,cn.lanes|=_,At|=_;R=A.action,nr&&t(c,R),c=A.hasEagerState?A.eagerState:t(c,R)}else _={lane:R,revertLane:A.revertLane,gesture:A.gesture,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null},O===null?(p=O=_,x=c):O=O.next=_,cn.lanes|=R,At|=R;A=A.next}while(A!==null&&A!==e);if(O===null?x=c:O.next=p,!de(c,n.memoizedState)&&(Ln=!0,z&&(t=Er,t!==null)))throw t;n.memoizedState=c,n.baseState=x,n.baseQueue=O,o.lastRenderedState=c}return a===null&&(o.lanes=0),[n.memoizedState,o.dispatch]}function Yc(n){var e=Un(),t=e.queue;if(t===null)throw Error(l(311));t.lastRenderedReducer=n;var o=t.dispatch,a=t.pending,c=e.memoizedState;if(a!==null){t.pending=null;var x=a=a.next;do c=n(c,x.action),x=x.next;while(x!==a);de(c,e.memoizedState)||(Ln=!0),e.memoizedState=c,e.baseQueue===null&&(e.baseState=c),t.lastRenderedState=c}return[c,o]}function Il(n,e,t){var o=cn,a=Un(),c=hn;if(c){if(t===void 0)throw Error(l(407));t=t()}else t=e();var x=!de((An||a).memoizedState,t);if(x&&(a.memoizedState=t,Ln=!0),a=a.queue,Qc(eu.bind(null,o,a,n),[n]),a.getSnapshot!==e||x||Hn!==null&&Hn.memoizedState.tag&1){if(o.flags|=2048,zr(9,{destroy:void 0},nu.bind(null,o,a,t,e),null),jn===null)throw Error(l(349));c||(Ie&127)!==0||Pl(o,e,t)}return t}function Pl(n,e,t){n.flags|=16384,n={getSnapshot:e,value:t},e=cn.updateQueue,e===null?(e=H0(),cn.updateQueue=e,e.stores=[n]):(t=e.stores,t===null?e.stores=[n]:t.push(n))}function nu(n,e,t,o){e.value=t,e.getSnapshot=o,tu(e)&&ru(n)}function eu(n,e,t){return t(function(){tu(e)&&ru(n)})}function tu(n){var e=n.getSnapshot;n=n.value;try{var t=e();return!de(n,t)}catch{return!0}}function ru(n){var e=Vt(n,2);e!==null&&se(e,n,2)}function Kc(n){var e=te();if(typeof n=="function"){var t=n;if(n=t(),nr){ft(!0);try{t()}finally{ft(!1)}}}return e.memoizedState=e.baseState=n,e.queue={pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:n},e}function ou(n,e,t,o){return n.baseState=t,Lc(n,An,typeof o=="function"?o:Pe)}function Hp(n,e,t,o,a){if(Q0(n))throw Error(l(485));if(n=e.action,n!==null){var c={payload:a,action:n,next:null,isTransition:!0,status:"pending",value:null,reason:null,listeners:[],then:function(x){c.listeners.push(x)}};M.T!==null?t(!0):c.isTransition=!1,o(c),t=e.pending,t===null?(c.next=e.pending=c,au(e,c)):(c.next=t.next,e.pending=t.next=c)}}function au(n,e){var t=e.action,o=e.payload,a=n.state;if(e.isTransition){var c=M.T,x={};M.T=x;try{var p=t(a,o),O=M.S;O!==null&&O(x,p),cu(n,e,p)}catch(A){Gc(n,e,A)}finally{c!==null&&x.types!==null&&(c.types=x.types),M.T=c}}else try{c=t(a,o),cu(n,e,c)}catch(A){Gc(n,e,A)}}function cu(n,e,t){t!==null&&typeof t=="object"&&typeof t.then=="function"?t.then(function(o){iu(n,e,o)},function(o){return Gc(n,e,o)}):iu(n,e,t)}function iu(n,e,t){e.status="fulfilled",e.value=t,lu(e),n.state=t,e=n.pending,e!==null&&(t=e.next,t===e?n.pending=null:(t=t.next,e.next=t,au(n,t)))}function Gc(n,e,t){var o=n.pending;if(n.pending=null,o!==null){o=o.next;do e.status="rejected",e.reason=t,lu(e),e=e.next;while(e!==o)}n.action=null}function lu(n){n=n.listeners;for(var e=0;e<n.length;e++)(0,n[e])()}function uu(n,e){return e}function xu(n,e){if(hn){var t=jn.formState;if(t!==null){n:{var o=cn;if(hn){if(Nn){e:{for(var a=Nn,c=Ce;a.nodeType!==8;){if(!c){a=null;break e}if(a=ze(a.nextSibling),a===null){a=null;break e}}c=a.data,a=c==="F!"||c==="F"?a:null}if(a){Nn=ze(a.nextSibling),o=a.data==="F!";break n}}mt(o)}o=!1}o&&(e=t[0])}}return t=te(),t.memoizedState=t.baseState=e,o={pending:null,lanes:0,dispatch:null,lastRenderedReducer:uu,lastRenderedState:e},t.queue=o,t=ju.bind(null,cn,o),o.dispatch=t,o=Kc(!1),c=Jc.bind(null,cn,!1,o.queue),o=te(),a={state:e,dispatch:null,action:n,pending:null},o.queue=a,t=Hp.bind(null,cn,a,c,t),a.dispatch=t,o.memoizedState=n,[e,t,!1]}function fu(n){var e=Un();return su(e,An,n)}function su(n,e,t){if(e=Lc(n,e,uu)[0],n=Y0(Pe)[0],typeof e=="object"&&e!==null&&typeof e.then=="function")try{var o=To(e)}catch(x){throw x===Tr?C0:x}else o=e;e=Un();var a=e.queue,c=a.dispatch;return t!==e.memoizedState&&(cn.flags|=2048,zr(9,{destroy:void 0},Lp.bind(null,a,t),null)),[o,c,n]}function Lp(n,e){n.action=e}function pu(n){var e=Un(),t=An;if(t!==null)return su(e,t,n);Un(),e=e.memoizedState,t=Un();var o=t.queue.dispatch;return t.memoizedState=n,[e,o,!1]}function zr(n,e,t,o){return n={tag:n,create:t,deps:o,inst:e,next:null},e=cn.updateQueue,e===null&&(e=H0(),cn.updateQueue=e),t=e.lastEffect,t===null?e.lastEffect=n.next=n:(o=t.next,t.next=n,n.next=o,e.lastEffect=n),n}function yu(){return Un().memoizedState}function K0(n,e,t,o){var a=te();cn.flags|=n,a.memoizedState=zr(1|e,{destroy:void 0},t,o===void 0?null:o)}function G0(n,e,t,o){var a=Un();o=o===void 0?null:o;var c=a.memoizedState.inst;An!==null&&o!==null&&wc(o,An.memoizedState.deps)?a.memoizedState=zr(e,c,t,o):(cn.flags|=n,a.memoizedState=zr(1|e,c,t,o))}function hu(n,e){K0(8390656,8,n,e)}function Qc(n,e){G0(2048,8,n,e)}function Yp(n){cn.flags|=4;var e=cn.updateQueue;if(e===null)e=H0(),cn.updateQueue=e,e.events=[n];else{var t=e.events;t===null?e.events=[n]:t.push(n)}}function mu(n){var e=Un().memoizedState;return Yp({ref:e,nextImpl:n}),function(){if((Xn&2)!==0)throw Error(l(440));return e.impl.apply(void 0,arguments)}}function qu(n,e){return G0(4,2,n,e)}function du(n,e){return G0(4,4,n,e)}function Ou(n,e){if(typeof e=="function"){n=n();var t=e(n);return function(){typeof t=="function"?t():e(null)}}if(e!=null)return n=n(),e.current=n,function(){e.current=null}}function Xu(n,e,t){t=t!=null?t.concat([n]):null,G0(4,4,Ou.bind(null,e,n),t)}function Vc(){}function vu(n,e){var t=Un();e=e===void 0?null:e;var o=t.memoizedState;return e!==null&&wc(e,o[1])?o[0]:(t.memoizedState=[n,e],n)}function gu(n,e){var t=Un();e=e===void 0?null:e;var o=t.memoizedState;if(e!==null&&wc(e,o[1]))return o[0];if(o=n(),nr){ft(!0);try{n()}finally{ft(!1)}}return t.memoizedState=[o,e],o}function Zc(n,e,t){return t===void 0||(Ie&1073741824)!==0&&(pn&261930)===0?n.memoizedState=e:(n.memoizedState=t,n=Sx(),cn.lanes|=n,At|=n,t)}function Su(n,e,t,o){return de(t,e)?t:Nr.current!==null?(n=Zc(n,t,o),de(n,e)||(Ln=!0),n):(Ie&42)===0||(Ie&1073741824)!==0&&(pn&261930)===0?(Ln=!0,n.memoizedState=t):(n=Sx(),cn.lanes|=n,At|=n,e)}function bu(n,e,t,o,a){var c=H.p;H.p=c!==0&&8>c?c:8;var x=M.T,p={};M.T=p,Jc(n,!1,e,t);try{var O=a(),A=M.S;if(A!==null&&A(p,O),O!==null&&typeof O=="object"&&typeof O.then=="function"){var z=Dp(O,o);jo(n,e,z,be(n))}else jo(n,e,o,be(n))}catch(R){jo(n,e,{then:function(){},status:"rejected",reason:R},be())}finally{H.p=c,x!==null&&p.types!==null&&(x.types=p.types),M.T=x}}function Kp(){}function Fc(n,e,t,o){if(n.tag!==5)throw Error(l(476));var a=Au(n).queue;bu(n,a,e,F,t===null?Kp:function(){return _u(n),t(o)})}function Au(n){var e=n.memoizedState;if(e!==null)return e;e={memoizedState:F,baseState:F,baseQueue:null,queue:{pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:F},next:null};var t={};return e.next={memoizedState:t,baseState:t,baseQueue:null,queue:{pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:t},next:null},n.memoizedState=e,n=n.alternate,n!==null&&(n.memoizedState=e),e}function _u(n){var e=Au(n);e.next===null&&(e=n.alternate.memoizedState),jo(n,e.next.queue,{},be())}function kc(){return Jn(Zo)}function Eu(){return Un().memoizedState}function Tu(){return Un().memoizedState}function Gp(n){for(var e=n.return;e!==null;){switch(e.tag){case 24:case 3:var t=be();n=Ot(t);var o=Xt(e,n,t);o!==null&&(se(o,e,t),bo(o,e,t)),e={cache:Sc()},n.payload=e;return}e=e.return}}function Qp(n,e,t){var o=be();t={lane:o,revertLane:0,gesture:null,action:t,hasEagerState:!1,eagerState:null,next:null},Q0(n)?Nu(e,t):(t=sc(n,e,t,o),t!==null&&(se(t,n,o),Cu(t,e,o)))}function ju(n,e,t){var o=be();jo(n,e,t,o)}function jo(n,e,t,o){var a={lane:o,revertLane:0,gesture:null,action:t,hasEagerState:!1,eagerState:null,next:null};if(Q0(n))Nu(e,a);else{var c=n.alternate;if(n.lanes===0&&(c===null||c.lanes===0)&&(c=e.lastRenderedReducer,c!==null))try{var x=e.lastRenderedState,p=c(x,t);if(a.hasEagerState=!0,a.eagerState=p,de(p,x))return b0(n,e,a,0),jn===null&&S0(),!1}catch{}finally{}if(t=sc(n,e,a,o),t!==null)return se(t,n,o),Cu(t,e,o),!0}return!1}function Jc(n,e,t,o){if(o={lane:2,revertLane:E2(),gesture:null,action:o,hasEagerState:!1,eagerState:null,next:null},Q0(n)){if(e)throw Error(l(479))}else e=sc(n,t,o,2),e!==null&&se(e,n,2)}function Q0(n){var e=n.alternate;return n===cn||e!==null&&e===cn}function Nu(n,e){Cr=U0=!0;var t=n.pending;t===null?e.next=e:(e.next=t.next,t.next=e),n.pending=e}function Cu(n,e,t){if((t&4194048)!==0){var o=e.lanes;o&=n.pendingLanes,t|=o,e.lanes=t,Di(n,t)}}var No={readContext:Jn,use:L0,useCallback:wn,useContext:wn,useEffect:wn,useImperativeHandle:wn,useLayoutEffect:wn,useInsertionEffect:wn,useMemo:wn,useReducer:wn,useRef:wn,useState:wn,useDebugValue:wn,useDeferredValue:wn,useTransition:wn,useSyncExternalStore:wn,useId:wn,useHostTransitionStatus:wn,useFormState:wn,useActionState:wn,useOptimistic:wn,useMemoCache:wn,useCacheRefresh:wn};No.useEffectEvent=wn;var Mu={readContext:Jn,use:L0,useCallback:function(n,e){return te().memoizedState=[n,e===void 0?null:e],n},useContext:Jn,useEffect:hu,useImperativeHandle:function(n,e,t){t=t!=null?t.concat([n]):null,K0(4194308,4,Ou.bind(null,e,n),t)},useLayoutEffect:function(n,e){return K0(4194308,4,n,e)},useInsertionEffect:function(n,e){K0(4,2,n,e)},useMemo:function(n,e){var t=te();e=e===void 0?null:e;var o=n();if(nr){ft(!0);try{n()}finally{ft(!1)}}return t.memoizedState=[o,e],o},useReducer:function(n,e,t){var o=te();if(t!==void 0){var a=t(e);if(nr){ft(!0);try{t(e)}finally{ft(!1)}}}else a=e;return o.memoizedState=o.baseState=a,n={pending:null,lanes:0,dispatch:null,lastRenderedReducer:n,lastRenderedState:a},o.queue=n,n=n.dispatch=Qp.bind(null,cn,n),[o.memoizedState,n]},useRef:function(n){var e=te();return n={current:n},e.memoizedState=n},useState:function(n){n=Kc(n);var e=n.queue,t=ju.bind(null,cn,e);return e.dispatch=t,[n.memoizedState,t]},useDebugValue:Vc,useDeferredValue:function(n,e){var t=te();return Zc(t,n,e)},useTransition:function(){var n=Kc(!1);return n=bu.bind(null,cn,n.queue,!0,!1),te().memoizedState=n,[!1,n]},useSyncExternalStore:function(n,e,t){var o=cn,a=te();if(hn){if(t===void 0)throw Error(l(407));t=t()}else{if(t=e(),jn===null)throw Error(l(349));(pn&127)!==0||Pl(o,e,t)}a.memoizedState=t;var c={value:t,getSnapshot:e};return a.queue=c,hu(eu.bind(null,o,c,n),[n]),o.flags|=2048,zr(9,{destroy:void 0},nu.bind(null,o,c,t,e),null),t},useId:function(){var n=te(),e=jn.identifierPrefix;if(hn){var t=Ye,o=Le;t=(o&~(1<<32-qe(o)-1)).toString(32)+t,e="_"+e+"R_"+t,t=B0++,0<t&&(e+="H"+t.toString(32)),e+="_"}else t=Up++,e="_"+e+"r_"+t.toString(32)+"_";return n.memoizedState=e},useHostTransitionStatus:kc,useFormState:xu,useActionState:xu,useOptimistic:function(n){var e=te();e.memoizedState=e.baseState=n;var t={pending:null,lanes:0,dispatch:null,lastRenderedReducer:null,lastRenderedState:null};return e.queue=t,e=Jc.bind(null,cn,!0,t),t.dispatch=e,[n,e]},useMemoCache:Hc,useCacheRefresh:function(){return te().memoizedState=Gp.bind(null,cn)},useEffectEvent:function(n){var e=te(),t={impl:n};return e.memoizedState=t,function(){if((Xn&2)!==0)throw Error(l(440));return t.impl.apply(void 0,arguments)}}},$c={readContext:Jn,use:L0,useCallback:vu,useContext:Jn,useEffect:Qc,useImperativeHandle:Xu,useInsertionEffect:qu,useLayoutEffect:du,useMemo:gu,useReducer:Y0,useRef:yu,useState:function(){return Y0(Pe)},useDebugValue:Vc,useDeferredValue:function(n,e){var t=Un();return Su(t,An.memoizedState,n,e)},useTransition:function(){var n=Y0(Pe)[0],e=Un().memoizedState;return[typeof n=="boolean"?n:To(n),e]},useSyncExternalStore:Il,useId:Eu,useHostTransitionStatus:kc,useFormState:fu,useActionState:fu,useOptimistic:function(n,e){var t=Un();return ou(t,An,n,e)},useMemoCache:Hc,useCacheRefresh:Tu};$c.useEffectEvent=mu;var zu={readContext:Jn,use:L0,useCallback:vu,useContext:Jn,useEffect:Qc,useImperativeHandle:Xu,useInsertionEffect:qu,useLayoutEffect:du,useMemo:gu,useReducer:Yc,useRef:yu,useState:function(){return Yc(Pe)},useDebugValue:Vc,useDeferredValue:function(n,e){var t=Un();return An===null?Zc(t,n,e):Su(t,An.memoizedState,n,e)},useTransition:function(){var n=Yc(Pe)[0],e=Un().memoizedState;return[typeof n=="boolean"?n:To(n),e]},useSyncExternalStore:Il,useId:Eu,useHostTransitionStatus:kc,useFormState:pu,useActionState:pu,useOptimistic:function(n,e){var t=Un();return An!==null?ou(t,An,n,e):(t.baseState=n,[n,t.queue.dispatch])},useMemoCache:Hc,useCacheRefresh:Tu};zu.useEffectEvent=mu;function Wc(n,e,t,o){e=n.memoizedState,t=t(o,e),t=t==null?e:v({},e,t),n.memoizedState=t,n.lanes===0&&(n.updateQueue.baseState=t)}var Ic={enqueueSetState:function(n,e,t){n=n._reactInternals;var o=be(),a=Ot(o);a.payload=e,t!=null&&(a.callback=t),e=Xt(n,a,o),e!==null&&(se(e,n,o),bo(e,n,o))},enqueueReplaceState:function(n,e,t){n=n._reactInternals;var o=be(),a=Ot(o);a.tag=1,a.payload=e,t!=null&&(a.callback=t),e=Xt(n,a,o),e!==null&&(se(e,n,o),bo(e,n,o))},enqueueForceUpdate:function(n,e){n=n._reactInternals;var t=be(),o=Ot(t);o.tag=2,e!=null&&(o.callback=e),e=Xt(n,o,t),e!==null&&(se(e,n,t),bo(e,n,t))}};function wu(n,e,t,o,a,c,x){return n=n.stateNode,typeof n.shouldComponentUpdate=="function"?n.shouldComponentUpdate(o,c,x):e.prototype&&e.prototype.isPureReactComponent?!ho(t,o)||!ho(a,c):!0}function Ru(n,e,t,o){n=e.state,typeof e.componentWillReceiveProps=="function"&&e.componentWillReceiveProps(t,o),typeof e.UNSAFE_componentWillReceiveProps=="function"&&e.UNSAFE_componentWillReceiveProps(t,o),e.state!==n&&Ic.enqueueReplaceState(e,e.state,null)}function er(n,e){var t=e;if("ref"in e){t={};for(var o in e)o!=="ref"&&(t[o]=e[o])}if(n=n.defaultProps){t===e&&(t=v({},t));for(var a in n)t[a]===void 0&&(t[a]=n[a])}return t}function Du(n){g0(n)}function Uu(n){console.error(n)}function Bu(n){g0(n)}function V0(n,e){try{var t=n.onUncaughtError;t(e.value,{componentStack:e.stack})}catch(o){setTimeout(function(){throw o})}}function Hu(n,e,t){try{var o=n.onCaughtError;o(t.value,{componentStack:t.stack,errorBoundary:e.tag===1?e.stateNode:null})}catch(a){setTimeout(function(){throw a})}}function Pc(n,e,t){return t=Ot(t),t.tag=3,t.payload={element:null},t.callback=function(){V0(n,e)},t}function Lu(n){return n=Ot(n),n.tag=3,n}function Yu(n,e,t,o){var a=t.type.getDerivedStateFromError;if(typeof a=="function"){var c=o.value;n.payload=function(){return a(c)},n.callback=function(){Hu(e,t,o)}}var x=t.stateNode;x!==null&&typeof x.componentDidCatch=="function"&&(n.callback=function(){Hu(e,t,o),typeof a!="function"&&(_t===null?_t=new Set([this]):_t.add(this));var p=o.stack;this.componentDidCatch(o.value,{componentStack:p!==null?p:""})})}function Vp(n,e,t,o,a){if(t.flags|=32768,o!==null&&typeof o=="object"&&typeof o.then=="function"){if(e=t.alternate,e!==null&&Ar(e,t,a,!0),t=Xe.current,t!==null){switch(t.tag){case 31:case 13:return Me===null?ra():t.alternate===null&&Rn===0&&(Rn=3),t.flags&=-257,t.flags|=65536,t.lanes=a,o===M0?t.flags|=16384:(e=t.updateQueue,e===null?t.updateQueue=new Set([o]):e.add(o),b2(n,o,a)),!1;case 22:return t.flags|=65536,o===M0?t.flags|=16384:(e=t.updateQueue,e===null?(e={transitions:null,markerInstances:null,retryQueue:new Set([o])},t.updateQueue=e):(t=e.retryQueue,t===null?e.retryQueue=new Set([o]):t.add(o)),b2(n,o,a)),!1}throw Error(l(435,t.tag))}return b2(n,o,a),ra(),!1}if(hn)return e=Xe.current,e!==null?((e.flags&65536)===0&&(e.flags|=256),e.flags|=65536,e.lanes=a,o!==dc&&(n=Error(l(422),{cause:o}),Oo(Te(n,t)))):(o!==dc&&(e=Error(l(423),{cause:o}),Oo(Te(e,t))),n=n.current.alternate,n.flags|=65536,a&=-a,n.lanes|=a,o=Te(o,t),a=Pc(n.stateNode,o,a),jc(n,a),Rn!==4&&(Rn=2)),!1;var c=Error(l(520),{cause:o});if(c=Te(c,t),Bo===null?Bo=[c]:Bo.push(c),Rn!==4&&(Rn=2),e===null)return!0;o=Te(o,t),t=e;do{switch(t.tag){case 3:return t.flags|=65536,n=a&-a,t.lanes|=n,n=Pc(t.stateNode,o,n),jc(t,n),!1;case 1:if(e=t.type,c=t.stateNode,(t.flags&128)===0&&(typeof e.getDerivedStateFromError=="function"||c!==null&&typeof c.componentDidCatch=="function"&&(_t===null||!_t.has(c))))return t.flags|=65536,a&=-a,t.lanes|=a,a=Lu(a),Yu(a,n,t,o),jc(t,a),!1}t=t.return}while(t!==null);return!1}var n2=Error(l(461)),Ln=!1;function $n(n,e,t,o){e.child=n===null?Vl(e,null,t,o):Pt(e,n.child,t,o)}function Ku(n,e,t,o,a){t=t.render;var c=e.ref;if("ref"in o){var x={};for(var p in o)p!=="ref"&&(x[p]=o[p])}else x=o;return Jt(e),o=Rc(n,e,t,x,c,a),p=Dc(),n!==null&&!Ln?(Uc(n,e,a),nt(n,e,a)):(hn&&p&&mc(e),e.flags|=1,$n(n,e,o,a),e.child)}function Gu(n,e,t,o,a){if(n===null){var c=t.type;return typeof c=="function"&&!pc(c)&&c.defaultProps===void 0&&t.compare===null?(e.tag=15,e.type=c,Qu(n,e,c,o,a)):(n=_0(t.type,null,o,e,e.mode,a),n.ref=e.ref,n.return=e,e.child=n)}if(c=n.child,!l2(n,a)){var x=c.memoizedProps;if(t=t.compare,t=t!==null?t:ho,t(x,o)&&n.ref===e.ref)return nt(n,e,a)}return e.flags|=1,n=ke(c,o),n.ref=e.ref,n.return=e,e.child=n}function Qu(n,e,t,o,a){if(n!==null){var c=n.memoizedProps;if(ho(c,o)&&n.ref===e.ref)if(Ln=!1,e.pendingProps=o=c,l2(n,a))(n.flags&131072)!==0&&(Ln=!0);else return e.lanes=n.lanes,nt(n,e,a)}return e2(n,e,t,o,a)}function Vu(n,e,t,o){var a=o.children,c=n!==null?n.memoizedState:null;if(n===null&&e.stateNode===null&&(e.stateNode={_visibility:1,_pendingMarkers:null,_retryCache:null,_transitions:null}),o.mode==="hidden"){if((e.flags&128)!==0){if(c=c!==null?c.baseLanes|t:t,n!==null){for(o=e.child=n.child,a=0;o!==null;)a=a|o.lanes|o.childLanes,o=o.sibling;o=a&~c}else o=0,e.child=null;return Zu(n,e,c,t,o)}if((t&536870912)!==0)e.memoizedState={baseLanes:0,cachePool:null},n!==null&&N0(e,c!==null?c.cachePool:null),c!==null?kl(e,c):Cc(),Jl(e);else return o=e.lanes=536870912,Zu(n,e,c!==null?c.baseLanes|t:t,t,o)}else c!==null?(N0(e,c.cachePool),kl(e,c),gt(),e.memoizedState=null):(n!==null&&N0(e,null),Cc(),gt());return $n(n,e,a,t),e.child}function Co(n,e){return n!==null&&n.tag===22||e.stateNode!==null||(e.stateNode={_visibility:1,_pendingMarkers:null,_retryCache:null,_transitions:null}),e.sibling}function Zu(n,e,t,o,a){var c=Ac();return c=c===null?null:{parent:Bn._currentValue,pool:c},e.memoizedState={baseLanes:t,cachePool:c},n!==null&&N0(e,null),Cc(),Jl(e),n!==null&&Ar(n,e,o,!0),e.childLanes=a,null}function Z0(n,e){return e=k0({mode:e.mode,children:e.children},n.mode),e.ref=n.ref,n.child=e,e.return=n,e}function Fu(n,e,t){return Pt(e,n.child,null,t),n=Z0(e,e.pendingProps),n.flags|=2,ve(e),e.memoizedState=null,n}function Zp(n,e,t){var o=e.pendingProps,a=(e.flags&128)!==0;if(e.flags&=-129,n===null){if(hn){if(o.mode==="hidden")return n=Z0(e,o),e.lanes=536870912,Co(null,n);if(zc(e),(n=Nn)?(n=af(n,Ce),n=n!==null&&n.data==="&"?n:null,n!==null&&(e.memoizedState={dehydrated:n,treeContext:yt!==null?{id:Le,overflow:Ye}:null,retryLane:536870912,hydrationErrors:null},t=Nl(n),t.return=e,e.child=t,kn=e,Nn=null)):n=null,n===null)throw mt(e);return e.lanes=536870912,null}return Z0(e,o)}var c=n.memoizedState;if(c!==null){var x=c.dehydrated;if(zc(e),a)if(e.flags&256)e.flags&=-257,e=Fu(n,e,t);else if(e.memoizedState!==null)e.child=n.child,e.flags|=128,e=null;else throw Error(l(558));else if(Ln||Ar(n,e,t,!1),a=(t&n.childLanes)!==0,Ln||a){if(o=jn,o!==null&&(x=Ui(o,t),x!==0&&x!==c.retryLane))throw c.retryLane=x,Vt(n,x),se(o,n,x),n2;ra(),e=Fu(n,e,t)}else n=c.treeContext,Nn=ze(x.nextSibling),kn=e,hn=!0,ht=null,Ce=!1,n!==null&&zl(e,n),e=Z0(e,o),e.flags|=4096;return e}return n=ke(n.child,{mode:o.mode,children:o.children}),n.ref=e.ref,e.child=n,n.return=e,n}function F0(n,e){var t=e.ref;if(t===null)n!==null&&n.ref!==null&&(e.flags|=4194816);else{if(typeof t!="function"&&typeof t!="object")throw Error(l(284));(n===null||n.ref!==t)&&(e.flags|=4194816)}}function e2(n,e,t,o,a){return Jt(e),t=Rc(n,e,t,o,void 0,a),o=Dc(),n!==null&&!Ln?(Uc(n,e,a),nt(n,e,a)):(hn&&o&&mc(e),e.flags|=1,$n(n,e,t,a),e.child)}function ku(n,e,t,o,a,c){return Jt(e),e.updateQueue=null,t=Wl(e,o,t,a),$l(n),o=Dc(),n!==null&&!Ln?(Uc(n,e,c),nt(n,e,c)):(hn&&o&&mc(e),e.flags|=1,$n(n,e,t,c),e.child)}function Ju(n,e,t,o,a){if(Jt(e),e.stateNode===null){var c=vr,x=t.contextType;typeof x=="object"&&x!==null&&(c=Jn(x)),c=new t(o,c),e.memoizedState=c.state!==null&&c.state!==void 0?c.state:null,c.updater=Ic,e.stateNode=c,c._reactInternals=e,c=e.stateNode,c.props=o,c.state=e.memoizedState,c.refs={},Ec(e),x=t.contextType,c.context=typeof x=="object"&&x!==null?Jn(x):vr,c.state=e.memoizedState,x=t.getDerivedStateFromProps,typeof x=="function"&&(Wc(e,t,x,o),c.state=e.memoizedState),typeof t.getDerivedStateFromProps=="function"||typeof c.getSnapshotBeforeUpdate=="function"||typeof c.UNSAFE_componentWillMount!="function"&&typeof c.componentWillMount!="function"||(x=c.state,typeof c.componentWillMount=="function"&&c.componentWillMount(),typeof c.UNSAFE_componentWillMount=="function"&&c.UNSAFE_componentWillMount(),x!==c.state&&Ic.enqueueReplaceState(c,c.state,null),_o(e,o,c,a),Ao(),c.state=e.memoizedState),typeof c.componentDidMount=="function"&&(e.flags|=4194308),o=!0}else if(n===null){c=e.stateNode;var p=e.memoizedProps,O=er(t,p);c.props=O;var A=c.context,z=t.contextType;x=vr,typeof z=="object"&&z!==null&&(x=Jn(z));var R=t.getDerivedStateFromProps;z=typeof R=="function"||typeof c.getSnapshotBeforeUpdate=="function",p=e.pendingProps!==p,z||typeof c.UNSAFE_componentWillReceiveProps!="function"&&typeof c.componentWillReceiveProps!="function"||(p||A!==x)&&Ru(e,c,o,x),dt=!1;var _=e.memoizedState;c.state=_,_o(e,o,c,a),Ao(),A=e.memoizedState,p||_!==A||dt?(typeof R=="function"&&(Wc(e,t,R,o),A=e.memoizedState),(O=dt||wu(e,t,O,o,_,A,x))?(z||typeof c.UNSAFE_componentWillMount!="function"&&typeof c.componentWillMount!="function"||(typeof c.componentWillMount=="function"&&c.componentWillMount(),typeof c.UNSAFE_componentWillMount=="function"&&c.UNSAFE_componentWillMount()),typeof c.componentDidMount=="function"&&(e.flags|=4194308)):(typeof c.componentDidMount=="function"&&(e.flags|=4194308),e.memoizedProps=o,e.memoizedState=A),c.props=o,c.state=A,c.context=x,o=O):(typeof c.componentDidMount=="function"&&(e.flags|=4194308),o=!1)}else{c=e.stateNode,Tc(n,e),x=e.memoizedProps,z=er(t,x),c.props=z,R=e.pendingProps,_=c.context,A=t.contextType,O=vr,typeof A=="object"&&A!==null&&(O=Jn(A)),p=t.getDerivedStateFromProps,(A=typeof p=="function"||typeof c.getSnapshotBeforeUpdate=="function")||typeof c.UNSAFE_componentWillReceiveProps!="function"&&typeof c.componentWillReceiveProps!="function"||(x!==R||_!==O)&&Ru(e,c,o,O),dt=!1,_=e.memoizedState,c.state=_,_o(e,o,c,a),Ao();var j=e.memoizedState;x!==R||_!==j||dt||n!==null&&n.dependencies!==null&&T0(n.dependencies)?(typeof p=="function"&&(Wc(e,t,p,o),j=e.memoizedState),(z=dt||wu(e,t,z,o,_,j,O)||n!==null&&n.dependencies!==null&&T0(n.dependencies))?(A||typeof c.UNSAFE_componentWillUpdate!="function"&&typeof c.componentWillUpdate!="function"||(typeof c.componentWillUpdate=="function"&&c.componentWillUpdate(o,j,O),typeof c.UNSAFE_componentWillUpdate=="function"&&c.UNSAFE_componentWillUpdate(o,j,O)),typeof c.componentDidUpdate=="function"&&(e.flags|=4),typeof c.getSnapshotBeforeUpdate=="function"&&(e.flags|=1024)):(typeof c.componentDidUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=4),typeof c.getSnapshotBeforeUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=1024),e.memoizedProps=o,e.memoizedState=j),c.props=o,c.state=j,c.context=O,o=z):(typeof c.componentDidUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=4),typeof c.getSnapshotBeforeUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=1024),o=!1)}return c=o,F0(n,e),o=(e.flags&128)!==0,c||o?(c=e.stateNode,t=o&&typeof t.getDerivedStateFromError!="function"?null:c.render(),e.flags|=1,n!==null&&o?(e.child=Pt(e,n.child,null,a),e.child=Pt(e,null,t,a)):$n(n,e,t,a),e.memoizedState=c.state,n=e.child):n=nt(n,e,a),n}function $u(n,e,t,o){return Ft(),e.flags|=256,$n(n,e,t,o),e.child}var t2={dehydrated:null,treeContext:null,retryLane:0,hydrationErrors:null};function r2(n){return{baseLanes:n,cachePool:Hl()}}function o2(n,e,t){return n=n!==null?n.childLanes&~t:0,e&&(n|=Se),n}function Wu(n,e,t){var o=e.pendingProps,a=!1,c=(e.flags&128)!==0,x;if((x=c)||(x=n!==null&&n.memoizedState===null?!1:(Dn.current&2)!==0),x&&(a=!0,e.flags&=-129),x=(e.flags&32)!==0,e.flags&=-33,n===null){if(hn){if(a?vt(e):gt(),(n=Nn)?(n=af(n,Ce),n=n!==null&&n.data!=="&"?n:null,n!==null&&(e.memoizedState={dehydrated:n,treeContext:yt!==null?{id:Le,overflow:Ye}:null,retryLane:536870912,hydrationErrors:null},t=Nl(n),t.return=e,e.child=t,kn=e,Nn=null)):n=null,n===null)throw mt(e);return L2(n)?e.lanes=32:e.lanes=536870912,null}var p=o.children;return o=o.fallback,a?(gt(),a=e.mode,p=k0({mode:"hidden",children:p},a),o=Zt(o,a,t,null),p.return=e,o.return=e,p.sibling=o,e.child=p,o=e.child,o.memoizedState=r2(t),o.childLanes=o2(n,x,t),e.memoizedState=t2,Co(null,o)):(vt(e),a2(e,p))}var O=n.memoizedState;if(O!==null&&(p=O.dehydrated,p!==null)){if(c)e.flags&256?(vt(e),e.flags&=-257,e=c2(n,e,t)):e.memoizedState!==null?(gt(),e.child=n.child,e.flags|=128,e=null):(gt(),p=o.fallback,a=e.mode,o=k0({mode:"visible",children:o.children},a),p=Zt(p,a,t,null),p.flags|=2,o.return=e,p.return=e,o.sibling=p,e.child=o,Pt(e,n.child,null,t),o=e.child,o.memoizedState=r2(t),o.childLanes=o2(n,x,t),e.memoizedState=t2,e=Co(null,o));else if(vt(e),L2(p)){if(x=p.nextSibling&&p.nextSibling.dataset,x)var A=x.dgst;x=A,o=Error(l(419)),o.stack="",o.digest=x,Oo({value:o,source:null,stack:null}),e=c2(n,e,t)}else if(Ln||Ar(n,e,t,!1),x=(t&n.childLanes)!==0,Ln||x){if(x=jn,x!==null&&(o=Ui(x,t),o!==0&&o!==O.retryLane))throw O.retryLane=o,Vt(n,o),se(x,n,o),n2;H2(p)||ra(),e=c2(n,e,t)}else H2(p)?(e.flags|=192,e.child=n.child,e=null):(n=O.treeContext,Nn=ze(p.nextSibling),kn=e,hn=!0,ht=null,Ce=!1,n!==null&&zl(e,n),e=a2(e,o.children),e.flags|=4096);return e}return a?(gt(),p=o.fallback,a=e.mode,O=n.child,A=O.sibling,o=ke(O,{mode:"hidden",children:o.children}),o.subtreeFlags=O.subtreeFlags&65011712,A!==null?p=ke(A,p):(p=Zt(p,a,t,null),p.flags|=2),p.return=e,o.return=e,o.sibling=p,e.child=o,Co(null,o),o=e.child,p=n.child.memoizedState,p===null?p=r2(t):(a=p.cachePool,a!==null?(O=Bn._currentValue,a=a.parent!==O?{parent:O,pool:O}:a):a=Hl(),p={baseLanes:p.baseLanes|t,cachePool:a}),o.memoizedState=p,o.childLanes=o2(n,x,t),e.memoizedState=t2,Co(n.child,o)):(vt(e),t=n.child,n=t.sibling,t=ke(t,{mode:"visible",children:o.children}),t.return=e,t.sibling=null,n!==null&&(x=e.deletions,x===null?(e.deletions=[n],e.flags|=16):x.push(n)),e.child=t,e.memoizedState=null,t)}function a2(n,e){return e=k0({mode:"visible",children:e},n.mode),e.return=n,n.child=e}function k0(n,e){return n=Oe(22,n,null,e),n.lanes=0,n}function c2(n,e,t){return Pt(e,n.child,null,t),n=a2(e,e.pendingProps.children),n.flags|=2,e.memoizedState=null,n}function Iu(n,e,t){n.lanes|=e;var o=n.alternate;o!==null&&(o.lanes|=e),vc(n.return,e,t)}function i2(n,e,t,o,a,c){var x=n.memoizedState;x===null?n.memoizedState={isBackwards:e,rendering:null,renderingStartTime:0,last:o,tail:t,tailMode:a,treeForkCount:c}:(x.isBackwards=e,x.rendering=null,x.renderingStartTime=0,x.last=o,x.tail=t,x.tailMode=a,x.treeForkCount=c)}function Pu(n,e,t){var o=e.pendingProps,a=o.revealOrder,c=o.tail;o=o.children;var x=Dn.current,p=(x&2)!==0;if(p?(x=x&1|2,e.flags|=128):x&=1,L(Dn,x),$n(n,e,o,t),o=hn?qo:0,!p&&n!==null&&(n.flags&128)!==0)n:for(n=e.child;n!==null;){if(n.tag===13)n.memoizedState!==null&&Iu(n,t,e);else if(n.tag===19)Iu(n,t,e);else if(n.child!==null){n.child.return=n,n=n.child;continue}if(n===e)break n;for(;n.sibling===null;){if(n.return===null||n.return===e)break n;n=n.return}n.sibling.return=n.return,n=n.sibling}switch(a){case"forwards":for(t=e.child,a=null;t!==null;)n=t.alternate,n!==null&&D0(n)===null&&(a=t),t=t.sibling;t=a,t===null?(a=e.child,e.child=null):(a=t.sibling,t.sibling=null),i2(e,!1,a,t,c,o);break;case"backwards":case"unstable_legacy-backwards":for(t=null,a=e.child,e.child=null;a!==null;){if(n=a.alternate,n!==null&&D0(n)===null){e.child=a;break}n=a.sibling,a.sibling=t,t=a,a=n}i2(e,!0,t,null,c,o);break;case"together":i2(e,!1,null,null,void 0,o);break;default:e.memoizedState=null}return e.child}function nt(n,e,t){if(n!==null&&(e.dependencies=n.dependencies),At|=e.lanes,(t&e.childLanes)===0)if(n!==null){if(Ar(n,e,t,!1),(t&e.childLanes)===0)return null}else return null;if(n!==null&&e.child!==n.child)throw Error(l(153));if(e.child!==null){for(n=e.child,t=ke(n,n.pendingProps),e.child=t,t.return=e;n.sibling!==null;)n=n.sibling,t=t.sibling=ke(n,n.pendingProps),t.return=e;t.sibling=null}return e.child}function l2(n,e){return(n.lanes&e)!==0?!0:(n=n.dependencies,!!(n!==null&&T0(n)))}function Fp(n,e,t){switch(e.tag){case 3:mn(e,e.stateNode.containerInfo),qt(e,Bn,n.memoizedState.cache),Ft();break;case 27:case 5:to(e);break;case 4:mn(e,e.stateNode.containerInfo);break;case 10:qt(e,e.type,e.memoizedProps.value);break;case 31:if(e.memoizedState!==null)return e.flags|=128,zc(e),null;break;case 13:var o=e.memoizedState;if(o!==null)return o.dehydrated!==null?(vt(e),e.flags|=128,null):(t&e.child.childLanes)!==0?Wu(n,e,t):(vt(e),n=nt(n,e,t),n!==null?n.sibling:null);vt(e);break;case 19:var a=(n.flags&128)!==0;if(o=(t&e.childLanes)!==0,o||(Ar(n,e,t,!1),o=(t&e.childLanes)!==0),a){if(o)return Pu(n,e,t);e.flags|=128}if(a=e.memoizedState,a!==null&&(a.rendering=null,a.tail=null,a.lastEffect=null),L(Dn,Dn.current),o)break;return null;case 22:return e.lanes=0,Vu(n,e,t,e.pendingProps);case 24:qt(e,Bn,n.memoizedState.cache)}return nt(n,e,t)}function nx(n,e,t){if(n!==null)if(n.memoizedProps!==e.pendingProps)Ln=!0;else{if(!l2(n,t)&&(e.flags&128)===0)return Ln=!1,Fp(n,e,t);Ln=(n.flags&131072)!==0}else Ln=!1,hn&&(e.flags&1048576)!==0&&Ml(e,qo,e.index);switch(e.lanes=0,e.tag){case 16:n:{var o=e.pendingProps;if(n=Wt(e.elementType),e.type=n,typeof n=="function")pc(n)?(o=er(n,o),e.tag=1,e=Ju(null,e,n,o,t)):(e.tag=0,e=e2(null,e,n,o,t));else{if(n!=null){var a=n.$$typeof;if(a===un){e.tag=11,e=Ku(null,e,n,o,t);break n}else if(a===V){e.tag=14,e=Gu(null,e,n,o,t);break n}}throw e=ae(n)||n,Error(l(306,e,""))}}return e;case 0:return e2(n,e,e.type,e.pendingProps,t);case 1:return o=e.type,a=er(o,e.pendingProps),Ju(n,e,o,a,t);case 3:n:{if(mn(e,e.stateNode.containerInfo),n===null)throw Error(l(387));o=e.pendingProps;var c=e.memoizedState;a=c.element,Tc(n,e),_o(e,o,null,t);var x=e.memoizedState;if(o=x.cache,qt(e,Bn,o),o!==c.cache&&gc(e,[Bn],t,!0),Ao(),o=x.element,c.isDehydrated)if(c={element:o,isDehydrated:!1,cache:x.cache},e.updateQueue.baseState=c,e.memoizedState=c,e.flags&256){e=$u(n,e,o,t);break n}else if(o!==a){a=Te(Error(l(424)),e),Oo(a),e=$u(n,e,o,t);break n}else{switch(n=e.stateNode.containerInfo,n.nodeType){case 9:n=n.body;break;default:n=n.nodeName==="HTML"?n.ownerDocument.body:n}for(Nn=ze(n.firstChild),kn=e,hn=!0,ht=null,Ce=!0,t=Vl(e,null,o,t),e.child=t;t;)t.flags=t.flags&-3|4096,t=t.sibling}else{if(Ft(),o===a){e=nt(n,e,t);break n}$n(n,e,o,t)}e=e.child}return e;case 26:return F0(n,e),n===null?(t=sf(e.type,null,e.pendingProps,null))?e.memoizedState=t:hn||(t=e.type,n=e.pendingProps,o=xa(J.current).createElement(t),o[Fn]=e,o[ce]=n,Wn(o,t,n),Vn(o),e.stateNode=o):e.memoizedState=sf(e.type,n.memoizedProps,e.pendingProps,n.memoizedState),null;case 27:return to(e),n===null&&hn&&(o=e.stateNode=uf(e.type,e.pendingProps,J.current),kn=e,Ce=!0,a=Nn,Nt(e.type)?(Y2=a,Nn=ze(o.firstChild)):Nn=a),$n(n,e,e.pendingProps.children,t),F0(n,e),n===null&&(e.flags|=4194304),e.child;case 5:return n===null&&hn&&((a=o=Nn)&&(o=Sy(o,e.type,e.pendingProps,Ce),o!==null?(e.stateNode=o,kn=e,Nn=ze(o.firstChild),Ce=!1,a=!0):a=!1),a||mt(e)),to(e),a=e.type,c=e.pendingProps,x=n!==null?n.memoizedProps:null,o=c.children,D2(a,c)?o=null:x!==null&&D2(a,x)&&(e.flags|=32),e.memoizedState!==null&&(a=Rc(n,e,Bp,null,null,t),Zo._currentValue=a),F0(n,e),$n(n,e,o,t),e.child;case 6:return n===null&&hn&&((n=t=Nn)&&(t=by(t,e.pendingProps,Ce),t!==null?(e.stateNode=t,kn=e,Nn=null,n=!0):n=!1),n||mt(e)),null;case 13:return Wu(n,e,t);case 4:return mn(e,e.stateNode.containerInfo),o=e.pendingProps,n===null?e.child=Pt(e,null,o,t):$n(n,e,o,t),e.child;case 11:return Ku(n,e,e.type,e.pendingProps,t);case 7:return $n(n,e,e.pendingProps,t),e.child;case 8:return $n(n,e,e.pendingProps.children,t),e.child;case 12:return $n(n,e,e.pendingProps.children,t),e.child;case 10:return o=e.pendingProps,qt(e,e.type,o.value),$n(n,e,o.children,t),e.child;case 9:return a=e.type._context,o=e.pendingProps.children,Jt(e),a=Jn(a),o=o(a),e.flags|=1,$n(n,e,o,t),e.child;case 14:return Gu(n,e,e.type,e.pendingProps,t);case 15:return Qu(n,e,e.type,e.pendingProps,t);case 19:return Pu(n,e,t);case 31:return Zp(n,e,t);case 22:return Vu(n,e,t,e.pendingProps);case 24:return Jt(e),o=Jn(Bn),n===null?(a=Ac(),a===null&&(a=jn,c=Sc(),a.pooledCache=c,c.refCount++,c!==null&&(a.pooledCacheLanes|=t),a=c),e.memoizedState={parent:o,cache:a},Ec(e),qt(e,Bn,a)):((n.lanes&t)!==0&&(Tc(n,e),_o(e,null,null,t),Ao()),a=n.memoizedState,c=e.memoizedState,a.parent!==o?(a={parent:o,cache:o},e.memoizedState=a,e.lanes===0&&(e.memoizedState=e.updateQueue.baseState=a),qt(e,Bn,o)):(o=c.cache,qt(e,Bn,o),o!==a.cache&&gc(e,[Bn],t,!0))),$n(n,e,e.pendingProps.children,t),e.child;case 29:throw e.pendingProps}throw Error(l(156,e.tag))}function et(n){n.flags|=4}function u2(n,e,t,o,a){if((e=(n.mode&32)!==0)&&(e=!1),e){if(n.flags|=16777216,(a&335544128)===a)if(n.stateNode.complete)n.flags|=8192;else if(Ex())n.flags|=8192;else throw It=M0,_c}else n.flags&=-16777217}function ex(n,e){if(e.type!=="stylesheet"||(e.state.loading&4)!==0)n.flags&=-16777217;else if(n.flags|=16777216,!qf(e))if(Ex())n.flags|=8192;else throw It=M0,_c}function J0(n,e){e!==null&&(n.flags|=4),n.flags&16384&&(e=n.tag!==22?wi():536870912,n.lanes|=e,Ur|=e)}function Mo(n,e){if(!hn)switch(n.tailMode){case"hidden":e=n.tail;for(var t=null;e!==null;)e.alternate!==null&&(t=e),e=e.sibling;t===null?n.tail=null:t.sibling=null;break;case"collapsed":t=n.tail;for(var o=null;t!==null;)t.alternate!==null&&(o=t),t=t.sibling;o===null?e||n.tail===null?n.tail=null:n.tail.sibling=null:o.sibling=null}}function Cn(n){var e=n.alternate!==null&&n.alternate.child===n.child,t=0,o=0;if(e)for(var a=n.child;a!==null;)t|=a.lanes|a.childLanes,o|=a.subtreeFlags&65011712,o|=a.flags&65011712,a.return=n,a=a.sibling;else for(a=n.child;a!==null;)t|=a.lanes|a.childLanes,o|=a.subtreeFlags,o|=a.flags,a.return=n,a=a.sibling;return n.subtreeFlags|=o,n.childLanes=t,e}function kp(n,e,t){var o=e.pendingProps;switch(qc(e),e.tag){case 16:case 15:case 0:case 11:case 7:case 8:case 12:case 9:case 14:return Cn(e),null;case 1:return Cn(e),null;case 3:return t=e.stateNode,o=null,n!==null&&(o=n.memoizedState.cache),e.memoizedState.cache!==o&&(e.flags|=2048),We(Bn),Tn(),t.pendingContext&&(t.context=t.pendingContext,t.pendingContext=null),(n===null||n.child===null)&&(br(e)?et(e):n===null||n.memoizedState.isDehydrated&&(e.flags&256)===0||(e.flags|=1024,Oc())),Cn(e),null;case 26:var a=e.type,c=e.memoizedState;return n===null?(et(e),c!==null?(Cn(e),ex(e,c)):(Cn(e),u2(e,a,null,o,t))):c?c!==n.memoizedState?(et(e),Cn(e),ex(e,c)):(Cn(e),e.flags&=-16777217):(n=n.memoizedProps,n!==o&&et(e),Cn(e),u2(e,a,n,o,t)),null;case 27:if(c0(e),t=J.current,a=e.type,n!==null&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(!o){if(e.stateNode===null)throw Error(l(166));return Cn(e),null}n=K.current,br(e)?wl(e):(n=uf(a,o,t),e.stateNode=n,et(e))}return Cn(e),null;case 5:if(c0(e),a=e.type,n!==null&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(!o){if(e.stateNode===null)throw Error(l(166));return Cn(e),null}if(c=K.current,br(e))wl(e);else{var x=xa(J.current);switch(c){case 1:c=x.createElementNS("http://www.w3.org/2000/svg",a);break;case 2:c=x.createElementNS("http://www.w3.org/1998/Math/MathML",a);break;default:switch(a){case"svg":c=x.createElementNS("http://www.w3.org/2000/svg",a);break;case"math":c=x.createElementNS("http://www.w3.org/1998/Math/MathML",a);break;case"script":c=x.createElement("div"),c.innerHTML="<script><\/script>",c=c.removeChild(c.firstChild);break;case"select":c=typeof o.is=="string"?x.createElement("select",{is:o.is}):x.createElement("select"),o.multiple?c.multiple=!0:o.size&&(c.size=o.size);break;default:c=typeof o.is=="string"?x.createElement(a,{is:o.is}):x.createElement(a)}}c[Fn]=e,c[ce]=o;n:for(x=e.child;x!==null;){if(x.tag===5||x.tag===6)c.appendChild(x.stateNode);else if(x.tag!==4&&x.tag!==27&&x.child!==null){x.child.return=x,x=x.child;continue}if(x===e)break n;for(;x.sibling===null;){if(x.return===null||x.return===e)break n;x=x.return}x.sibling.return=x.return,x=x.sibling}e.stateNode=c;n:switch(Wn(c,a,o),a){case"button":case"input":case"select":case"textarea":o=!!o.autoFocus;break n;case"img":o=!0;break n;default:o=!1}o&&et(e)}}return Cn(e),u2(e,e.type,n===null?null:n.memoizedProps,e.pendingProps,t),null;case 6:if(n&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(typeof o!="string"&&e.stateNode===null)throw Error(l(166));if(n=J.current,br(e)){if(n=e.stateNode,t=e.memoizedProps,o=null,a=kn,a!==null)switch(a.tag){case 27:case 5:o=a.memoizedProps}n[Fn]=e,n=!!(n.nodeValue===t||o!==null&&o.suppressHydrationWarning===!0||Wx(n.nodeValue,t)),n||mt(e,!0)}else n=xa(n).createTextNode(o),n[Fn]=e,e.stateNode=n}return Cn(e),null;case 31:if(t=e.memoizedState,n===null||n.memoizedState!==null){if(o=br(e),t!==null){if(n===null){if(!o)throw Error(l(318));if(n=e.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(557));n[Fn]=e}else Ft(),(e.flags&128)===0&&(e.memoizedState=null),e.flags|=4;Cn(e),n=!1}else t=Oc(),n!==null&&n.memoizedState!==null&&(n.memoizedState.hydrationErrors=t),n=!0;if(!n)return e.flags&256?(ve(e),e):(ve(e),null);if((e.flags&128)!==0)throw Error(l(558))}return Cn(e),null;case 13:if(o=e.memoizedState,n===null||n.memoizedState!==null&&n.memoizedState.dehydrated!==null){if(a=br(e),o!==null&&o.dehydrated!==null){if(n===null){if(!a)throw Error(l(318));if(a=e.memoizedState,a=a!==null?a.dehydrated:null,!a)throw Error(l(317));a[Fn]=e}else Ft(),(e.flags&128)===0&&(e.memoizedState=null),e.flags|=4;Cn(e),a=!1}else a=Oc(),n!==null&&n.memoizedState!==null&&(n.memoizedState.hydrationErrors=a),a=!0;if(!a)return e.flags&256?(ve(e),e):(ve(e),null)}return ve(e),(e.flags&128)!==0?(e.lanes=t,e):(t=o!==null,n=n!==null&&n.memoizedState!==null,t&&(o=e.child,a=null,o.alternate!==null&&o.alternate.memoizedState!==null&&o.alternate.memoizedState.cachePool!==null&&(a=o.alternate.memoizedState.cachePool.pool),c=null,o.memoizedState!==null&&o.memoizedState.cachePool!==null&&(c=o.memoizedState.cachePool.pool),c!==a&&(o.flags|=2048)),t!==n&&t&&(e.child.flags|=8192),J0(e,e.updateQueue),Cn(e),null);case 4:return Tn(),n===null&&C2(e.stateNode.containerInfo),Cn(e),null;case 10:return We(e.type),Cn(e),null;case 19:if(N(Dn),o=e.memoizedState,o===null)return Cn(e),null;if(a=(e.flags&128)!==0,c=o.rendering,c===null)if(a)Mo(o,!1);else{if(Rn!==0||n!==null&&(n.flags&128)!==0)for(n=e.child;n!==null;){if(c=D0(n),c!==null){for(e.flags|=128,Mo(o,!1),n=c.updateQueue,e.updateQueue=n,J0(e,n),e.subtreeFlags=0,n=t,t=e.child;t!==null;)jl(t,n),t=t.sibling;return L(Dn,Dn.current&1|2),hn&&Je(e,o.treeForkCount),e.child}n=n.sibling}o.tail!==null&&he()>na&&(e.flags|=128,a=!0,Mo(o,!1),e.lanes=4194304)}else{if(!a)if(n=D0(c),n!==null){if(e.flags|=128,a=!0,n=n.updateQueue,e.updateQueue=n,J0(e,n),Mo(o,!0),o.tail===null&&o.tailMode==="hidden"&&!c.alternate&&!hn)return Cn(e),null}else 2*he()-o.renderingStartTime>na&&t!==536870912&&(e.flags|=128,a=!0,Mo(o,!1),e.lanes=4194304);o.isBackwards?(c.sibling=e.child,e.child=c):(n=o.last,n!==null?n.sibling=c:e.child=c,o.last=c)}return o.tail!==null?(n=o.tail,o.rendering=n,o.tail=n.sibling,o.renderingStartTime=he(),n.sibling=null,t=Dn.current,L(Dn,a?t&1|2:t&1),hn&&Je(e,o.treeForkCount),n):(Cn(e),null);case 22:case 23:return ve(e),Mc(),o=e.memoizedState!==null,n!==null?n.memoizedState!==null!==o&&(e.flags|=8192):o&&(e.flags|=8192),o?(t&536870912)!==0&&(e.flags&128)===0&&(Cn(e),e.subtreeFlags&6&&(e.flags|=8192)):Cn(e),t=e.updateQueue,t!==null&&J0(e,t.retryQueue),t=null,n!==null&&n.memoizedState!==null&&n.memoizedState.cachePool!==null&&(t=n.memoizedState.cachePool.pool),o=null,e.memoizedState!==null&&e.memoizedState.cachePool!==null&&(o=e.memoizedState.cachePool.pool),o!==t&&(e.flags|=2048),n!==null&&N($t),null;case 24:return t=null,n!==null&&(t=n.memoizedState.cache),e.memoizedState.cache!==t&&(e.flags|=2048),We(Bn),Cn(e),null;case 25:return null;case 30:return null}throw Error(l(156,e.tag))}function Jp(n,e){switch(qc(e),e.tag){case 1:return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 3:return We(Bn),Tn(),n=e.flags,(n&65536)!==0&&(n&128)===0?(e.flags=n&-65537|128,e):null;case 26:case 27:case 5:return c0(e),null;case 31:if(e.memoizedState!==null){if(ve(e),e.alternate===null)throw Error(l(340));Ft()}return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 13:if(ve(e),n=e.memoizedState,n!==null&&n.dehydrated!==null){if(e.alternate===null)throw Error(l(340));Ft()}return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 19:return N(Dn),null;case 4:return Tn(),null;case 10:return We(e.type),null;case 22:case 23:return ve(e),Mc(),n!==null&&N($t),n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 24:return We(Bn),null;case 25:return null;default:return null}}function tx(n,e){switch(qc(e),e.tag){case 3:We(Bn),Tn();break;case 26:case 27:case 5:c0(e);break;case 4:Tn();break;case 31:e.memoizedState!==null&&ve(e);break;case 13:ve(e);break;case 19:N(Dn);break;case 10:We(e.type);break;case 22:case 23:ve(e),Mc(),n!==null&&N($t);break;case 24:We(Bn)}}function zo(n,e){try{var t=e.updateQueue,o=t!==null?t.lastEffect:null;if(o!==null){var a=o.next;t=a;do{if((t.tag&n)===n){o=void 0;var c=t.create,x=t.inst;o=c(),x.destroy=o}t=t.next}while(t!==a)}}catch(p){bn(e,e.return,p)}}function St(n,e,t){try{var o=e.updateQueue,a=o!==null?o.lastEffect:null;if(a!==null){var c=a.next;o=c;do{if((o.tag&n)===n){var x=o.inst,p=x.destroy;if(p!==void 0){x.destroy=void 0,a=e;var O=t,A=p;try{A()}catch(z){bn(a,O,z)}}}o=o.next}while(o!==c)}}catch(z){bn(e,e.return,z)}}function rx(n){var e=n.updateQueue;if(e!==null){var t=n.stateNode;try{Fl(e,t)}catch(o){bn(n,n.return,o)}}}function ox(n,e,t){t.props=er(n.type,n.memoizedProps),t.state=n.memoizedState;try{t.componentWillUnmount()}catch(o){bn(n,e,o)}}function wo(n,e){try{var t=n.ref;if(t!==null){switch(n.tag){case 26:case 27:case 5:var o=n.stateNode;break;case 30:o=n.stateNode;break;default:o=n.stateNode}typeof t=="function"?n.refCleanup=t(o):t.current=o}}catch(a){bn(n,e,a)}}function Ke(n,e){var t=n.ref,o=n.refCleanup;if(t!==null)if(typeof o=="function")try{o()}catch(a){bn(n,e,a)}finally{n.refCleanup=null,n=n.alternate,n!=null&&(n.refCleanup=null)}else if(typeof t=="function")try{t(null)}catch(a){bn(n,e,a)}else t.current=null}function ax(n){var e=n.type,t=n.memoizedProps,o=n.stateNode;try{n:switch(e){case"button":case"input":case"select":case"textarea":t.autoFocus&&o.focus();break n;case"img":t.src?o.src=t.src:t.srcSet&&(o.srcset=t.srcSet)}}catch(a){bn(n,n.return,a)}}function x2(n,e,t){try{var o=n.stateNode;qy(o,n.type,t,e),o[ce]=e}catch(a){bn(n,n.return,a)}}function cx(n){return n.tag===5||n.tag===3||n.tag===26||n.tag===27&&Nt(n.type)||n.tag===4}function f2(n){n:for(;;){for(;n.sibling===null;){if(n.return===null||cx(n.return))return null;n=n.return}for(n.sibling.return=n.return,n=n.sibling;n.tag!==5&&n.tag!==6&&n.tag!==18;){if(n.tag===27&&Nt(n.type)||n.flags&2||n.child===null||n.tag===4)continue n;n.child.return=n,n=n.child}if(!(n.flags&2))return n.stateNode}}function s2(n,e,t){var o=n.tag;if(o===5||o===6)n=n.stateNode,e?(t.nodeType===9?t.body:t.nodeName==="HTML"?t.ownerDocument.body:t).insertBefore(n,e):(e=t.nodeType===9?t.body:t.nodeName==="HTML"?t.ownerDocument.body:t,e.appendChild(n),t=t._reactRootContainer,t!=null||e.onclick!==null||(e.onclick=Ze));else if(o!==4&&(o===27&&Nt(n.type)&&(t=n.stateNode,e=null),n=n.child,n!==null))for(s2(n,e,t),n=n.sibling;n!==null;)s2(n,e,t),n=n.sibling}function $0(n,e,t){var o=n.tag;if(o===5||o===6)n=n.stateNode,e?t.insertBefore(n,e):t.appendChild(n);else if(o!==4&&(o===27&&Nt(n.type)&&(t=n.stateNode),n=n.child,n!==null))for($0(n,e,t),n=n.sibling;n!==null;)$0(n,e,t),n=n.sibling}function ix(n){var e=n.stateNode,t=n.memoizedProps;try{for(var o=n.type,a=e.attributes;a.length;)e.removeAttributeNode(a[0]);Wn(e,o,t),e[Fn]=n,e[ce]=t}catch(c){bn(n,n.return,c)}}var tt=!1,Yn=!1,p2=!1,lx=typeof WeakSet=="function"?WeakSet:Set,Zn=null;function $p(n,e){if(n=n.containerInfo,w2=qa,n=Xl(n),cc(n)){if("selectionStart"in n)var t={start:n.selectionStart,end:n.selectionEnd};else n:{t=(t=n.ownerDocument)&&t.defaultView||window;var o=t.getSelection&&t.getSelection();if(o&&o.rangeCount!==0){t=o.anchorNode;var a=o.anchorOffset,c=o.focusNode;o=o.focusOffset;try{t.nodeType,c.nodeType}catch{t=null;break n}var x=0,p=-1,O=-1,A=0,z=0,R=n,_=null;e:for(;;){for(var j;R!==t||a!==0&&R.nodeType!==3||(p=x+a),R!==c||o!==0&&R.nodeType!==3||(O=x+o),R.nodeType===3&&(x+=R.nodeValue.length),(j=R.firstChild)!==null;)_=R,R=j;for(;;){if(R===n)break e;if(_===t&&++A===a&&(p=x),_===c&&++z===o&&(O=x),(j=R.nextSibling)!==null)break;R=_,_=R.parentNode}R=j}t=p===-1||O===-1?null:{start:p,end:O}}else t=null}t=t||{start:0,end:0}}else t=null;for(R2={focusedElem:n,selectionRange:t},qa=!1,Zn=e;Zn!==null;)if(e=Zn,n=e.child,(e.subtreeFlags&1028)!==0&&n!==null)n.return=e,Zn=n;else for(;Zn!==null;){switch(e=Zn,c=e.alternate,n=e.flags,e.tag){case 0:if((n&4)!==0&&(n=e.updateQueue,n=n!==null?n.events:null,n!==null))for(t=0;t<n.length;t++)a=n[t],a.ref.impl=a.nextImpl;break;case 11:case 15:break;case 1:if((n&1024)!==0&&c!==null){n=void 0,t=e,a=c.memoizedProps,c=c.memoizedState,o=t.stateNode;try{var Z=er(t.type,a);n=o.getSnapshotBeforeUpdate(Z,c),o.__reactInternalSnapshotBeforeUpdate=n}catch(nn){bn(t,t.return,nn)}}break;case 3:if((n&1024)!==0){if(n=e.stateNode.containerInfo,t=n.nodeType,t===9)B2(n);else if(t===1)switch(n.nodeName){case"HEAD":case"HTML":case"BODY":B2(n);break;default:n.textContent=""}}break;case 5:case 26:case 27:case 6:case 4:case 17:break;default:if((n&1024)!==0)throw Error(l(163))}if(n=e.sibling,n!==null){n.return=e.return,Zn=n;break}Zn=e.return}}function ux(n,e,t){var o=t.flags;switch(t.tag){case 0:case 11:case 15:ot(n,t),o&4&&zo(5,t);break;case 1:if(ot(n,t),o&4)if(n=t.stateNode,e===null)try{n.componentDidMount()}catch(x){bn(t,t.return,x)}else{var a=er(t.type,e.memoizedProps);e=e.memoizedState;try{n.componentDidUpdate(a,e,n.__reactInternalSnapshotBeforeUpdate)}catch(x){bn(t,t.return,x)}}o&64&&rx(t),o&512&&wo(t,t.return);break;case 3:if(ot(n,t),o&64&&(n=t.updateQueue,n!==null)){if(e=null,t.child!==null)switch(t.child.tag){case 27:case 5:e=t.child.stateNode;break;case 1:e=t.child.stateNode}try{Fl(n,e)}catch(x){bn(t,t.return,x)}}break;case 27:e===null&&o&4&&ix(t);case 26:case 5:ot(n,t),e===null&&o&4&&ax(t),o&512&&wo(t,t.return);break;case 12:ot(n,t);break;case 31:ot(n,t),o&4&&sx(n,t);break;case 13:ot(n,t),o&4&&px(n,t),o&64&&(n=t.memoizedState,n!==null&&(n=n.dehydrated,n!==null&&(t=ay.bind(null,t),Ay(n,t))));break;case 22:if(o=t.memoizedState!==null||tt,!o){e=e!==null&&e.memoizedState!==null||Yn,a=tt;var c=Yn;tt=o,(Yn=e)&&!c?at(n,t,(t.subtreeFlags&8772)!==0):ot(n,t),tt=a,Yn=c}break;case 30:break;default:ot(n,t)}}function xx(n){var e=n.alternate;e!==null&&(n.alternate=null,xx(e)),n.child=null,n.deletions=null,n.sibling=null,n.tag===5&&(e=n.stateNode,e!==null&&Ga(e)),n.stateNode=null,n.return=null,n.dependencies=null,n.memoizedProps=null,n.memoizedState=null,n.pendingProps=null,n.stateNode=null,n.updateQueue=null}var Mn=null,le=!1;function rt(n,e,t){for(t=t.child;t!==null;)fx(n,e,t),t=t.sibling}function fx(n,e,t){if(me&&typeof me.onCommitFiberUnmount=="function")try{me.onCommitFiberUnmount(ro,t)}catch{}switch(t.tag){case 26:Yn||Ke(t,e),rt(n,e,t),t.memoizedState?t.memoizedState.count--:t.stateNode&&(t=t.stateNode,t.parentNode.removeChild(t));break;case 27:Yn||Ke(t,e);var o=Mn,a=le;Nt(t.type)&&(Mn=t.stateNode,le=!1),rt(n,e,t),Go(t.stateNode),Mn=o,le=a;break;case 5:Yn||Ke(t,e);case 6:if(o=Mn,a=le,Mn=null,rt(n,e,t),Mn=o,le=a,Mn!==null)if(le)try{(Mn.nodeType===9?Mn.body:Mn.nodeName==="HTML"?Mn.ownerDocument.body:Mn).removeChild(t.stateNode)}catch(c){bn(t,e,c)}else try{Mn.removeChild(t.stateNode)}catch(c){bn(t,e,c)}break;case 18:Mn!==null&&(le?(n=Mn,rf(n.nodeType===9?n.body:n.nodeName==="HTML"?n.ownerDocument.body:n,t.stateNode),Vr(n)):rf(Mn,t.stateNode));break;case 4:o=Mn,a=le,Mn=t.stateNode.containerInfo,le=!0,rt(n,e,t),Mn=o,le=a;break;case 0:case 11:case 14:case 15:St(2,t,e),Yn||St(4,t,e),rt(n,e,t);break;case 1:Yn||(Ke(t,e),o=t.stateNode,typeof o.componentWillUnmount=="function"&&ox(t,e,o)),rt(n,e,t);break;case 21:rt(n,e,t);break;case 22:Yn=(o=Yn)||t.memoizedState!==null,rt(n,e,t),Yn=o;break;default:rt(n,e,t)}}function sx(n,e){if(e.memoizedState===null&&(n=e.alternate,n!==null&&(n=n.memoizedState,n!==null))){n=n.dehydrated;try{Vr(n)}catch(t){bn(e,e.return,t)}}}function px(n,e){if(e.memoizedState===null&&(n=e.alternate,n!==null&&(n=n.memoizedState,n!==null&&(n=n.dehydrated,n!==null))))try{Vr(n)}catch(t){bn(e,e.return,t)}}function Wp(n){switch(n.tag){case 31:case 13:case 19:var e=n.stateNode;return e===null&&(e=n.stateNode=new lx),e;case 22:return n=n.stateNode,e=n._retryCache,e===null&&(e=n._retryCache=new lx),e;default:throw Error(l(435,n.tag))}}function W0(n,e){var t=Wp(n);e.forEach(function(o){if(!t.has(o)){t.add(o);var a=cy.bind(null,n,o);o.then(a,a)}})}function ue(n,e){var t=e.deletions;if(t!==null)for(var o=0;o<t.length;o++){var a=t[o],c=n,x=e,p=x;n:for(;p!==null;){switch(p.tag){case 27:if(Nt(p.type)){Mn=p.stateNode,le=!1;break n}break;case 5:Mn=p.stateNode,le=!1;break n;case 3:case 4:Mn=p.stateNode.containerInfo,le=!0;break n}p=p.return}if(Mn===null)throw Error(l(160));fx(c,x,a),Mn=null,le=!1,c=a.alternate,c!==null&&(c.return=null),a.return=null}if(e.subtreeFlags&13886)for(e=e.child;e!==null;)yx(e,n),e=e.sibling}var Ue=null;function yx(n,e){var t=n.alternate,o=n.flags;switch(n.tag){case 0:case 11:case 14:case 15:ue(e,n),xe(n),o&4&&(St(3,n,n.return),zo(3,n),St(5,n,n.return));break;case 1:ue(e,n),xe(n),o&512&&(Yn||t===null||Ke(t,t.return)),o&64&&tt&&(n=n.updateQueue,n!==null&&(o=n.callbacks,o!==null&&(t=n.shared.hiddenCallbacks,n.shared.hiddenCallbacks=t===null?o:t.concat(o))));break;case 26:var a=Ue;if(ue(e,n),xe(n),o&512&&(Yn||t===null||Ke(t,t.return)),o&4){var c=t!==null?t.memoizedState:null;if(o=n.memoizedState,t===null)if(o===null)if(n.stateNode===null){n:{o=n.type,t=n.memoizedProps,a=a.ownerDocument||a;e:switch(o){case"title":c=a.getElementsByTagName("title")[0],(!c||c[co]||c[Fn]||c.namespaceURI==="http://www.w3.org/2000/svg"||c.hasAttribute("itemprop"))&&(c=a.createElement(o),a.head.insertBefore(c,a.querySelector("head > title"))),Wn(c,o,t),c[Fn]=n,Vn(c),o=c;break n;case"link":var x=hf("link","href",a).get(o+(t.href||""));if(x){for(var p=0;p<x.length;p++)if(c=x[p],c.getAttribute("href")===(t.href==null||t.href===""?null:t.href)&&c.getAttribute("rel")===(t.rel==null?null:t.rel)&&c.getAttribute("title")===(t.title==null?null:t.title)&&c.getAttribute("crossorigin")===(t.crossOrigin==null?null:t.crossOrigin)){x.splice(p,1);break e}}c=a.createElement(o),Wn(c,o,t),a.head.appendChild(c);break;case"meta":if(x=hf("meta","content",a).get(o+(t.content||""))){for(p=0;p<x.length;p++)if(c=x[p],c.getAttribute("content")===(t.content==null?null:""+t.content)&&c.getAttribute("name")===(t.name==null?null:t.name)&&c.getAttribute("property")===(t.property==null?null:t.property)&&c.getAttribute("http-equiv")===(t.httpEquiv==null?null:t.httpEquiv)&&c.getAttribute("charset")===(t.charSet==null?null:t.charSet)){x.splice(p,1);break e}}c=a.createElement(o),Wn(c,o,t),a.head.appendChild(c);break;default:throw Error(l(468,o))}c[Fn]=n,Vn(c),o=c}n.stateNode=o}else mf(a,n.type,n.stateNode);else n.stateNode=yf(a,o,n.memoizedProps);else c!==o?(c===null?t.stateNode!==null&&(t=t.stateNode,t.parentNode.removeChild(t)):c.count--,o===null?mf(a,n.type,n.stateNode):yf(a,o,n.memoizedProps)):o===null&&n.stateNode!==null&&x2(n,n.memoizedProps,t.memoizedProps)}break;case 27:ue(e,n),xe(n),o&512&&(Yn||t===null||Ke(t,t.return)),t!==null&&o&4&&x2(n,n.memoizedProps,t.memoizedProps);break;case 5:if(ue(e,n),xe(n),o&512&&(Yn||t===null||Ke(t,t.return)),n.flags&32){a=n.stateNode;try{yr(a,"")}catch(Z){bn(n,n.return,Z)}}o&4&&n.stateNode!=null&&(a=n.memoizedProps,x2(n,a,t!==null?t.memoizedProps:a)),o&1024&&(p2=!0);break;case 6:if(ue(e,n),xe(n),o&4){if(n.stateNode===null)throw Error(l(162));o=n.memoizedProps,t=n.stateNode;try{t.nodeValue=o}catch(Z){bn(n,n.return,Z)}}break;case 3:if(pa=null,a=Ue,Ue=fa(e.containerInfo),ue(e,n),Ue=a,xe(n),o&4&&t!==null&&t.memoizedState.isDehydrated)try{Vr(e.containerInfo)}catch(Z){bn(n,n.return,Z)}p2&&(p2=!1,hx(n));break;case 4:o=Ue,Ue=fa(n.stateNode.containerInfo),ue(e,n),xe(n),Ue=o;break;case 12:ue(e,n),xe(n);break;case 31:ue(e,n),xe(n),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,W0(n,o)));break;case 13:ue(e,n),xe(n),n.child.flags&8192&&n.memoizedState!==null!=(t!==null&&t.memoizedState!==null)&&(P0=he()),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,W0(n,o)));break;case 22:a=n.memoizedState!==null;var O=t!==null&&t.memoizedState!==null,A=tt,z=Yn;if(tt=A||a,Yn=z||O,ue(e,n),Yn=z,tt=A,xe(n),o&8192)n:for(e=n.stateNode,e._visibility=a?e._visibility&-2:e._visibility|1,a&&(t===null||O||tt||Yn||tr(n)),t=null,e=n;;){if(e.tag===5||e.tag===26){if(t===null){O=t=e;try{if(c=O.stateNode,a)x=c.style,typeof x.setProperty=="function"?x.setProperty("display","none","important"):x.display="none";else{p=O.stateNode;var R=O.memoizedProps.style,_=R!=null&&R.hasOwnProperty("display")?R.display:null;p.style.display=_==null||typeof _=="boolean"?"":(""+_).trim()}}catch(Z){bn(O,O.return,Z)}}}else if(e.tag===6){if(t===null){O=e;try{O.stateNode.nodeValue=a?"":O.memoizedProps}catch(Z){bn(O,O.return,Z)}}}else if(e.tag===18){if(t===null){O=e;try{var j=O.stateNode;a?of(j,!0):of(O.stateNode,!1)}catch(Z){bn(O,O.return,Z)}}}else if((e.tag!==22&&e.tag!==23||e.memoizedState===null||e===n)&&e.child!==null){e.child.return=e,e=e.child;continue}if(e===n)break n;for(;e.sibling===null;){if(e.return===null||e.return===n)break n;t===e&&(t=null),e=e.return}t===e&&(t=null),e.sibling.return=e.return,e=e.sibling}o&4&&(o=n.updateQueue,o!==null&&(t=o.retryQueue,t!==null&&(o.retryQueue=null,W0(n,t))));break;case 19:ue(e,n),xe(n),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,W0(n,o)));break;case 30:break;case 21:break;default:ue(e,n),xe(n)}}function xe(n){var e=n.flags;if(e&2){try{for(var t,o=n.return;o!==null;){if(cx(o)){t=o;break}o=o.return}if(t==null)throw Error(l(160));switch(t.tag){case 27:var a=t.stateNode,c=f2(n);$0(n,c,a);break;case 5:var x=t.stateNode;t.flags&32&&(yr(x,""),t.flags&=-33);var p=f2(n);$0(n,p,x);break;case 3:case 4:var O=t.stateNode.containerInfo,A=f2(n);s2(n,A,O);break;default:throw Error(l(161))}}catch(z){bn(n,n.return,z)}n.flags&=-3}e&4096&&(n.flags&=-4097)}function hx(n){if(n.subtreeFlags&1024)for(n=n.child;n!==null;){var e=n;hx(e),e.tag===5&&e.flags&1024&&e.stateNode.reset(),n=n.sibling}}function ot(n,e){if(e.subtreeFlags&8772)for(e=e.child;e!==null;)ux(n,e.alternate,e),e=e.sibling}function tr(n){for(n=n.child;n!==null;){var e=n;switch(e.tag){case 0:case 11:case 14:case 15:St(4,e,e.return),tr(e);break;case 1:Ke(e,e.return);var t=e.stateNode;typeof t.componentWillUnmount=="function"&&ox(e,e.return,t),tr(e);break;case 27:Go(e.stateNode);case 26:case 5:Ke(e,e.return),tr(e);break;case 22:e.memoizedState===null&&tr(e);break;case 30:tr(e);break;default:tr(e)}n=n.sibling}}function at(n,e,t){for(t=t&&(e.subtreeFlags&8772)!==0,e=e.child;e!==null;){var o=e.alternate,a=n,c=e,x=c.flags;switch(c.tag){case 0:case 11:case 15:at(a,c,t),zo(4,c);break;case 1:if(at(a,c,t),o=c,a=o.stateNode,typeof a.componentDidMount=="function")try{a.componentDidMount()}catch(A){bn(o,o.return,A)}if(o=c,a=o.updateQueue,a!==null){var p=o.stateNode;try{var O=a.shared.hiddenCallbacks;if(O!==null)for(a.shared.hiddenCallbacks=null,a=0;a<O.length;a++)Zl(O[a],p)}catch(A){bn(o,o.return,A)}}t&&x&64&&rx(c),wo(c,c.return);break;case 27:ix(c);case 26:case 5:at(a,c,t),t&&o===null&&x&4&&ax(c),wo(c,c.return);break;case 12:at(a,c,t);break;case 31:at(a,c,t),t&&x&4&&sx(a,c);break;case 13:at(a,c,t),t&&x&4&&px(a,c);break;case 22:c.memoizedState===null&&at(a,c,t),wo(c,c.return);break;case 30:break;default:at(a,c,t)}e=e.sibling}}function y2(n,e){var t=null;n!==null&&n.memoizedState!==null&&n.memoizedState.cachePool!==null&&(t=n.memoizedState.cachePool.pool),n=null,e.memoizedState!==null&&e.memoizedState.cachePool!==null&&(n=e.memoizedState.cachePool.pool),n!==t&&(n!=null&&n.refCount++,t!=null&&Xo(t))}function h2(n,e){n=null,e.alternate!==null&&(n=e.alternate.memoizedState.cache),e=e.memoizedState.cache,e!==n&&(e.refCount++,n!=null&&Xo(n))}function Be(n,e,t,o){if(e.subtreeFlags&10256)for(e=e.child;e!==null;)mx(n,e,t,o),e=e.sibling}function mx(n,e,t,o){var a=e.flags;switch(e.tag){case 0:case 11:case 15:Be(n,e,t,o),a&2048&&zo(9,e);break;case 1:Be(n,e,t,o);break;case 3:Be(n,e,t,o),a&2048&&(n=null,e.alternate!==null&&(n=e.alternate.memoizedState.cache),e=e.memoizedState.cache,e!==n&&(e.refCount++,n!=null&&Xo(n)));break;case 12:if(a&2048){Be(n,e,t,o),n=e.stateNode;try{var c=e.memoizedProps,x=c.id,p=c.onPostCommit;typeof p=="function"&&p(x,e.alternate===null?"mount":"update",n.passiveEffectDuration,-0)}catch(O){bn(e,e.return,O)}}else Be(n,e,t,o);break;case 31:Be(n,e,t,o);break;case 13:Be(n,e,t,o);break;case 23:break;case 22:c=e.stateNode,x=e.alternate,e.memoizedState!==null?c._visibility&2?Be(n,e,t,o):Ro(n,e):c._visibility&2?Be(n,e,t,o):(c._visibility|=2,wr(n,e,t,o,(e.subtreeFlags&10256)!==0||!1)),a&2048&&y2(x,e);break;case 24:Be(n,e,t,o),a&2048&&h2(e.alternate,e);break;default:Be(n,e,t,o)}}function wr(n,e,t,o,a){for(a=a&&((e.subtreeFlags&10256)!==0||!1),e=e.child;e!==null;){var c=n,x=e,p=t,O=o,A=x.flags;switch(x.tag){case 0:case 11:case 15:wr(c,x,p,O,a),zo(8,x);break;case 23:break;case 22:var z=x.stateNode;x.memoizedState!==null?z._visibility&2?wr(c,x,p,O,a):Ro(c,x):(z._visibility|=2,wr(c,x,p,O,a)),a&&A&2048&&y2(x.alternate,x);break;case 24:wr(c,x,p,O,a),a&&A&2048&&h2(x.alternate,x);break;default:wr(c,x,p,O,a)}e=e.sibling}}function Ro(n,e){if(e.subtreeFlags&10256)for(e=e.child;e!==null;){var t=n,o=e,a=o.flags;switch(o.tag){case 22:Ro(t,o),a&2048&&y2(o.alternate,o);break;case 24:Ro(t,o),a&2048&&h2(o.alternate,o);break;default:Ro(t,o)}e=e.sibling}}var Do=8192;function Rr(n,e,t){if(n.subtreeFlags&Do)for(n=n.child;n!==null;)qx(n,e,t),n=n.sibling}function qx(n,e,t){switch(n.tag){case 26:Rr(n,e,t),n.flags&Do&&n.memoizedState!==null&&Uy(t,Ue,n.memoizedState,n.memoizedProps);break;case 5:Rr(n,e,t);break;case 3:case 4:var o=Ue;Ue=fa(n.stateNode.containerInfo),Rr(n,e,t),Ue=o;break;case 22:n.memoizedState===null&&(o=n.alternate,o!==null&&o.memoizedState!==null?(o=Do,Do=16777216,Rr(n,e,t),Do=o):Rr(n,e,t));break;default:Rr(n,e,t)}}function dx(n){var e=n.alternate;if(e!==null&&(n=e.child,n!==null)){e.child=null;do e=n.sibling,n.sibling=null,n=e;while(n!==null)}}function Uo(n){var e=n.deletions;if((n.flags&16)!==0){if(e!==null)for(var t=0;t<e.length;t++){var o=e[t];Zn=o,Xx(o,n)}dx(n)}if(n.subtreeFlags&10256)for(n=n.child;n!==null;)Ox(n),n=n.sibling}function Ox(n){switch(n.tag){case 0:case 11:case 15:Uo(n),n.flags&2048&&St(9,n,n.return);break;case 3:Uo(n);break;case 12:Uo(n);break;case 22:var e=n.stateNode;n.memoizedState!==null&&e._visibility&2&&(n.return===null||n.return.tag!==13)?(e._visibility&=-3,I0(n)):Uo(n);break;default:Uo(n)}}function I0(n){var e=n.deletions;if((n.flags&16)!==0){if(e!==null)for(var t=0;t<e.length;t++){var o=e[t];Zn=o,Xx(o,n)}dx(n)}for(n=n.child;n!==null;){switch(e=n,e.tag){case 0:case 11:case 15:St(8,e,e.return),I0(e);break;case 22:t=e.stateNode,t._visibility&2&&(t._visibility&=-3,I0(e));break;default:I0(e)}n=n.sibling}}function Xx(n,e){for(;Zn!==null;){var t=Zn;switch(t.tag){case 0:case 11:case 15:St(8,t,e);break;case 23:case 22:if(t.memoizedState!==null&&t.memoizedState.cachePool!==null){var o=t.memoizedState.cachePool.pool;o!=null&&o.refCount++}break;case 24:Xo(t.memoizedState.cache)}if(o=t.child,o!==null)o.return=t,Zn=o;else n:for(t=n;Zn!==null;){o=Zn;var a=o.sibling,c=o.return;if(xx(o),o===t){Zn=null;break n}if(a!==null){a.return=c,Zn=a;break n}Zn=c}}}var Ip={getCacheForType:function(n){var e=Jn(Bn),t=e.data.get(n);return t===void 0&&(t=n(),e.data.set(n,t)),t},cacheSignal:function(){return Jn(Bn).controller.signal}},Pp=typeof WeakMap=="function"?WeakMap:Map,Xn=0,jn=null,fn=null,pn=0,Sn=0,ge=null,bt=!1,Dr=!1,m2=!1,ct=0,Rn=0,At=0,rr=0,q2=0,Se=0,Ur=0,Bo=null,fe=null,d2=!1,P0=0,vx=0,na=1/0,ea=null,_t=null,Gn=0,Et=null,Br=null,it=0,O2=0,X2=null,gx=null,Ho=0,v2=null;function be(){return(Xn&2)!==0&&pn!==0?pn&-pn:M.T!==null?E2():Bi()}function Sx(){if(Se===0)if((pn&536870912)===0||hn){var n=u0;u0<<=1,(u0&3932160)===0&&(u0=262144),Se=n}else Se=536870912;return n=Xe.current,n!==null&&(n.flags|=32),Se}function se(n,e,t){(n===jn&&(Sn===2||Sn===9)||n.cancelPendingCommit!==null)&&(Hr(n,0),Tt(n,pn,Se,!1)),ao(n,t),((Xn&2)===0||n!==jn)&&(n===jn&&((Xn&2)===0&&(rr|=t),Rn===4&&Tt(n,pn,Se,!1)),Ge(n))}function bx(n,e,t){if((Xn&6)!==0)throw Error(l(327));var o=!t&&(e&127)===0&&(e&n.expiredLanes)===0||oo(n,e),a=o?ty(n,e):S2(n,e,!0),c=o;do{if(a===0){Dr&&!o&&Tt(n,e,0,!1);break}else{if(t=n.current.alternate,c&&!ny(t)){a=S2(n,e,!1),c=!1;continue}if(a===2){if(c=e,n.errorRecoveryDisabledLanes&c)var x=0;else x=n.pendingLanes&-536870913,x=x!==0?x:x&536870912?536870912:0;if(x!==0){e=x;n:{var p=n;a=Bo;var O=p.current.memoizedState.isDehydrated;if(O&&(Hr(p,x).flags|=256),x=S2(p,x,!1),x!==2){if(m2&&!O){p.errorRecoveryDisabledLanes|=c,rr|=c,a=4;break n}c=fe,fe=a,c!==null&&(fe===null?fe=c:fe.push.apply(fe,c))}a=x}if(c=!1,a!==2)continue}}if(a===1){Hr(n,0),Tt(n,e,0,!0);break}n:{switch(o=n,c=a,c){case 0:case 1:throw Error(l(345));case 4:if((e&4194048)!==e)break;case 6:Tt(o,e,Se,!bt);break n;case 2:fe=null;break;case 3:case 5:break;default:throw Error(l(329))}if((e&62914560)===e&&(a=P0+300-he(),10<a)){if(Tt(o,e,Se,!bt),f0(o,0,!0)!==0)break n;it=e,o.timeoutHandle=ef(Ax.bind(null,o,t,fe,ea,d2,e,Se,rr,Ur,bt,c,"Throttled",-0,0),a);break n}Ax(o,t,fe,ea,d2,e,Se,rr,Ur,bt,c,null,-0,0)}}break}while(!0);Ge(n)}function Ax(n,e,t,o,a,c,x,p,O,A,z,R,_,j){if(n.timeoutHandle=-1,R=e.subtreeFlags,R&8192||(R&16785408)===16785408){R={stylesheets:null,count:0,imgCount:0,imgBytes:0,suspenseyImages:[],waitingForImages:!0,waitingForViewTransition:!1,unsuspend:Ze},qx(e,c,R);var Z=(c&62914560)===c?P0-he():(c&4194048)===c?vx-he():0;if(Z=By(R,Z),Z!==null){it=c,n.cancelPendingCommit=Z(zx.bind(null,n,e,c,t,o,a,x,p,O,z,R,null,_,j)),Tt(n,c,x,!A);return}}zx(n,e,c,t,o,a,x,p,O)}function ny(n){for(var e=n;;){var t=e.tag;if((t===0||t===11||t===15)&&e.flags&16384&&(t=e.updateQueue,t!==null&&(t=t.stores,t!==null)))for(var o=0;o<t.length;o++){var a=t[o],c=a.getSnapshot;a=a.value;try{if(!de(c(),a))return!1}catch{return!1}}if(t=e.child,e.subtreeFlags&16384&&t!==null)t.return=e,e=t;else{if(e===n)break;for(;e.sibling===null;){if(e.return===null||e.return===n)return!0;e=e.return}e.sibling.return=e.return,e=e.sibling}}return!0}function Tt(n,e,t,o){e&=~q2,e&=~rr,n.suspendedLanes|=e,n.pingedLanes&=~e,o&&(n.warmLanes|=e),o=n.expirationTimes;for(var a=e;0<a;){var c=31-qe(a),x=1<<c;o[c]=-1,a&=~x}t!==0&&Ri(n,t,e)}function ta(){return(Xn&6)===0?(Lo(0),!1):!0}function g2(){if(fn!==null){if(Sn===0)var n=fn.return;else n=fn,$e=kt=null,Bc(n),jr=null,go=0,n=fn;for(;n!==null;)tx(n.alternate,n),n=n.return;fn=null}}function Hr(n,e){var t=n.timeoutHandle;t!==-1&&(n.timeoutHandle=-1,Xy(t)),t=n.cancelPendingCommit,t!==null&&(n.cancelPendingCommit=null,t()),it=0,g2(),jn=n,fn=t=ke(n.current,null),pn=e,Sn=0,ge=null,bt=!1,Dr=oo(n,e),m2=!1,Ur=Se=q2=rr=At=Rn=0,fe=Bo=null,d2=!1,(e&8)!==0&&(e|=e&32);var o=n.entangledLanes;if(o!==0)for(n=n.entanglements,o&=e;0<o;){var a=31-qe(o),c=1<<a;e|=n[a],o&=~c}return ct=e,S0(),t}function _x(n,e){cn=null,M.H=No,e===Tr||e===C0?(e=Kl(),Sn=3):e===_c?(e=Kl(),Sn=4):Sn=e===n2?8:e!==null&&typeof e=="object"&&typeof e.then=="function"?6:1,ge=e,fn===null&&(Rn=1,V0(n,Te(e,n.current)))}function Ex(){var n=Xe.current;return n===null?!0:(pn&4194048)===pn?Me===null:(pn&62914560)===pn||(pn&536870912)!==0?n===Me:!1}function Tx(){var n=M.H;return M.H=No,n===null?No:n}function jx(){var n=M.A;return M.A=Ip,n}function ra(){Rn=4,bt||(pn&4194048)!==pn&&Xe.current!==null||(Dr=!0),(At&134217727)===0&&(rr&134217727)===0||jn===null||Tt(jn,pn,Se,!1)}function S2(n,e,t){var o=Xn;Xn|=2;var a=Tx(),c=jx();(jn!==n||pn!==e)&&(ea=null,Hr(n,e)),e=!1;var x=Rn;n:do try{if(Sn!==0&&fn!==null){var p=fn,O=ge;switch(Sn){case 8:g2(),x=6;break n;case 3:case 2:case 9:case 6:Xe.current===null&&(e=!0);var A=Sn;if(Sn=0,ge=null,Lr(n,p,O,A),t&&Dr){x=0;break n}break;default:A=Sn,Sn=0,ge=null,Lr(n,p,O,A)}}ey(),x=Rn;break}catch(z){_x(n,z)}while(!0);return e&&n.shellSuspendCounter++,$e=kt=null,Xn=o,M.H=a,M.A=c,fn===null&&(jn=null,pn=0,S0()),x}function ey(){for(;fn!==null;)Nx(fn)}function ty(n,e){var t=Xn;Xn|=2;var o=Tx(),a=jx();jn!==n||pn!==e?(ea=null,na=he()+500,Hr(n,e)):Dr=oo(n,e);n:do try{if(Sn!==0&&fn!==null){e=fn;var c=ge;e:switch(Sn){case 1:Sn=0,ge=null,Lr(n,e,c,1);break;case 2:case 9:if(Ll(c)){Sn=0,ge=null,Cx(e);break}e=function(){Sn!==2&&Sn!==9||jn!==n||(Sn=7),Ge(n)},c.then(e,e);break n;case 3:Sn=7;break n;case 4:Sn=5;break n;case 7:Ll(c)?(Sn=0,ge=null,Cx(e)):(Sn=0,ge=null,Lr(n,e,c,7));break;case 5:var x=null;switch(fn.tag){case 26:x=fn.memoizedState;case 5:case 27:var p=fn;if(x?qf(x):p.stateNode.complete){Sn=0,ge=null;var O=p.sibling;if(O!==null)fn=O;else{var A=p.return;A!==null?(fn=A,oa(A)):fn=null}break e}}Sn=0,ge=null,Lr(n,e,c,5);break;case 6:Sn=0,ge=null,Lr(n,e,c,6);break;case 8:g2(),Rn=6;break n;default:throw Error(l(462))}}ry();break}catch(z){_x(n,z)}while(!0);return $e=kt=null,M.H=o,M.A=a,Xn=t,fn!==null?0:(jn=null,pn=0,S0(),Rn)}function ry(){for(;fn!==null&&!_1();)Nx(fn)}function Nx(n){var e=nx(n.alternate,n,ct);n.memoizedProps=n.pendingProps,e===null?oa(n):fn=e}function Cx(n){var e=n,t=e.alternate;switch(e.tag){case 15:case 0:e=ku(t,e,e.pendingProps,e.type,void 0,pn);break;case 11:e=ku(t,e,e.pendingProps,e.type.render,e.ref,pn);break;case 5:Bc(e);default:tx(t,e),e=fn=jl(e,ct),e=nx(t,e,ct)}n.memoizedProps=n.pendingProps,e===null?oa(n):fn=e}function Lr(n,e,t,o){$e=kt=null,Bc(e),jr=null,go=0;var a=e.return;try{if(Vp(n,a,e,t,pn)){Rn=1,V0(n,Te(t,n.current)),fn=null;return}}catch(c){if(a!==null)throw fn=a,c;Rn=1,V0(n,Te(t,n.current)),fn=null;return}e.flags&32768?(hn||o===1?n=!0:Dr||(pn&536870912)!==0?n=!1:(bt=n=!0,(o===2||o===9||o===3||o===6)&&(o=Xe.current,o!==null&&o.tag===13&&(o.flags|=16384))),Mx(e,n)):oa(e)}function oa(n){var e=n;do{if((e.flags&32768)!==0){Mx(e,bt);return}n=e.return;var t=kp(e.alternate,e,ct);if(t!==null){fn=t;return}if(e=e.sibling,e!==null){fn=e;return}fn=e=n}while(e!==null);Rn===0&&(Rn=5)}function Mx(n,e){do{var t=Jp(n.alternate,n);if(t!==null){t.flags&=32767,fn=t;return}if(t=n.return,t!==null&&(t.flags|=32768,t.subtreeFlags=0,t.deletions=null),!e&&(n=n.sibling,n!==null)){fn=n;return}fn=n=t}while(n!==null);Rn=6,fn=null}function zx(n,e,t,o,a,c,x,p,O){n.cancelPendingCommit=null;do aa();while(Gn!==0);if((Xn&6)!==0)throw Error(l(327));if(e!==null){if(e===n.current)throw Error(l(177));if(c=e.lanes|e.childLanes,c|=fc,D1(n,t,c,x,p,O),n===jn&&(fn=jn=null,pn=0),Br=e,Et=n,it=t,O2=c,X2=a,gx=o,(e.subtreeFlags&10256)!==0||(e.flags&10256)!==0?(n.callbackNode=null,n.callbackPriority=0,iy(i0,function(){return Bx(),null})):(n.callbackNode=null,n.callbackPriority=0),o=(e.flags&13878)!==0,(e.subtreeFlags&13878)!==0||o){o=M.T,M.T=null,a=H.p,H.p=2,x=Xn,Xn|=4;try{$p(n,e,t)}finally{Xn=x,H.p=a,M.T=o}}Gn=1,wx(),Rx(),Dx()}}function wx(){if(Gn===1){Gn=0;var n=Et,e=Br,t=(e.flags&13878)!==0;if((e.subtreeFlags&13878)!==0||t){t=M.T,M.T=null;var o=H.p;H.p=2;var a=Xn;Xn|=4;try{yx(e,n);var c=R2,x=Xl(n.containerInfo),p=c.focusedElem,O=c.selectionRange;if(x!==p&&p&&p.ownerDocument&&Ol(p.ownerDocument.documentElement,p)){if(O!==null&&cc(p)){var A=O.start,z=O.end;if(z===void 0&&(z=A),"selectionStart"in p)p.selectionStart=A,p.selectionEnd=Math.min(z,p.value.length);else{var R=p.ownerDocument||document,_=R&&R.defaultView||window;if(_.getSelection){var j=_.getSelection(),Z=p.textContent.length,nn=Math.min(O.start,Z),En=O.end===void 0?nn:Math.min(O.end,Z);!j.extend&&nn>En&&(x=En,En=nn,nn=x);var S=dl(p,nn),g=dl(p,En);if(S&&g&&(j.rangeCount!==1||j.anchorNode!==S.node||j.anchorOffset!==S.offset||j.focusNode!==g.node||j.focusOffset!==g.offset)){var b=R.createRange();b.setStart(S.node,S.offset),j.removeAllRanges(),nn>En?(j.addRange(b),j.extend(g.node,g.offset)):(b.setEnd(g.node,g.offset),j.addRange(b))}}}}for(R=[],j=p;j=j.parentNode;)j.nodeType===1&&R.push({element:j,left:j.scrollLeft,top:j.scrollTop});for(typeof p.focus=="function"&&p.focus(),p=0;p<R.length;p++){var w=R[p];w.element.scrollLeft=w.left,w.element.scrollTop=w.top}}qa=!!w2,R2=w2=null}finally{Xn=a,H.p=o,M.T=t}}n.current=e,Gn=2}}function Rx(){if(Gn===2){Gn=0;var n=Et,e=Br,t=(e.flags&8772)!==0;if((e.subtreeFlags&8772)!==0||t){t=M.T,M.T=null;var o=H.p;H.p=2;var a=Xn;Xn|=4;try{ux(n,e.alternate,e)}finally{Xn=a,H.p=o,M.T=t}}Gn=3}}function Dx(){if(Gn===4||Gn===3){Gn=0,E1();var n=Et,e=Br,t=it,o=gx;(e.subtreeFlags&10256)!==0||(e.flags&10256)!==0?Gn=5:(Gn=0,Br=Et=null,Ux(n,n.pendingLanes));var a=n.pendingLanes;if(a===0&&(_t=null),Ya(t),e=e.stateNode,me&&typeof me.onCommitFiberRoot=="function")try{me.onCommitFiberRoot(ro,e,void 0,(e.current.flags&128)===128)}catch{}if(o!==null){e=M.T,a=H.p,H.p=2,M.T=null;try{for(var c=n.onRecoverableError,x=0;x<o.length;x++){var p=o[x];c(p.value,{componentStack:p.stack})}}finally{M.T=e,H.p=a}}(it&3)!==0&&aa(),Ge(n),a=n.pendingLanes,(t&261930)!==0&&(a&42)!==0?n===v2?Ho++:(Ho=0,v2=n):Ho=0,Lo(0)}}function Ux(n,e){(n.pooledCacheLanes&=e)===0&&(e=n.pooledCache,e!=null&&(n.pooledCache=null,Xo(e)))}function aa(){return wx(),Rx(),Dx(),Bx()}function Bx(){if(Gn!==5)return!1;var n=Et,e=O2;O2=0;var t=Ya(it),o=M.T,a=H.p;try{H.p=32>t?32:t,M.T=null,t=X2,X2=null;var c=Et,x=it;if(Gn=0,Br=Et=null,it=0,(Xn&6)!==0)throw Error(l(331));var p=Xn;if(Xn|=4,Ox(c.current),mx(c,c.current,x,t),Xn=p,Lo(0,!1),me&&typeof me.onPostCommitFiberRoot=="function")try{me.onPostCommitFiberRoot(ro,c)}catch{}return!0}finally{H.p=a,M.T=o,Ux(n,e)}}function Hx(n,e,t){e=Te(t,e),e=Pc(n.stateNode,e,2),n=Xt(n,e,2),n!==null&&(ao(n,2),Ge(n))}function bn(n,e,t){if(n.tag===3)Hx(n,n,t);else for(;e!==null;){if(e.tag===3){Hx(e,n,t);break}else if(e.tag===1){var o=e.stateNode;if(typeof e.type.getDerivedStateFromError=="function"||typeof o.componentDidCatch=="function"&&(_t===null||!_t.has(o))){n=Te(t,n),t=Lu(2),o=Xt(e,t,2),o!==null&&(Yu(t,o,e,n),ao(o,2),Ge(o));break}}e=e.return}}function b2(n,e,t){var o=n.pingCache;if(o===null){o=n.pingCache=new Pp;var a=new Set;o.set(e,a)}else a=o.get(e),a===void 0&&(a=new Set,o.set(e,a));a.has(t)||(m2=!0,a.add(t),n=oy.bind(null,n,e,t),e.then(n,n))}function oy(n,e,t){var o=n.pingCache;o!==null&&o.delete(e),n.pingedLanes|=n.suspendedLanes&t,n.warmLanes&=~t,jn===n&&(pn&t)===t&&(Rn===4||Rn===3&&(pn&62914560)===pn&&300>he()-P0?(Xn&2)===0&&Hr(n,0):q2|=t,Ur===pn&&(Ur=0)),Ge(n)}function Lx(n,e){e===0&&(e=wi()),n=Vt(n,e),n!==null&&(ao(n,e),Ge(n))}function ay(n){var e=n.memoizedState,t=0;e!==null&&(t=e.retryLane),Lx(n,t)}function cy(n,e){var t=0;switch(n.tag){case 31:case 13:var o=n.stateNode,a=n.memoizedState;a!==null&&(t=a.retryLane);break;case 19:o=n.stateNode;break;case 22:o=n.stateNode._retryCache;break;default:throw Error(l(314))}o!==null&&o.delete(e),Lx(n,t)}function iy(n,e){return Ua(n,e)}var ca=null,Yr=null,A2=!1,ia=!1,_2=!1,jt=0;function Ge(n){n!==Yr&&n.next===null&&(Yr===null?ca=Yr=n:Yr=Yr.next=n),ia=!0,A2||(A2=!0,uy())}function Lo(n,e){if(!_2&&ia){_2=!0;do for(var t=!1,o=ca;o!==null;){if(n!==0){var a=o.pendingLanes;if(a===0)var c=0;else{var x=o.suspendedLanes,p=o.pingedLanes;c=(1<<31-qe(42|n)+1)-1,c&=a&~(x&~p),c=c&201326741?c&201326741|1:c?c|2:0}c!==0&&(t=!0,Qx(o,c))}else c=pn,c=f0(o,o===jn?c:0,o.cancelPendingCommit!==null||o.timeoutHandle!==-1),(c&3)===0||oo(o,c)||(t=!0,Qx(o,c));o=o.next}while(t);_2=!1}}function ly(){Yx()}function Yx(){ia=A2=!1;var n=0;jt!==0&&Oy()&&(n=jt);for(var e=he(),t=null,o=ca;o!==null;){var a=o.next,c=Kx(o,e);c===0?(o.next=null,t===null?ca=a:t.next=a,a===null&&(Yr=t)):(t=o,(n!==0||(c&3)!==0)&&(ia=!0)),o=a}Gn!==0&&Gn!==5||Lo(n),jt!==0&&(jt=0)}function Kx(n,e){for(var t=n.suspendedLanes,o=n.pingedLanes,a=n.expirationTimes,c=n.pendingLanes&-62914561;0<c;){var x=31-qe(c),p=1<<x,O=a[x];O===-1?((p&t)===0||(p&o)!==0)&&(a[x]=R1(p,e)):O<=e&&(n.expiredLanes|=p),c&=~p}if(e=jn,t=pn,t=f0(n,n===e?t:0,n.cancelPendingCommit!==null||n.timeoutHandle!==-1),o=n.callbackNode,t===0||n===e&&(Sn===2||Sn===9)||n.cancelPendingCommit!==null)return o!==null&&o!==null&&Ba(o),n.callbackNode=null,n.callbackPriority=0;if((t&3)===0||oo(n,t)){if(e=t&-t,e===n.callbackPriority)return e;switch(o!==null&&Ba(o),Ya(t)){case 2:case 8:t=Mi;break;case 32:t=i0;break;case 268435456:t=zi;break;default:t=i0}return o=Gx.bind(null,n),t=Ua(t,o),n.callbackPriority=e,n.callbackNode=t,e}return o!==null&&o!==null&&Ba(o),n.callbackPriority=2,n.callbackNode=null,2}function Gx(n,e){if(Gn!==0&&Gn!==5)return n.callbackNode=null,n.callbackPriority=0,null;var t=n.callbackNode;if(aa()&&n.callbackNode!==t)return null;var o=pn;return o=f0(n,n===jn?o:0,n.cancelPendingCommit!==null||n.timeoutHandle!==-1),o===0?null:(bx(n,o,e),Kx(n,he()),n.callbackNode!=null&&n.callbackNode===t?Gx.bind(null,n):null)}function Qx(n,e){if(aa())return null;bx(n,e,!0)}function uy(){vy(function(){(Xn&6)!==0?Ua(Ci,ly):Yx()})}function E2(){if(jt===0){var n=_r;n===0&&(n=l0,l0<<=1,(l0&261888)===0&&(l0=256)),jt=n}return jt}function Vx(n){return n==null||typeof n=="symbol"||typeof n=="boolean"?null:typeof n=="function"?n:h0(""+n)}function Zx(n,e){var t=e.ownerDocument.createElement("input");return t.name=e.name,t.value=e.value,n.id&&t.setAttribute("form",n.id),e.parentNode.insertBefore(t,e),n=new FormData(n),t.parentNode.removeChild(t),n}function xy(n,e,t,o,a){if(e==="submit"&&t&&t.stateNode===a){var c=Vx((a[ce]||null).action),x=o.submitter;x&&(e=(e=x[ce]||null)?Vx(e.formAction):x.getAttribute("formAction"),e!==null&&(c=e,x=null));var p=new O0("action","action",null,o,a);n.push({event:p,listeners:[{instance:null,listener:function(){if(o.defaultPrevented){if(jt!==0){var O=x?Zx(a,x):new FormData(a);Fc(t,{pending:!0,data:O,method:a.method,action:c},null,O)}}else typeof c=="function"&&(p.preventDefault(),O=x?Zx(a,x):new FormData(a),Fc(t,{pending:!0,data:O,method:a.method,action:c},c,O))},currentTarget:a}]})}}for(var T2=0;T2<xc.length;T2++){var j2=xc[T2],fy=j2.toLowerCase(),sy=j2[0].toUpperCase()+j2.slice(1);De(fy,"on"+sy)}De(Sl,"onAnimationEnd"),De(bl,"onAnimationIteration"),De(Al,"onAnimationStart"),De("dblclick","onDoubleClick"),De("focusin","onFocus"),De("focusout","onBlur"),De(Tp,"onTransitionRun"),De(jp,"onTransitionStart"),De(Np,"onTransitionCancel"),De(_l,"onTransitionEnd"),sr("onMouseEnter",["mouseout","mouseover"]),sr("onMouseLeave",["mouseout","mouseover"]),sr("onPointerEnter",["pointerout","pointerover"]),sr("onPointerLeave",["pointerout","pointerover"]),Yt("onChange","change click focusin focusout input keydown keyup selectionchange".split(" ")),Yt("onSelect","focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange".split(" ")),Yt("onBeforeInput",["compositionend","keypress","textInput","paste"]),Yt("onCompositionEnd","compositionend focusout keydown keypress keyup mousedown".split(" ")),Yt("onCompositionStart","compositionstart focusout keydown keypress keyup mousedown".split(" ")),Yt("onCompositionUpdate","compositionupdate focusout keydown keypress keyup mousedown".split(" "));var Yo="abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting".split(" "),py=new Set("beforetoggle cancel close invalid load scroll scrollend toggle".split(" ").concat(Yo));function Fx(n,e){e=(e&4)!==0;for(var t=0;t<n.length;t++){var o=n[t],a=o.event;o=o.listeners;n:{var c=void 0;if(e)for(var x=o.length-1;0<=x;x--){var p=o[x],O=p.instance,A=p.currentTarget;if(p=p.listener,O!==c&&a.isPropagationStopped())break n;c=p,a.currentTarget=A;try{c(a)}catch(z){g0(z)}a.currentTarget=null,c=O}else for(x=0;x<o.length;x++){if(p=o[x],O=p.instance,A=p.currentTarget,p=p.listener,O!==c&&a.isPropagationStopped())break n;c=p,a.currentTarget=A;try{c(a)}catch(z){g0(z)}a.currentTarget=null,c=O}}}}function sn(n,e){var t=e[Ka];t===void 0&&(t=e[Ka]=new Set);var o=n+"__bubble";t.has(o)||(kx(e,n,2,!1),t.add(o))}function N2(n,e,t){var o=0;e&&(o|=4),kx(t,n,o,e)}var la="_reactListening"+Math.random().toString(36).slice(2);function C2(n){if(!n[la]){n[la]=!0,Yi.forEach(function(t){t!=="selectionchange"&&(py.has(t)||N2(t,!1,n),N2(t,!0,n))});var e=n.nodeType===9?n:n.ownerDocument;e===null||e[la]||(e[la]=!0,N2("selectionchange",!1,e))}}function kx(n,e,t,o){switch(bf(e)){case 2:var a=Yy;break;case 8:a=Ky;break;default:a=Z2}t=a.bind(null,e,t,n),a=void 0,!Wa||e!=="touchstart"&&e!=="touchmove"&&e!=="wheel"||(a=!0),o?a!==void 0?n.addEventListener(e,t,{capture:!0,passive:a}):n.addEventListener(e,t,!0):a!==void 0?n.addEventListener(e,t,{passive:a}):n.addEventListener(e,t,!1)}function M2(n,e,t,o,a){var c=o;if((e&1)===0&&(e&2)===0&&o!==null)n:for(;;){if(o===null)return;var x=o.tag;if(x===3||x===4){var p=o.stateNode.containerInfo;if(p===a)break;if(x===4)for(x=o.return;x!==null;){var O=x.tag;if((O===3||O===4)&&x.stateNode.containerInfo===a)return;x=x.return}for(;p!==null;){if(x=ur(p),x===null)return;if(O=x.tag,O===5||O===6||O===26||O===27){o=c=x;continue n}p=p.parentNode}}o=o.return}Pi(function(){var A=c,z=Ja(t),R=[];n:{var _=El.get(n);if(_!==void 0){var j=O0,Z=n;switch(n){case"keypress":if(q0(t)===0)break n;case"keydown":case"keyup":j=cp;break;case"focusin":Z="focus",j=ec;break;case"focusout":Z="blur",j=ec;break;case"beforeblur":case"afterblur":j=ec;break;case"click":if(t.button===2)break n;case"auxclick":case"dblclick":case"mousedown":case"mousemove":case"mouseup":case"mouseout":case"mouseover":case"contextmenu":j=tl;break;case"drag":case"dragend":case"dragenter":case"dragexit":case"dragleave":case"dragover":case"dragstart":case"drop":j=k1;break;case"touchcancel":case"touchend":case"touchmove":case"touchstart":j=up;break;case Sl:case bl:case Al:j=W1;break;case _l:j=fp;break;case"scroll":case"scrollend":j=Z1;break;case"wheel":j=pp;break;case"copy":case"cut":case"paste":j=P1;break;case"gotpointercapture":case"lostpointercapture":case"pointercancel":case"pointerdown":case"pointermove":case"pointerout":case"pointerover":case"pointerup":j=ol;break;case"toggle":case"beforetoggle":j=hp}var nn=(e&4)!==0,En=!nn&&(n==="scroll"||n==="scrollend"),S=nn?_!==null?_+"Capture":null:_;nn=[];for(var g=A,b;g!==null;){var w=g;if(b=w.stateNode,w=w.tag,w!==5&&w!==26&&w!==27||b===null||S===null||(w=lo(g,S),w!=null&&nn.push(Ko(g,w,b))),En)break;g=g.return}0<nn.length&&(_=new j(_,Z,null,t,z),R.push({event:_,listeners:nn}))}}if((e&7)===0){n:{if(_=n==="mouseover"||n==="pointerover",j=n==="mouseout"||n==="pointerout",_&&t!==ka&&(Z=t.relatedTarget||t.fromElement)&&(ur(Z)||Z[lr]))break n;if((j||_)&&(_=z.window===z?z:(_=z.ownerDocument)?_.defaultView||_.parentWindow:window,j?(Z=t.relatedTarget||t.toElement,j=A,Z=Z?ur(Z):null,Z!==null&&(En=h(Z),nn=Z.tag,Z!==En||nn!==5&&nn!==27&&nn!==6)&&(Z=null)):(j=null,Z=A),j!==Z)){if(nn=tl,w="onMouseLeave",S="onMouseEnter",g="mouse",(n==="pointerout"||n==="pointerover")&&(nn=ol,w="onPointerLeave",S="onPointerEnter",g="pointer"),En=j==null?_:io(j),b=Z==null?_:io(Z),_=new nn(w,g+"leave",j,t,z),_.target=En,_.relatedTarget=b,w=null,ur(z)===A&&(nn=new nn(S,g+"enter",Z,t,z),nn.target=b,nn.relatedTarget=En,w=nn),En=w,j&&Z)e:{for(nn=yy,S=j,g=Z,b=0,w=S;w;w=nn(w))b++;w=0;for(var P=g;P;P=nn(P))w++;for(;0<b-w;)S=nn(S),b--;for(;0<w-b;)g=nn(g),w--;for(;b--;){if(S===g||g!==null&&S===g.alternate){nn=S;break e}S=nn(S),g=nn(g)}nn=null}else nn=null;j!==null&&Jx(R,_,j,nn,!1),Z!==null&&En!==null&&Jx(R,En,Z,nn,!0)}}n:{if(_=A?io(A):window,j=_.nodeName&&_.nodeName.toLowerCase(),j==="select"||j==="input"&&_.type==="file")var dn=sl;else if(xl(_))if(pl)dn=Ap;else{dn=Sp;var k=gp}else j=_.nodeName,!j||j.toLowerCase()!=="input"||_.type!=="checkbox"&&_.type!=="radio"?A&&Fa(A.elementType)&&(dn=sl):dn=bp;if(dn&&(dn=dn(n,A))){fl(R,dn,t,z);break n}k&&k(n,_,A),n==="focusout"&&A&&_.type==="number"&&A.memoizedProps.value!=null&&Za(_,"number",_.value)}switch(k=A?io(A):window,n){case"focusin":(xl(k)||k.contentEditable==="true")&&(dr=k,ic=A,mo=null);break;case"focusout":mo=ic=dr=null;break;case"mousedown":lc=!0;break;case"contextmenu":case"mouseup":case"dragend":lc=!1,vl(R,t,z);break;case"selectionchange":if(Ep)break;case"keydown":case"keyup":vl(R,t,z)}var ln;if(rc)n:{switch(n){case"compositionstart":var yn="onCompositionStart";break n;case"compositionend":yn="onCompositionEnd";break n;case"compositionupdate":yn="onCompositionUpdate";break n}yn=void 0}else qr?ll(n,t)&&(yn="onCompositionEnd"):n==="keydown"&&t.keyCode===229&&(yn="onCompositionStart");yn&&(al&&t.locale!=="ko"&&(qr||yn!=="onCompositionStart"?yn==="onCompositionEnd"&&qr&&(ln=nl()):(pt=z,Ia="value"in pt?pt.value:pt.textContent,qr=!0)),k=ua(A,yn),0<k.length&&(yn=new rl(yn,n,null,t,z),R.push({event:yn,listeners:k}),ln?yn.data=ln:(ln=ul(t),ln!==null&&(yn.data=ln)))),(ln=qp?dp(n,t):Op(n,t))&&(yn=ua(A,"onBeforeInput"),0<yn.length&&(k=new rl("onBeforeInput","beforeinput",null,t,z),R.push({event:k,listeners:yn}),k.data=ln)),xy(R,n,A,t,z)}Fx(R,e)})}function Ko(n,e,t){return{instance:n,listener:e,currentTarget:t}}function ua(n,e){for(var t=e+"Capture",o=[];n!==null;){var a=n,c=a.stateNode;if(a=a.tag,a!==5&&a!==26&&a!==27||c===null||(a=lo(n,t),a!=null&&o.unshift(Ko(n,a,c)),a=lo(n,e),a!=null&&o.push(Ko(n,a,c))),n.tag===3)return o;n=n.return}return[]}function yy(n){if(n===null)return null;do n=n.return;while(n&&n.tag!==5&&n.tag!==27);return n||null}function Jx(n,e,t,o,a){for(var c=e._reactName,x=[];t!==null&&t!==o;){var p=t,O=p.alternate,A=p.stateNode;if(p=p.tag,O!==null&&O===o)break;p!==5&&p!==26&&p!==27||A===null||(O=A,a?(A=lo(t,c),A!=null&&x.unshift(Ko(t,A,O))):a||(A=lo(t,c),A!=null&&x.push(Ko(t,A,O)))),t=t.return}x.length!==0&&n.push({event:e,listeners:x})}var hy=/\r\n?/g,my=/\u0000|\uFFFD/g;function $x(n){return(typeof n=="string"?n:""+n).replace(hy,`
-`).replace(my,"")}function Wx(n,e){return e=$x(e),$x(n)===e}function _n(n,e,t,o,a,c){switch(t){case"children":typeof o=="string"?e==="body"||e==="textarea"&&o===""||yr(n,o):(typeof o=="number"||typeof o=="bigint")&&e!=="body"&&yr(n,""+o);break;case"className":p0(n,"class",o);break;case"tabIndex":p0(n,"tabindex",o);break;case"dir":case"role":case"viewBox":case"width":case"height":p0(n,t,o);break;case"style":Wi(n,o,c);break;case"data":if(e!=="object"){p0(n,"data",o);break}case"src":case"href":if(o===""&&(e!=="a"||t!=="href")){n.removeAttribute(t);break}if(o==null||typeof o=="function"||typeof o=="symbol"||typeof o=="boolean"){n.removeAttribute(t);break}o=h0(""+o),n.setAttribute(t,o);break;case"action":case"formAction":if(typeof o=="function"){n.setAttribute(t,"javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')");break}else typeof c=="function"&&(t==="formAction"?(e!=="input"&&_n(n,e,"name",a.name,a,null),_n(n,e,"formEncType",a.formEncType,a,null),_n(n,e,"formMethod",a.formMethod,a,null),_n(n,e,"formTarget",a.formTarget,a,null)):(_n(n,e,"encType",a.encType,a,null),_n(n,e,"method",a.method,a,null),_n(n,e,"target",a.target,a,null)));if(o==null||typeof o=="symbol"||typeof o=="boolean"){n.removeAttribute(t);break}o=h0(""+o),n.setAttribute(t,o);break;case"onClick":o!=null&&(n.onclick=Ze);break;case"onScroll":o!=null&&sn("scroll",n);break;case"onScrollEnd":o!=null&&sn("scrollend",n);break;case"dangerouslySetInnerHTML":if(o!=null){if(typeof o!="object"||!("__html"in o))throw Error(l(61));if(t=o.__html,t!=null){if(a.children!=null)throw Error(l(60));n.innerHTML=t}}break;case"multiple":n.multiple=o&&typeof o!="function"&&typeof o!="symbol";break;case"muted":n.muted=o&&typeof o!="function"&&typeof o!="symbol";break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"defaultValue":case"defaultChecked":case"innerHTML":case"ref":break;case"autoFocus":break;case"xlinkHref":if(o==null||typeof o=="function"||typeof o=="boolean"||typeof o=="symbol"){n.removeAttribute("xlink:href");break}t=h0(""+o),n.setAttributeNS("http://www.w3.org/1999/xlink","xlink:href",t);break;case"contentEditable":case"spellCheck":case"draggable":case"value":case"autoReverse":case"externalResourcesRequired":case"focusable":case"preserveAlpha":o!=null&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,""+o):n.removeAttribute(t);break;case"inert":case"allowFullScreen":case"async":case"autoPlay":case"controls":case"default":case"defer":case"disabled":case"disablePictureInPicture":case"disableRemotePlayback":case"formNoValidate":case"hidden":case"loop":case"noModule":case"noValidate":case"open":case"playsInline":case"readOnly":case"required":case"reversed":case"scoped":case"seamless":case"itemScope":o&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,""):n.removeAttribute(t);break;case"capture":case"download":o===!0?n.setAttribute(t,""):o!==!1&&o!=null&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,o):n.removeAttribute(t);break;case"cols":case"rows":case"size":case"span":o!=null&&typeof o!="function"&&typeof o!="symbol"&&!isNaN(o)&&1<=o?n.setAttribute(t,o):n.removeAttribute(t);break;case"rowSpan":case"start":o==null||typeof o=="function"||typeof o=="symbol"||isNaN(o)?n.removeAttribute(t):n.setAttribute(t,o);break;case"popover":sn("beforetoggle",n),sn("toggle",n),s0(n,"popover",o);break;case"xlinkActuate":Ve(n,"http://www.w3.org/1999/xlink","xlink:actuate",o);break;case"xlinkArcrole":Ve(n,"http://www.w3.org/1999/xlink","xlink:arcrole",o);break;case"xlinkRole":Ve(n,"http://www.w3.org/1999/xlink","xlink:role",o);break;case"xlinkShow":Ve(n,"http://www.w3.org/1999/xlink","xlink:show",o);break;case"xlinkTitle":Ve(n,"http://www.w3.org/1999/xlink","xlink:title",o);break;case"xlinkType":Ve(n,"http://www.w3.org/1999/xlink","xlink:type",o);break;case"xmlBase":Ve(n,"http://www.w3.org/XML/1998/namespace","xml:base",o);break;case"xmlLang":Ve(n,"http://www.w3.org/XML/1998/namespace","xml:lang",o);break;case"xmlSpace":Ve(n,"http://www.w3.org/XML/1998/namespace","xml:space",o);break;case"is":s0(n,"is",o);break;case"innerText":case"textContent":break;default:(!(2<t.length)||t[0]!=="o"&&t[0]!=="O"||t[1]!=="n"&&t[1]!=="N")&&(t=Q1.get(t)||t,s0(n,t,o))}}function z2(n,e,t,o,a,c){switch(t){case"style":Wi(n,o,c);break;case"dangerouslySetInnerHTML":if(o!=null){if(typeof o!="object"||!("__html"in o))throw Error(l(61));if(t=o.__html,t!=null){if(a.children!=null)throw Error(l(60));n.innerHTML=t}}break;case"children":typeof o=="string"?yr(n,o):(typeof o=="number"||typeof o=="bigint")&&yr(n,""+o);break;case"onScroll":o!=null&&sn("scroll",n);break;case"onScrollEnd":o!=null&&sn("scrollend",n);break;case"onClick":o!=null&&(n.onclick=Ze);break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"innerHTML":case"ref":break;case"innerText":case"textContent":break;default:if(!Ki.hasOwnProperty(t))n:{if(t[0]==="o"&&t[1]==="n"&&(a=t.endsWith("Capture"),e=t.slice(2,a?t.length-7:void 0),c=n[ce]||null,c=c!=null?c[t]:null,typeof c=="function"&&n.removeEventListener(e,c,a),typeof o=="function")){typeof c!="function"&&c!==null&&(t in n?n[t]=null:n.hasAttribute(t)&&n.removeAttribute(t)),n.addEventListener(e,o,a);break n}t in n?n[t]=o:o===!0?n.setAttribute(t,""):s0(n,t,o)}}}function Wn(n,e,t){switch(e){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"img":sn("error",n),sn("load",n);var o=!1,a=!1,c;for(c in t)if(t.hasOwnProperty(c)){var x=t[c];if(x!=null)switch(c){case"src":o=!0;break;case"srcSet":a=!0;break;case"children":case"dangerouslySetInnerHTML":throw Error(l(137,e));default:_n(n,e,c,x,t,null)}}a&&_n(n,e,"srcSet",t.srcSet,t,null),o&&_n(n,e,"src",t.src,t,null);return;case"input":sn("invalid",n);var p=c=x=a=null,O=null,A=null;for(o in t)if(t.hasOwnProperty(o)){var z=t[o];if(z!=null)switch(o){case"name":a=z;break;case"type":x=z;break;case"checked":O=z;break;case"defaultChecked":A=z;break;case"value":c=z;break;case"defaultValue":p=z;break;case"children":case"dangerouslySetInnerHTML":if(z!=null)throw Error(l(137,e));break;default:_n(n,e,o,z,t,null)}}Fi(n,c,p,O,A,x,a,!1);return;case"select":sn("invalid",n),o=x=c=null;for(a in t)if(t.hasOwnProperty(a)&&(p=t[a],p!=null))switch(a){case"value":c=p;break;case"defaultValue":x=p;break;case"multiple":o=p;default:_n(n,e,a,p,t,null)}e=c,t=x,n.multiple=!!o,e!=null?pr(n,!!o,e,!1):t!=null&&pr(n,!!o,t,!0);return;case"textarea":sn("invalid",n),c=a=o=null;for(x in t)if(t.hasOwnProperty(x)&&(p=t[x],p!=null))switch(x){case"value":o=p;break;case"defaultValue":a=p;break;case"children":c=p;break;case"dangerouslySetInnerHTML":if(p!=null)throw Error(l(91));break;default:_n(n,e,x,p,t,null)}Ji(n,o,a,c);return;case"option":for(O in t)if(t.hasOwnProperty(O)&&(o=t[O],o!=null))switch(O){case"selected":n.selected=o&&typeof o!="function"&&typeof o!="symbol";break;default:_n(n,e,O,o,t,null)}return;case"dialog":sn("beforetoggle",n),sn("toggle",n),sn("cancel",n),sn("close",n);break;case"iframe":case"object":sn("load",n);break;case"video":case"audio":for(o=0;o<Yo.length;o++)sn(Yo[o],n);break;case"image":sn("error",n),sn("load",n);break;case"details":sn("toggle",n);break;case"embed":case"source":case"link":sn("error",n),sn("load",n);case"area":case"base":case"br":case"col":case"hr":case"keygen":case"meta":case"param":case"track":case"wbr":case"menuitem":for(A in t)if(t.hasOwnProperty(A)&&(o=t[A],o!=null))switch(A){case"children":case"dangerouslySetInnerHTML":throw Error(l(137,e));default:_n(n,e,A,o,t,null)}return;default:if(Fa(e)){for(z in t)t.hasOwnProperty(z)&&(o=t[z],o!==void 0&&z2(n,e,z,o,t,void 0));return}}for(p in t)t.hasOwnProperty(p)&&(o=t[p],o!=null&&_n(n,e,p,o,t,null))}function qy(n,e,t,o){switch(e){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"input":var a=null,c=null,x=null,p=null,O=null,A=null,z=null;for(j in t){var R=t[j];if(t.hasOwnProperty(j)&&R!=null)switch(j){case"checked":break;case"value":break;case"defaultValue":O=R;default:o.hasOwnProperty(j)||_n(n,e,j,null,o,R)}}for(var _ in o){var j=o[_];if(R=t[_],o.hasOwnProperty(_)&&(j!=null||R!=null))switch(_){case"type":c=j;break;case"name":a=j;break;case"checked":A=j;break;case"defaultChecked":z=j;break;case"value":x=j;break;case"defaultValue":p=j;break;case"children":case"dangerouslySetInnerHTML":if(j!=null)throw Error(l(137,e));break;default:j!==R&&_n(n,e,_,j,o,R)}}Va(n,x,p,O,A,z,c,a);return;case"select":j=x=p=_=null;for(c in t)if(O=t[c],t.hasOwnProperty(c)&&O!=null)switch(c){case"value":break;case"multiple":j=O;default:o.hasOwnProperty(c)||_n(n,e,c,null,o,O)}for(a in o)if(c=o[a],O=t[a],o.hasOwnProperty(a)&&(c!=null||O!=null))switch(a){case"value":_=c;break;case"defaultValue":p=c;break;case"multiple":x=c;default:c!==O&&_n(n,e,a,c,o,O)}e=p,t=x,o=j,_!=null?pr(n,!!t,_,!1):!!o!=!!t&&(e!=null?pr(n,!!t,e,!0):pr(n,!!t,t?[]:"",!1));return;case"textarea":j=_=null;for(p in t)if(a=t[p],t.hasOwnProperty(p)&&a!=null&&!o.hasOwnProperty(p))switch(p){case"value":break;case"children":break;default:_n(n,e,p,null,o,a)}for(x in o)if(a=o[x],c=t[x],o.hasOwnProperty(x)&&(a!=null||c!=null))switch(x){case"value":_=a;break;case"defaultValue":j=a;break;case"children":break;case"dangerouslySetInnerHTML":if(a!=null)throw Error(l(91));break;default:a!==c&&_n(n,e,x,a,o,c)}ki(n,_,j);return;case"option":for(var Z in t)if(_=t[Z],t.hasOwnProperty(Z)&&_!=null&&!o.hasOwnProperty(Z))switch(Z){case"selected":n.selected=!1;break;default:_n(n,e,Z,null,o,_)}for(O in o)if(_=o[O],j=t[O],o.hasOwnProperty(O)&&_!==j&&(_!=null||j!=null))switch(O){case"selected":n.selected=_&&typeof _!="function"&&typeof _!="symbol";break;default:_n(n,e,O,_,o,j)}return;case"img":case"link":case"area":case"base":case"br":case"col":case"embed":case"hr":case"keygen":case"meta":case"param":case"source":case"track":case"wbr":case"menuitem":for(var nn in t)_=t[nn],t.hasOwnProperty(nn)&&_!=null&&!o.hasOwnProperty(nn)&&_n(n,e,nn,null,o,_);for(A in o)if(_=o[A],j=t[A],o.hasOwnProperty(A)&&_!==j&&(_!=null||j!=null))switch(A){case"children":case"dangerouslySetInnerHTML":if(_!=null)throw Error(l(137,e));break;default:_n(n,e,A,_,o,j)}return;default:if(Fa(e)){for(var En in t)_=t[En],t.hasOwnProperty(En)&&_!==void 0&&!o.hasOwnProperty(En)&&z2(n,e,En,void 0,o,_);for(z in o)_=o[z],j=t[z],!o.hasOwnProperty(z)||_===j||_===void 0&&j===void 0||z2(n,e,z,_,o,j);return}}for(var S in t)_=t[S],t.hasOwnProperty(S)&&_!=null&&!o.hasOwnProperty(S)&&_n(n,e,S,null,o,_);for(R in o)_=o[R],j=t[R],!o.hasOwnProperty(R)||_===j||_==null&&j==null||_n(n,e,R,_,o,j)}function Ix(n){switch(n){case"css":case"script":case"font":case"img":case"image":case"input":case"link":return!0;default:return!1}}function dy(){if(typeof performance.getEntriesByType=="function"){for(var n=0,e=0,t=performance.getEntriesByType("resource"),o=0;o<t.length;o++){var a=t[o],c=a.transferSize,x=a.initiatorType,p=a.duration;if(c&&p&&Ix(x)){for(x=0,p=a.responseEnd,o+=1;o<t.length;o++){var O=t[o],A=O.startTime;if(A>p)break;var z=O.transferSize,R=O.initiatorType;z&&Ix(R)&&(O=O.responseEnd,x+=z*(O<p?1:(p-A)/(O-A)))}if(--o,e+=8*(c+x)/(a.duration/1e3),n++,10<n)break}}if(0<n)return e/n/1e6}return navigator.connection&&(n=navigator.connection.downlink,typeof n=="number")?n:5}var w2=null,R2=null;function xa(n){return n.nodeType===9?n:n.ownerDocument}function Px(n){switch(n){case"http://www.w3.org/2000/svg":return 1;case"http://www.w3.org/1998/Math/MathML":return 2;default:return 0}}function nf(n,e){if(n===0)switch(e){case"svg":return 1;case"math":return 2;default:return 0}return n===1&&e==="foreignObject"?0:n}function D2(n,e){return n==="textarea"||n==="noscript"||typeof e.children=="string"||typeof e.children=="number"||typeof e.children=="bigint"||typeof e.dangerouslySetInnerHTML=="object"&&e.dangerouslySetInnerHTML!==null&&e.dangerouslySetInnerHTML.__html!=null}var U2=null;function Oy(){var n=window.event;return n&&n.type==="popstate"?n===U2?!1:(U2=n,!0):(U2=null,!1)}var ef=typeof setTimeout=="function"?setTimeout:void 0,Xy=typeof clearTimeout=="function"?clearTimeout:void 0,tf=typeof Promise=="function"?Promise:void 0,vy=typeof queueMicrotask=="function"?queueMicrotask:typeof tf<"u"?function(n){return tf.resolve(null).then(n).catch(gy)}:ef;function gy(n){setTimeout(function(){throw n})}function Nt(n){return n==="head"}function rf(n,e){var t=e,o=0;do{var a=t.nextSibling;if(n.removeChild(t),a&&a.nodeType===8)if(t=a.data,t==="/$"||t==="/&"){if(o===0){n.removeChild(a),Vr(e);return}o--}else if(t==="$"||t==="$?"||t==="$~"||t==="$!"||t==="&")o++;else if(t==="html")Go(n.ownerDocument.documentElement);else if(t==="head"){t=n.ownerDocument.head,Go(t);for(var c=t.firstChild;c;){var x=c.nextSibling,p=c.nodeName;c[co]||p==="SCRIPT"||p==="STYLE"||p==="LINK"&&c.rel.toLowerCase()==="stylesheet"||t.removeChild(c),c=x}}else t==="body"&&Go(n.ownerDocument.body);t=a}while(t);Vr(e)}function of(n,e){var t=n;n=0;do{var o=t.nextSibling;if(t.nodeType===1?e?(t._stashedDisplay=t.style.display,t.style.display="none"):(t.style.display=t._stashedDisplay||"",t.getAttribute("style")===""&&t.removeAttribute("style")):t.nodeType===3&&(e?(t._stashedText=t.nodeValue,t.nodeValue=""):t.nodeValue=t._stashedText||""),o&&o.nodeType===8)if(t=o.data,t==="/$"){if(n===0)break;n--}else t!=="$"&&t!=="$?"&&t!=="$~"&&t!=="$!"||n++;t=o}while(t)}function B2(n){var e=n.firstChild;for(e&&e.nodeType===10&&(e=e.nextSibling);e;){var t=e;switch(e=e.nextSibling,t.nodeName){case"HTML":case"HEAD":case"BODY":B2(t),Ga(t);continue;case"SCRIPT":case"STYLE":continue;case"LINK":if(t.rel.toLowerCase()==="stylesheet")continue}n.removeChild(t)}}function Sy(n,e,t,o){for(;n.nodeType===1;){var a=t;if(n.nodeName.toLowerCase()!==e.toLowerCase()){if(!o&&(n.nodeName!=="INPUT"||n.type!=="hidden"))break}else if(o){if(!n[co])switch(e){case"meta":if(!n.hasAttribute("itemprop"))break;return n;case"link":if(c=n.getAttribute("rel"),c==="stylesheet"&&n.hasAttribute("data-precedence"))break;if(c!==a.rel||n.getAttribute("href")!==(a.href==null||a.href===""?null:a.href)||n.getAttribute("crossorigin")!==(a.crossOrigin==null?null:a.crossOrigin)||n.getAttribute("title")!==(a.title==null?null:a.title))break;return n;case"style":if(n.hasAttribute("data-precedence"))break;return n;case"script":if(c=n.getAttribute("src"),(c!==(a.src==null?null:a.src)||n.getAttribute("type")!==(a.type==null?null:a.type)||n.getAttribute("crossorigin")!==(a.crossOrigin==null?null:a.crossOrigin))&&c&&n.hasAttribute("async")&&!n.hasAttribute("itemprop"))break;return n;default:return n}}else if(e==="input"&&n.type==="hidden"){var c=a.name==null?null:""+a.name;if(a.type==="hidden"&&n.getAttribute("name")===c)return n}else return n;if(n=ze(n.nextSibling),n===null)break}return null}function by(n,e,t){if(e==="")return null;for(;n.nodeType!==3;)if((n.nodeType!==1||n.nodeName!=="INPUT"||n.type!=="hidden")&&!t||(n=ze(n.nextSibling),n===null))return null;return n}function af(n,e){for(;n.nodeType!==8;)if((n.nodeType!==1||n.nodeName!=="INPUT"||n.type!=="hidden")&&!e||(n=ze(n.nextSibling),n===null))return null;return n}function H2(n){return n.data==="$?"||n.data==="$~"}function L2(n){return n.data==="$!"||n.data==="$?"&&n.ownerDocument.readyState!=="loading"}function Ay(n,e){var t=n.ownerDocument;if(n.data==="$~")n._reactRetry=e;else if(n.data!=="$?"||t.readyState!=="loading")e();else{var o=function(){e(),t.removeEventListener("DOMContentLoaded",o)};t.addEventListener("DOMContentLoaded",o),n._reactRetry=o}}function ze(n){for(;n!=null;n=n.nextSibling){var e=n.nodeType;if(e===1||e===3)break;if(e===8){if(e=n.data,e==="$"||e==="$!"||e==="$?"||e==="$~"||e==="&"||e==="F!"||e==="F")break;if(e==="/$"||e==="/&")return null}}return n}var Y2=null;function cf(n){n=n.nextSibling;for(var e=0;n;){if(n.nodeType===8){var t=n.data;if(t==="/$"||t==="/&"){if(e===0)return ze(n.nextSibling);e--}else t!=="$"&&t!=="$!"&&t!=="$?"&&t!=="$~"&&t!=="&"||e++}n=n.nextSibling}return null}function lf(n){n=n.previousSibling;for(var e=0;n;){if(n.nodeType===8){var t=n.data;if(t==="$"||t==="$!"||t==="$?"||t==="$~"||t==="&"){if(e===0)return n;e--}else t!=="/$"&&t!=="/&"||e++}n=n.previousSibling}return null}function uf(n,e,t){switch(e=xa(t),n){case"html":if(n=e.documentElement,!n)throw Error(l(452));return n;case"head":if(n=e.head,!n)throw Error(l(453));return n;case"body":if(n=e.body,!n)throw Error(l(454));return n;default:throw Error(l(451))}}function Go(n){for(var e=n.attributes;e.length;)n.removeAttributeNode(e[0]);Ga(n)}var we=new Map,xf=new Set;function fa(n){return typeof n.getRootNode=="function"?n.getRootNode():n.nodeType===9?n:n.ownerDocument}var lt=H.d;H.d={f:_y,r:Ey,D:Ty,C:jy,L:Ny,m:Cy,X:zy,S:My,M:wy};function _y(){var n=lt.f(),e=ta();return n||e}function Ey(n){var e=xr(n);e!==null&&e.tag===5&&e.type==="form"?_u(e):lt.r(n)}var Kr=typeof document>"u"?null:document;function ff(n,e,t){var o=Kr;if(o&&typeof e=="string"&&e){var a=_e(e);a='link[rel="'+n+'"][href="'+a+'"]',typeof t=="string"&&(a+='[crossorigin="'+t+'"]'),xf.has(a)||(xf.add(a),n={rel:n,crossOrigin:t,href:e},o.querySelector(a)===null&&(e=o.createElement("link"),Wn(e,"link",n),Vn(e),o.head.appendChild(e)))}}function Ty(n){lt.D(n),ff("dns-prefetch",n,null)}function jy(n,e){lt.C(n,e),ff("preconnect",n,e)}function Ny(n,e,t){lt.L(n,e,t);var o=Kr;if(o&&n&&e){var a='link[rel="preload"][as="'+_e(e)+'"]';e==="image"&&t&&t.imageSrcSet?(a+='[imagesrcset="'+_e(t.imageSrcSet)+'"]',typeof t.imageSizes=="string"&&(a+='[imagesizes="'+_e(t.imageSizes)+'"]')):a+='[href="'+_e(n)+'"]';var c=a;switch(e){case"style":c=Gr(n);break;case"script":c=Qr(n)}we.has(c)||(n=v({rel:"preload",href:e==="image"&&t&&t.imageSrcSet?void 0:n,as:e},t),we.set(c,n),o.querySelector(a)!==null||e==="style"&&o.querySelector(Qo(c))||e==="script"&&o.querySelector(Vo(c))||(e=o.createElement("link"),Wn(e,"link",n),Vn(e),o.head.appendChild(e)))}}function Cy(n,e){lt.m(n,e);var t=Kr;if(t&&n){var o=e&&typeof e.as=="string"?e.as:"script",a='link[rel="modulepreload"][as="'+_e(o)+'"][href="'+_e(n)+'"]',c=a;switch(o){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":c=Qr(n)}if(!we.has(c)&&(n=v({rel:"modulepreload",href:n},e),we.set(c,n),t.querySelector(a)===null)){switch(o){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":if(t.querySelector(Vo(c)))return}o=t.createElement("link"),Wn(o,"link",n),Vn(o),t.head.appendChild(o)}}}function My(n,e,t){lt.S(n,e,t);var o=Kr;if(o&&n){var a=fr(o).hoistableStyles,c=Gr(n);e=e||"default";var x=a.get(c);if(!x){var p={loading:0,preload:null};if(x=o.querySelector(Qo(c)))p.loading=5;else{n=v({rel:"stylesheet",href:n,"data-precedence":e},t),(t=we.get(c))&&K2(n,t);var O=x=o.createElement("link");Vn(O),Wn(O,"link",n),O._p=new Promise(function(A,z){O.onload=A,O.onerror=z}),O.addEventListener("load",function(){p.loading|=1}),O.addEventListener("error",function(){p.loading|=2}),p.loading|=4,sa(x,e,o)}x={type:"stylesheet",instance:x,count:1,state:p},a.set(c,x)}}}function zy(n,e){lt.X(n,e);var t=Kr;if(t&&n){var o=fr(t).hoistableScripts,a=Qr(n),c=o.get(a);c||(c=t.querySelector(Vo(a)),c||(n=v({src:n,async:!0},e),(e=we.get(a))&&G2(n,e),c=t.createElement("script"),Vn(c),Wn(c,"link",n),t.head.appendChild(c)),c={type:"script",instance:c,count:1,state:null},o.set(a,c))}}function wy(n,e){lt.M(n,e);var t=Kr;if(t&&n){var o=fr(t).hoistableScripts,a=Qr(n),c=o.get(a);c||(c=t.querySelector(Vo(a)),c||(n=v({src:n,async:!0,type:"module"},e),(e=we.get(a))&&G2(n,e),c=t.createElement("script"),Vn(c),Wn(c,"link",n),t.head.appendChild(c)),c={type:"script",instance:c,count:1,state:null},o.set(a,c))}}function sf(n,e,t,o){var a=(a=J.current)?fa(a):null;if(!a)throw Error(l(446));switch(n){case"meta":case"title":return null;case"style":return typeof t.precedence=="string"&&typeof t.href=="string"?(e=Gr(t.href),t=fr(a).hoistableStyles,o=t.get(e),o||(o={type:"style",instance:null,count:0,state:null},t.set(e,o)),o):{type:"void",instance:null,count:0,state:null};case"link":if(t.rel==="stylesheet"&&typeof t.href=="string"&&typeof t.precedence=="string"){n=Gr(t.href);var c=fr(a).hoistableStyles,x=c.get(n);if(x||(a=a.ownerDocument||a,x={type:"stylesheet",instance:null,count:0,state:{loading:0,preload:null}},c.set(n,x),(c=a.querySelector(Qo(n)))&&!c._p&&(x.instance=c,x.state.loading=5),we.has(n)||(t={rel:"preload",as:"style",href:t.href,crossOrigin:t.crossOrigin,integrity:t.integrity,media:t.media,hrefLang:t.hrefLang,referrerPolicy:t.referrerPolicy},we.set(n,t),c||Ry(a,n,t,x.state))),e&&o===null)throw Error(l(528,""));return x}if(e&&o!==null)throw Error(l(529,""));return null;case"script":return e=t.async,t=t.src,typeof t=="string"&&e&&typeof e!="function"&&typeof e!="symbol"?(e=Qr(t),t=fr(a).hoistableScripts,o=t.get(e),o||(o={type:"script",instance:null,count:0,state:null},t.set(e,o)),o):{type:"void",instance:null,count:0,state:null};default:throw Error(l(444,n))}}function Gr(n){return'href="'+_e(n)+'"'}function Qo(n){return'link[rel="stylesheet"]['+n+"]"}function pf(n){return v({},n,{"data-precedence":n.precedence,precedence:null})}function Ry(n,e,t,o){n.querySelector('link[rel="preload"][as="style"]['+e+"]")?o.loading=1:(e=n.createElement("link"),o.preload=e,e.addEventListener("load",function(){return o.loading|=1}),e.addEventListener("error",function(){return o.loading|=2}),Wn(e,"link",t),Vn(e),n.head.appendChild(e))}function Qr(n){return'[src="'+_e(n)+'"]'}function Vo(n){return"script[async]"+n}function yf(n,e,t){if(e.count++,e.instance===null)switch(e.type){case"style":var o=n.querySelector('style[data-href~="'+_e(t.href)+'"]');if(o)return e.instance=o,Vn(o),o;var a=v({},t,{"data-href":t.href,"data-precedence":t.precedence,href:null,precedence:null});return o=(n.ownerDocument||n).createElement("style"),Vn(o),Wn(o,"style",a),sa(o,t.precedence,n),e.instance=o;case"stylesheet":a=Gr(t.href);var c=n.querySelector(Qo(a));if(c)return e.state.loading|=4,e.instance=c,Vn(c),c;o=pf(t),(a=we.get(a))&&K2(o,a),c=(n.ownerDocument||n).createElement("link"),Vn(c);var x=c;return x._p=new Promise(function(p,O){x.onload=p,x.onerror=O}),Wn(c,"link",o),e.state.loading|=4,sa(c,t.precedence,n),e.instance=c;case"script":return c=Qr(t.src),(a=n.querySelector(Vo(c)))?(e.instance=a,Vn(a),a):(o=t,(a=we.get(c))&&(o=v({},t),G2(o,a)),n=n.ownerDocument||n,a=n.createElement("script"),Vn(a),Wn(a,"link",o),n.head.appendChild(a),e.instance=a);case"void":return null;default:throw Error(l(443,e.type))}else e.type==="stylesheet"&&(e.state.loading&4)===0&&(o=e.instance,e.state.loading|=4,sa(o,t.precedence,n));return e.instance}function sa(n,e,t){for(var o=t.querySelectorAll('link[rel="stylesheet"][data-precedence],style[data-precedence]'),a=o.length?o[o.length-1]:null,c=a,x=0;x<o.length;x++){var p=o[x];if(p.dataset.precedence===e)c=p;else if(c!==a)break}c?c.parentNode.insertBefore(n,c.nextSibling):(e=t.nodeType===9?t.head:t,e.insertBefore(n,e.firstChild))}function K2(n,e){n.crossOrigin==null&&(n.crossOrigin=e.crossOrigin),n.referrerPolicy==null&&(n.referrerPolicy=e.referrerPolicy),n.title==null&&(n.title=e.title)}function G2(n,e){n.crossOrigin==null&&(n.crossOrigin=e.crossOrigin),n.referrerPolicy==null&&(n.referrerPolicy=e.referrerPolicy),n.integrity==null&&(n.integrity=e.integrity)}var pa=null;function hf(n,e,t){if(pa===null){var o=new Map,a=pa=new Map;a.set(t,o)}else a=pa,o=a.get(t),o||(o=new Map,a.set(t,o));if(o.has(n))return o;for(o.set(n,null),t=t.getElementsByTagName(n),a=0;a<t.length;a++){var c=t[a];if(!(c[co]||c[Fn]||n==="link"&&c.getAttribute("rel")==="stylesheet")&&c.namespaceURI!=="http://www.w3.org/2000/svg"){var x=c.getAttribute(e)||"";x=n+x;var p=o.get(x);p?p.push(c):o.set(x,[c])}}return o}function mf(n,e,t){n=n.ownerDocument||n,n.head.insertBefore(t,e==="title"?n.querySelector("head > title"):null)}function Dy(n,e,t){if(t===1||e.itemProp!=null)return!1;switch(n){case"meta":case"title":return!0;case"style":if(typeof e.precedence!="string"||typeof e.href!="string"||e.href==="")break;return!0;case"link":if(typeof e.rel!="string"||typeof e.href!="string"||e.href===""||e.onLoad||e.onError)break;switch(e.rel){case"stylesheet":return n=e.disabled,typeof e.precedence=="string"&&n==null;default:return!0}case"script":if(e.async&&typeof e.async!="function"&&typeof e.async!="symbol"&&!e.onLoad&&!e.onError&&e.src&&typeof e.src=="string")return!0}return!1}function qf(n){return!(n.type==="stylesheet"&&(n.state.loading&3)===0)}function Uy(n,e,t,o){if(t.type==="stylesheet"&&(typeof o.media!="string"||matchMedia(o.media).matches!==!1)&&(t.state.loading&4)===0){if(t.instance===null){var a=Gr(o.href),c=e.querySelector(Qo(a));if(c){e=c._p,e!==null&&typeof e=="object"&&typeof e.then=="function"&&(n.count++,n=ya.bind(n),e.then(n,n)),t.state.loading|=4,t.instance=c,Vn(c);return}c=e.ownerDocument||e,o=pf(o),(a=we.get(a))&&K2(o,a),c=c.createElement("link"),Vn(c);var x=c;x._p=new Promise(function(p,O){x.onload=p,x.onerror=O}),Wn(c,"link",o),t.instance=c}n.stylesheets===null&&(n.stylesheets=new Map),n.stylesheets.set(t,e),(e=t.state.preload)&&(t.state.loading&3)===0&&(n.count++,t=ya.bind(n),e.addEventListener("load",t),e.addEventListener("error",t))}}var Q2=0;function By(n,e){return n.stylesheets&&n.count===0&&ma(n,n.stylesheets),0<n.count||0<n.imgCount?function(t){var o=setTimeout(function(){if(n.stylesheets&&ma(n,n.stylesheets),n.unsuspend){var c=n.unsuspend;n.unsuspend=null,c()}},6e4+e);0<n.imgBytes&&Q2===0&&(Q2=62500*dy());var a=setTimeout(function(){if(n.waitingForImages=!1,n.count===0&&(n.stylesheets&&ma(n,n.stylesheets),n.unsuspend)){var c=n.unsuspend;n.unsuspend=null,c()}},(n.imgBytes>Q2?50:800)+e);return n.unsuspend=t,function(){n.unsuspend=null,clearTimeout(o),clearTimeout(a)}}:null}function ya(){if(this.count--,this.count===0&&(this.imgCount===0||!this.waitingForImages)){if(this.stylesheets)ma(this,this.stylesheets);else if(this.unsuspend){var n=this.unsuspend;this.unsuspend=null,n()}}}var ha=null;function ma(n,e){n.stylesheets=null,n.unsuspend!==null&&(n.count++,ha=new Map,e.forEach(Hy,n),ha=null,ya.call(n))}function Hy(n,e){if(!(e.state.loading&4)){var t=ha.get(n);if(t)var o=t.get(null);else{t=new Map,ha.set(n,t);for(var a=n.querySelectorAll("link[data-precedence],style[data-precedence]"),c=0;c<a.length;c++){var x=a[c];(x.nodeName==="LINK"||x.getAttribute("media")!=="not all")&&(t.set(x.dataset.precedence,x),o=x)}o&&t.set(null,o)}a=e.instance,x=a.getAttribute("data-precedence"),c=t.get(x)||o,c===o&&t.set(null,a),t.set(x,a),this.count++,o=ya.bind(this),a.addEventListener("load",o),a.addEventListener("error",o),c?c.parentNode.insertBefore(a,c.nextSibling):(n=n.nodeType===9?n.head:n,n.insertBefore(a,n.firstChild)),e.state.loading|=4}}var Zo={$$typeof:tn,Provider:null,Consumer:null,_currentValue:F,_currentValue2:F,_threadCount:0};function Ly(n,e,t,o,a,c,x,p,O){this.tag=1,this.containerInfo=n,this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle=-1,this.callbackNode=this.next=this.pendingContext=this.context=this.cancelPendingCommit=null,this.callbackPriority=0,this.expirationTimes=Ha(-1),this.entangledLanes=this.shellSuspendCounter=this.errorRecoveryDisabledLanes=this.expiredLanes=this.warmLanes=this.pingedLanes=this.suspendedLanes=this.pendingLanes=0,this.entanglements=Ha(0),this.hiddenUpdates=Ha(null),this.identifierPrefix=o,this.onUncaughtError=a,this.onCaughtError=c,this.onRecoverableError=x,this.pooledCache=null,this.pooledCacheLanes=0,this.formState=O,this.incompleteTransitions=new Map}function df(n,e,t,o,a,c,x,p,O,A,z,R){return n=new Ly(n,e,t,x,O,A,z,R,p),e=1,c===!0&&(e|=24),c=Oe(3,null,null,e),n.current=c,c.stateNode=n,e=Sc(),e.refCount++,n.pooledCache=e,e.refCount++,c.memoizedState={element:o,isDehydrated:t,cache:e},Ec(c),n}function Of(n){return n?(n=vr,n):vr}function Xf(n,e,t,o,a,c){a=Of(a),o.context===null?o.context=a:o.pendingContext=a,o=Ot(e),o.payload={element:t},c=c===void 0?null:c,c!==null&&(o.callback=c),t=Xt(n,o,e),t!==null&&(se(t,n,e),bo(t,n,e))}function vf(n,e){if(n=n.memoizedState,n!==null&&n.dehydrated!==null){var t=n.retryLane;n.retryLane=t!==0&&t<e?t:e}}function V2(n,e){vf(n,e),(n=n.alternate)&&vf(n,e)}function gf(n){if(n.tag===13||n.tag===31){var e=Vt(n,67108864);e!==null&&se(e,n,67108864),V2(n,67108864)}}function Sf(n){if(n.tag===13||n.tag===31){var e=be();e=La(e);var t=Vt(n,e);t!==null&&se(t,n,e),V2(n,e)}}var qa=!0;function Yy(n,e,t,o){var a=M.T;M.T=null;var c=H.p;try{H.p=2,Z2(n,e,t,o)}finally{H.p=c,M.T=a}}function Ky(n,e,t,o){var a=M.T;M.T=null;var c=H.p;try{H.p=8,Z2(n,e,t,o)}finally{H.p=c,M.T=a}}function Z2(n,e,t,o){if(qa){var a=F2(o);if(a===null)M2(n,e,o,da,t),Af(n,o);else if(Qy(a,n,e,t,o))o.stopPropagation();else if(Af(n,o),e&4&&-1<Gy.indexOf(n)){for(;a!==null;){var c=xr(a);if(c!==null)switch(c.tag){case 3:if(c=c.stateNode,c.current.memoizedState.isDehydrated){var x=Lt(c.pendingLanes);if(x!==0){var p=c;for(p.pendingLanes|=2,p.entangledLanes|=2;x;){var O=1<<31-qe(x);p.entanglements[1]|=O,x&=~O}Ge(c),(Xn&6)===0&&(na=he()+500,Lo(0))}}break;case 31:case 13:p=Vt(c,2),p!==null&&se(p,c,2),ta(),V2(c,2)}if(c=F2(o),c===null&&M2(n,e,o,da,t),c===a)break;a=c}a!==null&&o.stopPropagation()}else M2(n,e,o,null,t)}}function F2(n){return n=Ja(n),k2(n)}var da=null;function k2(n){if(da=null,n=ur(n),n!==null){var e=h(n);if(e===null)n=null;else{var t=e.tag;if(t===13){if(n=y(e),n!==null)return n;n=null}else if(t===31){if(n=d(e),n!==null)return n;n=null}else if(t===3){if(e.stateNode.current.memoizedState.isDehydrated)return e.tag===3?e.stateNode.containerInfo:null;n=null}else e!==n&&(n=null)}}return da=n,null}function bf(n){switch(n){case"beforetoggle":case"cancel":case"click":case"close":case"contextmenu":case"copy":case"cut":case"auxclick":case"dblclick":case"dragend":case"dragstart":case"drop":case"focusin":case"focusout":case"input":case"invalid":case"keydown":case"keypress":case"keyup":case"mousedown":case"mouseup":case"paste":case"pause":case"play":case"pointercancel":case"pointerdown":case"pointerup":case"ratechange":case"reset":case"resize":case"seeked":case"submit":case"toggle":case"touchcancel":case"touchend":case"touchstart":case"volumechange":case"change":case"selectionchange":case"textInput":case"compositionstart":case"compositionend":case"compositionupdate":case"beforeblur":case"afterblur":case"beforeinput":case"blur":case"fullscreenchange":case"focus":case"hashchange":case"popstate":case"select":case"selectstart":return 2;case"drag":case"dragenter":case"dragexit":case"dragleave":case"dragover":case"mousemove":case"mouseout":case"mouseover":case"pointermove":case"pointerout":case"pointerover":case"scroll":case"touchmove":case"wheel":case"mouseenter":case"mouseleave":case"pointerenter":case"pointerleave":return 8;case"message":switch(T1()){case Ci:return 2;case Mi:return 8;case i0:case j1:return 32;case zi:return 268435456;default:return 32}default:return 32}}var J2=!1,Ct=null,Mt=null,zt=null,Fo=new Map,ko=new Map,wt=[],Gy="mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset".split(" ");function Af(n,e){switch(n){case"focusin":case"focusout":Ct=null;break;case"dragenter":case"dragleave":Mt=null;break;case"mouseover":case"mouseout":zt=null;break;case"pointerover":case"pointerout":Fo.delete(e.pointerId);break;case"gotpointercapture":case"lostpointercapture":ko.delete(e.pointerId)}}function Jo(n,e,t,o,a,c){return n===null||n.nativeEvent!==c?(n={blockedOn:e,domEventName:t,eventSystemFlags:o,nativeEvent:c,targetContainers:[a]},e!==null&&(e=xr(e),e!==null&&gf(e)),n):(n.eventSystemFlags|=o,e=n.targetContainers,a!==null&&e.indexOf(a)===-1&&e.push(a),n)}function Qy(n,e,t,o,a){switch(e){case"focusin":return Ct=Jo(Ct,n,e,t,o,a),!0;case"dragenter":return Mt=Jo(Mt,n,e,t,o,a),!0;case"mouseover":return zt=Jo(zt,n,e,t,o,a),!0;case"pointerover":var c=a.pointerId;return Fo.set(c,Jo(Fo.get(c)||null,n,e,t,o,a)),!0;case"gotpointercapture":return c=a.pointerId,ko.set(c,Jo(ko.get(c)||null,n,e,t,o,a)),!0}return!1}function _f(n){var e=ur(n.target);if(e!==null){var t=h(e);if(t!==null){if(e=t.tag,e===13){if(e=y(t),e!==null){n.blockedOn=e,Hi(n.priority,function(){Sf(t)});return}}else if(e===31){if(e=d(t),e!==null){n.blockedOn=e,Hi(n.priority,function(){Sf(t)});return}}else if(e===3&&t.stateNode.current.memoizedState.isDehydrated){n.blockedOn=t.tag===3?t.stateNode.containerInfo:null;return}}}n.blockedOn=null}function Oa(n){if(n.blockedOn!==null)return!1;for(var e=n.targetContainers;0<e.length;){var t=F2(n.nativeEvent);if(t===null){t=n.nativeEvent;var o=new t.constructor(t.type,t);ka=o,t.target.dispatchEvent(o),ka=null}else return e=xr(t),e!==null&&gf(e),n.blockedOn=t,!1;e.shift()}return!0}function Ef(n,e,t){Oa(n)&&t.delete(e)}function Vy(){J2=!1,Ct!==null&&Oa(Ct)&&(Ct=null),Mt!==null&&Oa(Mt)&&(Mt=null),zt!==null&&Oa(zt)&&(zt=null),Fo.forEach(Ef),ko.forEach(Ef)}function Xa(n,e){n.blockedOn===e&&(n.blockedOn=null,J2||(J2=!0,r.unstable_scheduleCallback(r.unstable_NormalPriority,Vy)))}var va=null;function Tf(n){va!==n&&(va=n,r.unstable_scheduleCallback(r.unstable_NormalPriority,function(){va===n&&(va=null);for(var e=0;e<n.length;e+=3){var t=n[e],o=n[e+1],a=n[e+2];if(typeof o!="function"){if(k2(o||t)===null)continue;break}var c=xr(t);c!==null&&(n.splice(e,3),e-=3,Fc(c,{pending:!0,data:a,method:t.method,action:o},o,a))}}))}function Vr(n){function e(O){return Xa(O,n)}Ct!==null&&Xa(Ct,n),Mt!==null&&Xa(Mt,n),zt!==null&&Xa(zt,n),Fo.forEach(e),ko.forEach(e);for(var t=0;t<wt.length;t++){var o=wt[t];o.blockedOn===n&&(o.blockedOn=null)}for(;0<wt.length&&(t=wt[0],t.blockedOn===null);)_f(t),t.blockedOn===null&&wt.shift();if(t=(n.ownerDocument||n).$$reactFormReplay,t!=null)for(o=0;o<t.length;o+=3){var a=t[o],c=t[o+1],x=a[ce]||null;if(typeof c=="function")x||Tf(t);else if(x){var p=null;if(c&&c.hasAttribute("formAction")){if(a=c,x=c[ce]||null)p=x.formAction;else if(k2(a)!==null)continue}else p=x.action;typeof p=="function"?t[o+1]=p:(t.splice(o,3),o-=3),Tf(t)}}}function jf(){function n(c){c.canIntercept&&c.info==="react-transition"&&c.intercept({handler:function(){return new Promise(function(x){return a=x})},focusReset:"manual",scroll:"manual"})}function e(){a!==null&&(a(),a=null),o||setTimeout(t,20)}function t(){if(!o&&!navigation.transition){var c=navigation.currentEntry;c&&c.url!=null&&navigation.navigate(c.url,{state:c.getState(),info:"react-transition",history:"replace"})}}if(typeof navigation=="object"){var o=!1,a=null;return navigation.addEventListener("navigate",n),navigation.addEventListener("navigatesuccess",e),navigation.addEventListener("navigateerror",e),setTimeout(t,100),function(){o=!0,navigation.removeEventListener("navigate",n),navigation.removeEventListener("navigatesuccess",e),navigation.removeEventListener("navigateerror",e),a!==null&&(a(),a=null)}}}function $2(n){this._internalRoot=n}ga.prototype.render=$2.prototype.render=function(n){var e=this._internalRoot;if(e===null)throw Error(l(409));var t=e.current,o=be();Xf(t,o,n,e,null,null)},ga.prototype.unmount=$2.prototype.unmount=function(){var n=this._internalRoot;if(n!==null){this._internalRoot=null;var e=n.containerInfo;Xf(n.current,2,null,n,null,null),ta(),e[lr]=null}};function ga(n){this._internalRoot=n}ga.prototype.unstable_scheduleHydration=function(n){if(n){var e=Bi();n={blockedOn:null,target:n,priority:e};for(var t=0;t<wt.length&&e!==0&&e<wt[t].priority;t++);wt.splice(t,0,n),t===0&&_f(n)}};var Nf=i.version;if(Nf!=="19.2.4")throw Error(l(527,Nf,"19.2.4"));H.findDOMNode=function(n){var e=n._reactInternals;if(e===void 0)throw typeof n.render=="function"?Error(l(188)):(n=Object.keys(n).join(","),Error(l(268,n)));return n=X(e),n=n!==null?E(n):null,n=n===null?null:n.stateNode,n};var Zy={bundleType:0,version:"19.2.4",rendererPackageName:"react-dom",currentDispatcherRef:M,reconcilerVersion:"19.2.4"};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<"u"){var Sa=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(!Sa.isDisabled&&Sa.supportsFiber)try{ro=Sa.inject(Zy),me=Sa}catch{}}return Wo.createRoot=function(n,e){if(!f(n))throw Error(l(299));var t=!1,o="",a=Du,c=Uu,x=Bu;return e!=null&&(e.unstable_strictMode===!0&&(t=!0),e.identifierPrefix!==void 0&&(o=e.identifierPrefix),e.onUncaughtError!==void 0&&(a=e.onUncaughtError),e.onCaughtError!==void 0&&(c=e.onCaughtError),e.onRecoverableError!==void 0&&(x=e.onRecoverableError)),e=df(n,1,!1,null,null,t,o,null,a,c,x,jf),n[lr]=e.current,C2(n),new $2(e)},Wo.hydrateRoot=function(n,e,t){if(!f(n))throw Error(l(299));var o=!1,a="",c=Du,x=Uu,p=Bu,O=null;return t!=null&&(t.unstable_strictMode===!0&&(o=!0),t.identifierPrefix!==void 0&&(a=t.identifierPrefix),t.onUncaughtError!==void 0&&(c=t.onUncaughtError),t.onCaughtError!==void 0&&(x=t.onCaughtError),t.onRecoverableError!==void 0&&(p=t.onRecoverableError),t.formState!==void 0&&(O=t.formState)),e=df(n,1,!0,e,t??null,o,a,O,c,x,p,jf),e.context=Of(null),t=e.current,o=be(),o=La(o),a=Ot(o),a.callback=null,Xt(t,a,o),t=o,e.current.lanes=t,ao(e,t),Ge(e),n[lr]=e.current,C2(n),new ga(e)},Wo.version="19.2.4",Wo}var Lf;function t3(){if(Lf)return P2.exports;Lf=1;function r(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(r)}catch(i){console.error(i)}}return r(),P2.exports=e3(),P2.exports}var r3=t3();function $r(r=new Date){return[r.getFullYear(),String(r.getMonth()+1).padStart(2,"0"),String(r.getDate()).padStart(2,"0")].join("-")}function xi(r){const[i,u,l]=r.split("-").map(Number);return new Date(i,u-1,l)}function Yf(r,i){const u=xi(r);return u.setDate(u.getDate()+i),$r(u)}function fs(r,i){return Math.round((xi(i).getTime()-xi(r).getTime())/864e5)}function ss(r){return`${r.split("-").map(Number).join(". ")}.`}function Xi(r){const i=[...r.matchAll(/(?:^|[,\n])\s*([ㄱ-ㅎ])\s*[:：]\s*/g)];return i.length===0?[{label:"",answer:r.trim()}]:i.map((u,l)=>{var f;return{label:u[1],answer:r.slice(u.index+u[0].length,(f=i[l+1])==null?void 0:f.index).trim()}})}function fi(r){return r.normalize("NFKC").replace(/[\s'"‘’“”「」]/g,"").replace(/(\d),(?=\d{3}(?!\d))/g,"$1").toLowerCase()}function Kf(r,i){if(r===i)return!0;const u=/^\d+(\.\d+)?$/;return u.test(r)&&u.test(i)&&Number(r)===Number(i)}function o3(r,i){return r.split(new RegExp(`\\(\\s*${i}\\s*\\)`)).slice(1).map(fi)}function Aa(r,i,u){const l=fi(r),f=fi(i.answer);return l?Kf(l,f)?!0:i.label?o3(u,i.label).some(h=>{for(let y=1;y<l.length;y++)if(h.startsWith(l.slice(y))&&Kf(l.slice(0,y),f))return!0;return!1}):!1:!1}function Wr(r){return Array.isArray(r)?r.some(i=>i.trim()):r!=null}function a0(r,i){var u;return r.type==="choice"?typeof i=="number"&&((u=r.options[i])==null?void 0:u.correct)===!0:r.type==="ox"?i===r.correct:Array.isArray(i)&&Xi(r.answer).every((l,f)=>Aa(i[f]??"",l,r.question))}function He(r){var l,f;const i=r.includes(" | ")?" | ":" - ",u=r.split(i);return{subject:((l=u[0])==null?void 0:l.trim())??"",unit:((f=u[1])==null?void 0:f.trim())??""}}function _a(r){return[r.year,He(r.reference).subject,r.no].join("|")}function ps(r){return r.year.replace(/^.*OX(\d{2})$/,"20$1")}function si(r){return`${r.year}|${He(r.reference).subject}`}function ys(r){return`${ps(r)}년 ${r.no.split("-")[0]}번`}function a3(r){return[ps(r),He(r.reference).subject,r.no.split("-")[0]].join("|")}function hs(r){const i=new Map;for(const l of r)l.type==="choice"&&!i.has(_a(l))&&i.set(_a(l),l.id);const u=new Map;for(const l of r){if(l.type!=="ox")continue;const f=i.get(a3(l));f&&u.set(l.id,f)}return u}function c3(r,i){const u=new Map;for(const l of r){const f=i.get(l.id);f&&u.set(f,[...u.get(f)??[],l])}return u}const ri=[1,3,7],ms={last:null,lastDate:null,wrongCount:0,due:null,step:0};function qs(r,i,u,l=!1){const f=r??ms;if(l&&i)return f;const h={...f};return!l&&f.lastDate!==u&&(h.last=i,h.lastDate=u),i?f.due&&f.due<=u&&(h.step+=1,h.due=h.step<ri.length?Yf(u,ri[h.step]):null):(h.wrongCount+=1,h.step=0,h.due=Yf(u,ri[0])),h}function i3(r,i){return Object.fromEntries([...r].map(u=>[u,{...ms,wrongCount:1,due:i}]))}function pi(r){return!!(r!=null&&r.due)}function l3(r){return!!r&&r.wrongCount>0&&r.due===null}function vi(r,i,u){return r.filter(l=>{var f;return(((f=i[l.id])==null?void 0:f.due)??"9999")<=u}).sort((l,f)=>i[l.id].due.localeCompare(i[f.id].due))}const Ir=[{name:"회계원리",short:"회계원리",exam:1},{name:"공동주택시설개론",short:"시설개론",exam:1},{name:"민법",short:"민법",exam:1},{name:"주택관리관계법규",short:"관계법규",exam:2},{name:"공동주택관리실무",short:"관리실무",exam:2}],ut=40,Re=60,ds=10;function ar(r){return He(r.reference).subject.replace(/\(.*\)$/,"")}function Os(r,i){var l;const u=new Map(Ir.map(f=>[f.name,{answered:0,right:0}]));for(const f of r){const h=((l=i[f.id])==null?void 0:l.last)??null,y=u.get(ar(f));!y||f.type==="ox"||h===null||(y.answered+=1,h&&(y.right+=1))}return Ir.map(f=>{const{answered:h,right:y}=u.get(f.name);return{...f,answered:h,score:h<ds?null:Math.round(y/h*100)}})}const Pr={1:[{name:"1교시",subjects:["회계원리","공동주택시설개론"],minutes:100},{name:"2교시",subjects:["민법"],minutes:50}],2:[{name:"1교시",subjects:["주택관리관계법규","공동주택관리실무"],minutes:100}]},n0=r=>`${r.year}년 ${r.exam}차`,Xs=(r,i)=>Number(r.no)-Number(i.no);function gi(r,i,u){return r.filter(l=>l.type!=="ox"&&l.year===i&&ar(l)===u).sort(Xs)}function Gf(r,i,u){return Pr[i.exam][u].subjects.flatMap(l=>gi(r,i.year,l)).sort(Xs)}function u3(r,i){const u=Ir.filter(l=>l.exam===i);return[...new Set(r.filter(l=>l.type!=="ox").map(l=>l.year))].filter(l=>u.every(f=>gi(r,l,f.name).length>0)).sort((l,f)=>f.localeCompare(l))}const no=2.5,x3={2:[0,1,no],3:[0,.5,1.5,no]};function f3(r,i){var u;if(r.type==="short-answer"&&Array.isArray(i)){const l=Xi(r.answer),f=l.filter((h,y)=>Aa(i[y]??"",h,r.question)).length;return((u=x3[l.length])==null?void 0:u[f])??(f===l.length?no:0)}return a0(r,i??null)?no:0}const s3=5;function vs(r,i){const u=[],l=new Map,f=Ir.filter(h=>h.exam===i.exam).map(h=>{const y=gi(r,i.year,h.name);let d=0;for(const q of y){const X=i.answers[q.id];d+=f3(q,X);const{unit:E}=He(q.reference),v=`${h.name}|${E}`,T=l.get(v)??{subject:h.name,unit:E,total:0,wrong:0};T.total+=1,a0(q,X??null)||(T.wrong+=1,u.push(q)),l.set(v,T)}return{...h,score:y.length?Math.round(d/(y.length*no)*1e3)/10:0,unanswered:y.filter(q=>!Wr(i.answers[q.id])).length}});return{subjects:f,average:f.reduce((h,y)=>h+y.score,0)/f.length,wrong:u,weakUnits:[...l.values()].filter(h=>h.unit&&h.wrong>=2).sort((h,y)=>y.wrong-h.wrong||y.wrong/y.total-h.wrong/h.total).slice(0,s3)}}const Po=r=>String(Math.floor(r*10+1e-6)/10);function gs(r,{subjects:i,average:u}){const l=i.filter(h=>h.score<ut);if(l.length>0)return{passed:!1,title:`${l.map(h=>h.short).join(", ")} 과락이에요`,detail:`평균 ${Po(u)}점${u>=Re?"이지만,":"."} 한 과목이라도 ${ut}점이 안 되면 불합격이에요`};if(u>=Re-1e-6)return{passed:!0,title:r===1?"합격이에요":`합격 기준 ${Re}점을 넘었어요`,detail:`평균 ${Po(u)}점${r===2?". 2차는 선발 인원 안에 들어야 해서 높을수록 안전해요":`, 합격선은 ${Re}점`}`};const f=Math.ceil((Re-u)*i.length/no-1e-6);return{passed:!1,title:f>5?`합격선까지 평균 ${Math.ceil(Re-u)}점 모자라요`:`${f===1?"한 ":f}문제만 더 맞혔으면 합격${r===1?"이에요":"선이에요"}`,detail:`평균 ${Po(u)}점, 합격선은 ${Re}점${r===2?". 기준을 넘은 사람이 선발 인원보다 적으면 40점 이상도 합격할 수 있어요":""}`}}const Qf=20,p3=10,y3=20;function Ss(r,i){const u=[...r];for(let l=u.length-1;l>0;l--){const f=Math.floor(Math.random()*(l+1));[u[l],u[f]]=[u[f],u[l]]}return u.slice(0,i)}function h3(r,i,u){const l=f=>{var h;return((h=i[f.id])==null?void 0:h.last)??null};return[null,!1,!0].flatMap(f=>Ss(r.filter(h=>l(h)===f),u)).slice(0,u)}function ba(r,i,u,l){const f=[],h=(D,B,$)=>{$.length>0&&f.push({title:D,description:B,ids:$.map(en=>en.id)})},y=new Set(Ir.filter(D=>D.exam!==l).map(D=>D.name)),d=vi(r,i,u).filter(D=>!y.has(ar(D)));h("오답 다시 풀기",d.length>Qf?`복습할 ${d.length}문제 중 먼저 볼 문제`:"오늘 복습할 때가 된 문제",d.slice(0,Qf));const q=Os(r,i).filter(D=>D.exam===l).sort((D,B)=>(D.score??-1)-(B.score??-1)||D.answered-B.answered),X=new Set(d.map(D=>D.id)),E=D=>h3(r.filter(B=>B.type!=="ox"&&ar(B)===D&&!X.has(B.id)),i,p3),v=D=>D===null?"아직 덜 푼 과목":`예상 ${D}점, 점수를 올릴 과목`;h(q[0].name,v(q[0].score),E(q[0].name));const T=D=>r.filter(B=>B.type==="ox"&&ar(B)===D),C=q.find(D=>T(D.name).length>0);return C?h(`${C.name} O/X`,"짧게 훑는 문제",Ss(T(C.name),y3)):h(q[1].name,v(q[1].score),E(q[1].name)),{date:u,exam:l,tasks:f,done:[]}}function m3(r,i){const u=new Map(i.map(f=>[f.id,f])),l=new Set(r.done);return r.tasks.flatMap(f=>f.ids).filter(f=>!l.has(f)).flatMap(f=>u.get(f)??[])}function q3(r){return Math.max(1,Math.round(r.reduce((i,u)=>i+(u.type==="ox"?1/3:1.25),0)))}const d3=`# 2023년 제26회 주택관리사보 1차 1교시 A형
+`+o.stack}}var Ra=Object.prototype.hasOwnProperty,Ba=r.unstable_scheduleCallback,Ua=r.unstable_cancelCallback,_1=r.unstable_shouldYield,E1=r.unstable_requestPaint,me=r.unstable_now,T1=r.unstable_getCurrentPriorityLevel,Mi=r.unstable_ImmediatePriority,Ci=r.unstable_UserBlockingPriority,i0=r.unstable_NormalPriority,N1=r.unstable_LowPriority,zi=r.unstable_IdlePriority,j1=r.log,M1=r.unstable_setDisableYieldValue,ro=null,he=null;function st(n){if(typeof j1=="function"&&M1(n),he&&typeof he.setStrictMode=="function")try{he.setStrictMode(ro,n)}catch{}}var qe=Math.clz32?Math.clz32:w1,C1=Math.log,z1=Math.LN2;function w1(n){return n>>>=0,n===0?32:31-(C1(n)/z1|0)|0}var l0=256,u0=262144,x0=4194304;function Lt(n){var e=n&42;if(e!==0)return e;switch(n&-n){case 1:return 1;case 2:return 2;case 4:return 4;case 8:return 8;case 16:return 16;case 32:return 32;case 64:return 64;case 128:return 128;case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:return n&261888;case 262144:case 524288:case 1048576:case 2097152:return n&3932160;case 4194304:case 8388608:case 16777216:case 33554432:return n&62914560;case 67108864:return 67108864;case 134217728:return 134217728;case 268435456:return 268435456;case 536870912:return 536870912;case 1073741824:return 0;default:return n}}function s0(n,e,t){var o=n.pendingLanes;if(o===0)return 0;var a=0,c=n.suspendedLanes,x=n.pingedLanes;n=n.warmLanes;var p=o&134217727;return p!==0?(o=p&~c,o!==0?a=Lt(o):(x&=p,x!==0?a=Lt(x):t||(t=p&~n,t!==0&&(a=Lt(t))))):(p=o&~c,p!==0?a=Lt(p):x!==0?a=Lt(x):t||(t=o&~n,t!==0&&(a=Lt(t)))),a===0?0:e!==0&&e!==a&&(e&c)===0&&(c=a&-a,t=e&-e,c>=t||c===32&&(t&4194048)!==0)?e:a}function oo(n,e){return(n.pendingLanes&~(n.suspendedLanes&~n.pingedLanes)&e)===0}function D1(n,e){switch(n){case 1:case 2:case 4:case 8:case 64:return e+250;case 16:case 32:case 128:case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:return e+5e3;case 4194304:case 8388608:case 16777216:case 33554432:return-1;case 67108864:case 134217728:case 268435456:case 536870912:case 1073741824:return-1;default:return-1}}function wi(){var n=x0;return x0<<=1,(x0&62914560)===0&&(x0=4194304),n}function Ha(n){for(var e=[],t=0;31>t;t++)e.push(n);return e}function ao(n,e){n.pendingLanes|=e,e!==268435456&&(n.suspendedLanes=0,n.pingedLanes=0,n.warmLanes=0)}function R1(n,e,t,o,a,c){var x=n.pendingLanes;n.pendingLanes=t,n.suspendedLanes=0,n.pingedLanes=0,n.warmLanes=0,n.expiredLanes&=t,n.entangledLanes&=t,n.errorRecoveryDisabledLanes&=t,n.shellSuspendCounter=0;var p=n.entanglements,O=n.expirationTimes,A=n.hiddenUpdates;for(t=x&~t;0<t;){var z=31-qe(t),D=1<<z;p[z]=0,O[z]=-1;var _=A[z];if(_!==null)for(A[z]=null,z=0;z<_.length;z++){var N=_[z];N!==null&&(N.lane&=-536870913)}t&=~D}o!==0&&Di(n,o,0),c!==0&&a===0&&n.tag!==0&&(n.suspendedLanes|=c&~(x&~e))}function Di(n,e,t){n.pendingLanes|=e,n.suspendedLanes&=~e;var o=31-qe(e);n.entangledLanes|=e,n.entanglements[o]=n.entanglements[o]|1073741824|t&261930}function Ri(n,e){var t=n.entangledLanes|=e;for(n=n.entanglements;t;){var o=31-qe(t),a=1<<o;a&e|n[o]&e&&(n[o]|=e),t&=~a}}function Bi(n,e){var t=e&-e;return t=(t&42)!==0?1:La(t),(t&(n.suspendedLanes|e))!==0?0:t}function La(n){switch(n){case 2:n=1;break;case 8:n=4;break;case 32:n=16;break;case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:case 4194304:case 8388608:case 16777216:case 33554432:n=128;break;case 268435456:n=134217728;break;default:n=0}return n}function Ka(n){return n&=-n,2<n?8<n?(n&134217727)!==0?32:268435456:8:2}function Ui(){var n=H.p;return n!==0?n:(n=window.event,n===void 0?32:Ss(n.type))}function Hi(n,e){var t=H.p;try{return H.p=n,e()}finally{H.p=t}}var ft=Math.random().toString(36).slice(2),Zn="__reactFiber$"+ft,ce="__reactProps$"+ft,lr="__reactContainer$"+ft,Ya="__reactEvents$"+ft,B1="__reactListeners$"+ft,U1="__reactHandles$"+ft,Li="__reactResources$"+ft,co="__reactMarker$"+ft;function ka(n){delete n[Zn],delete n[ce],delete n[Ya],delete n[B1],delete n[U1]}function ur(n){var e=n[Zn];if(e)return e;for(var t=n.parentNode;t;){if(e=t[lr]||t[Zn]){if(t=e.alternate,e.child!==null||t!==null&&t.child!==null)for(n=is(n);n!==null;){if(t=n[Zn])return t;n=is(n)}return e}n=t,t=n.parentNode}return null}function xr(n){if(n=n[Zn]||n[lr]){var e=n.tag;if(e===5||e===6||e===13||e===31||e===26||e===27||e===3)return n}return null}function io(n){var e=n.tag;if(e===5||e===26||e===27||e===6)return n.stateNode;throw Error(l(33))}function sr(n){var e=n[Li];return e||(e=n[Li]={hoistableStyles:new Map,hoistableScripts:new Map}),e}function Qn(n){n[co]=!0}var Ki=new Set,Yi={};function Kt(n,e){fr(n,e),fr(n+"Capture",e)}function fr(n,e){for(Yi[n]=e,n=0;n<e.length;n++)Ki.add(e[n])}var H1=RegExp("^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$"),ki={},Gi={};function L1(n){return Ra.call(Gi,n)?!0:Ra.call(ki,n)?!1:H1.test(n)?Gi[n]=!0:(ki[n]=!0,!1)}function f0(n,e,t){if(L1(e))if(t===null)n.removeAttribute(e);else{switch(typeof t){case"undefined":case"function":case"symbol":n.removeAttribute(e);return;case"boolean":var o=e.toLowerCase().slice(0,5);if(o!=="data-"&&o!=="aria-"){n.removeAttribute(e);return}}n.setAttribute(e,""+t)}}function p0(n,e,t){if(t===null)n.removeAttribute(e);else{switch(typeof t){case"undefined":case"function":case"symbol":case"boolean":n.removeAttribute(e);return}n.setAttribute(e,""+t)}}function Qe(n,e,t,o){if(o===null)n.removeAttribute(t);else{switch(typeof o){case"undefined":case"function":case"symbol":case"boolean":n.removeAttribute(t);return}n.setAttributeNS(e,t,""+o)}}function Ae(n){switch(typeof n){case"bigint":case"boolean":case"number":case"string":case"undefined":return n;case"object":return n;default:return""}}function Qi(n){var e=n.type;return(n=n.nodeName)&&n.toLowerCase()==="input"&&(e==="checkbox"||e==="radio")}function K1(n,e,t){var o=Object.getOwnPropertyDescriptor(n.constructor.prototype,e);if(!n.hasOwnProperty(e)&&typeof o<"u"&&typeof o.get=="function"&&typeof o.set=="function"){var a=o.get,c=o.set;return Object.defineProperty(n,e,{configurable:!0,get:function(){return a.call(this)},set:function(x){t=""+x,c.call(this,x)}}),Object.defineProperty(n,e,{enumerable:o.enumerable}),{getValue:function(){return t},setValue:function(x){t=""+x},stopTracking:function(){n._valueTracker=null,delete n[e]}}}}function Ga(n){if(!n._valueTracker){var e=Qi(n)?"checked":"value";n._valueTracker=K1(n,e,""+n[e])}}function Vi(n){if(!n)return!1;var e=n._valueTracker;if(!e)return!0;var t=e.getValue(),o="";return n&&(o=Qi(n)?n.checked?"true":"false":n.value),n=o,n!==t?(e.setValue(n),!0):!1}function y0(n){if(n=n||(typeof document<"u"?document:void 0),typeof n>"u")return null;try{return n.activeElement||n.body}catch{return n.body}}var Y1=/[\n"\\]/g;function _e(n){return n.replace(Y1,function(e){return"\\"+e.charCodeAt(0).toString(16)+" "})}function Qa(n,e,t,o,a,c,x,p){n.name="",x!=null&&typeof x!="function"&&typeof x!="symbol"&&typeof x!="boolean"?n.type=x:n.removeAttribute("type"),e!=null?x==="number"?(e===0&&n.value===""||n.value!=e)&&(n.value=""+Ae(e)):n.value!==""+Ae(e)&&(n.value=""+Ae(e)):x!=="submit"&&x!=="reset"||n.removeAttribute("value"),e!=null?Va(n,x,Ae(e)):t!=null?Va(n,x,Ae(t)):o!=null&&n.removeAttribute("value"),a==null&&c!=null&&(n.defaultChecked=!!c),a!=null&&(n.checked=a&&typeof a!="function"&&typeof a!="symbol"),p!=null&&typeof p!="function"&&typeof p!="symbol"&&typeof p!="boolean"?n.name=""+Ae(p):n.removeAttribute("name")}function Zi(n,e,t,o,a,c,x,p){if(c!=null&&typeof c!="function"&&typeof c!="symbol"&&typeof c!="boolean"&&(n.type=c),e!=null||t!=null){if(!(c!=="submit"&&c!=="reset"||e!=null)){Ga(n);return}t=t!=null?""+Ae(t):"",e=e!=null?""+Ae(e):t,p||e===n.value||(n.value=e),n.defaultValue=e}o=o??a,o=typeof o!="function"&&typeof o!="symbol"&&!!o,n.checked=p?n.checked:!!o,n.defaultChecked=!!o,x!=null&&typeof x!="function"&&typeof x!="symbol"&&typeof x!="boolean"&&(n.name=x),Ga(n)}function Va(n,e,t){e==="number"&&y0(n.ownerDocument)===n||n.defaultValue===""+t||(n.defaultValue=""+t)}function pr(n,e,t,o){if(n=n.options,e){e={};for(var a=0;a<t.length;a++)e["$"+t[a]]=!0;for(t=0;t<n.length;t++)a=e.hasOwnProperty("$"+n[t].value),n[t].selected!==a&&(n[t].selected=a),a&&o&&(n[t].defaultSelected=!0)}else{for(t=""+Ae(t),e=null,a=0;a<n.length;a++){if(n[a].value===t){n[a].selected=!0,o&&(n[a].defaultSelected=!0);return}e!==null||n[a].disabled||(e=n[a])}e!==null&&(e.selected=!0)}}function Fi(n,e,t){if(e!=null&&(e=""+Ae(e),e!==n.value&&(n.value=e),t==null)){n.defaultValue!==e&&(n.defaultValue=e);return}n.defaultValue=t!=null?""+Ae(t):""}function Ji(n,e,t,o){if(e==null){if(o!=null){if(t!=null)throw Error(l(92));if(Pn(o)){if(1<o.length)throw Error(l(93));o=o[0]}t=o}t==null&&(t=""),e=t}t=Ae(e),n.defaultValue=t,o=n.textContent,o===t&&o!==""&&o!==null&&(n.value=o),Ga(n)}function yr(n,e){if(e){var t=n.firstChild;if(t&&t===n.lastChild&&t.nodeType===3){t.nodeValue=e;return}}n.textContent=e}var k1=new Set("animationIterationCount aspectRatio borderImageOutset borderImageSlice borderImageWidth boxFlex boxFlexGroup boxOrdinalGroup columnCount columns flex flexGrow flexPositive flexShrink flexNegative flexOrder gridArea gridRow gridRowEnd gridRowSpan gridRowStart gridColumn gridColumnEnd gridColumnSpan gridColumnStart fontWeight lineClamp lineHeight opacity order orphans scale tabSize widows zIndex zoom fillOpacity floodOpacity stopOpacity strokeDasharray strokeDashoffset strokeMiterlimit strokeOpacity strokeWidth MozAnimationIterationCount MozBoxFlex MozBoxFlexGroup MozLineClamp msAnimationIterationCount msFlex msZoom msFlexGrow msFlexNegative msFlexOrder msFlexPositive msFlexShrink msGridColumn msGridColumnSpan msGridRow msGridRowSpan WebkitAnimationIterationCount WebkitBoxFlex WebKitBoxFlexGroup WebkitBoxOrdinalGroup WebkitColumnCount WebkitColumns WebkitFlex WebkitFlexGrow WebkitFlexPositive WebkitFlexShrink WebkitLineClamp".split(" "));function Wi(n,e,t){var o=e.indexOf("--")===0;t==null||typeof t=="boolean"||t===""?o?n.setProperty(e,""):e==="float"?n.cssFloat="":n[e]="":o?n.setProperty(e,t):typeof t!="number"||t===0||k1.has(e)?e==="float"?n.cssFloat=t:n[e]=(""+t).trim():n[e]=t+"px"}function $i(n,e,t){if(e!=null&&typeof e!="object")throw Error(l(62));if(n=n.style,t!=null){for(var o in t)!t.hasOwnProperty(o)||e!=null&&e.hasOwnProperty(o)||(o.indexOf("--")===0?n.setProperty(o,""):o==="float"?n.cssFloat="":n[o]="");for(var a in e)o=e[a],e.hasOwnProperty(a)&&t[a]!==o&&Wi(n,a,o)}else for(var c in e)e.hasOwnProperty(c)&&Wi(n,c,e[c])}function Za(n){if(n.indexOf("-")===-1)return!1;switch(n){case"annotation-xml":case"color-profile":case"font-face":case"font-face-src":case"font-face-uri":case"font-face-format":case"font-face-name":case"missing-glyph":return!1;default:return!0}}var G1=new Map([["acceptCharset","accept-charset"],["htmlFor","for"],["httpEquiv","http-equiv"],["crossOrigin","crossorigin"],["accentHeight","accent-height"],["alignmentBaseline","alignment-baseline"],["arabicForm","arabic-form"],["baselineShift","baseline-shift"],["capHeight","cap-height"],["clipPath","clip-path"],["clipRule","clip-rule"],["colorInterpolation","color-interpolation"],["colorInterpolationFilters","color-interpolation-filters"],["colorProfile","color-profile"],["colorRendering","color-rendering"],["dominantBaseline","dominant-baseline"],["enableBackground","enable-background"],["fillOpacity","fill-opacity"],["fillRule","fill-rule"],["floodColor","flood-color"],["floodOpacity","flood-opacity"],["fontFamily","font-family"],["fontSize","font-size"],["fontSizeAdjust","font-size-adjust"],["fontStretch","font-stretch"],["fontStyle","font-style"],["fontVariant","font-variant"],["fontWeight","font-weight"],["glyphName","glyph-name"],["glyphOrientationHorizontal","glyph-orientation-horizontal"],["glyphOrientationVertical","glyph-orientation-vertical"],["horizAdvX","horiz-adv-x"],["horizOriginX","horiz-origin-x"],["imageRendering","image-rendering"],["letterSpacing","letter-spacing"],["lightingColor","lighting-color"],["markerEnd","marker-end"],["markerMid","marker-mid"],["markerStart","marker-start"],["overlinePosition","overline-position"],["overlineThickness","overline-thickness"],["paintOrder","paint-order"],["panose-1","panose-1"],["pointerEvents","pointer-events"],["renderingIntent","rendering-intent"],["shapeRendering","shape-rendering"],["stopColor","stop-color"],["stopOpacity","stop-opacity"],["strikethroughPosition","strikethrough-position"],["strikethroughThickness","strikethrough-thickness"],["strokeDasharray","stroke-dasharray"],["strokeDashoffset","stroke-dashoffset"],["strokeLinecap","stroke-linecap"],["strokeLinejoin","stroke-linejoin"],["strokeMiterlimit","stroke-miterlimit"],["strokeOpacity","stroke-opacity"],["strokeWidth","stroke-width"],["textAnchor","text-anchor"],["textDecoration","text-decoration"],["textRendering","text-rendering"],["transformOrigin","transform-origin"],["underlinePosition","underline-position"],["underlineThickness","underline-thickness"],["unicodeBidi","unicode-bidi"],["unicodeRange","unicode-range"],["unitsPerEm","units-per-em"],["vAlphabetic","v-alphabetic"],["vHanging","v-hanging"],["vIdeographic","v-ideographic"],["vMathematical","v-mathematical"],["vectorEffect","vector-effect"],["vertAdvY","vert-adv-y"],["vertOriginX","vert-origin-x"],["vertOriginY","vert-origin-y"],["wordSpacing","word-spacing"],["writingMode","writing-mode"],["xmlnsXlink","xmlns:xlink"],["xHeight","x-height"]]),Q1=/^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;function m0(n){return Q1.test(""+n)?"javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')":n}function Ve(){}var Fa=null;function Ja(n){return n=n.target||n.srcElement||window,n.correspondingUseElement&&(n=n.correspondingUseElement),n.nodeType===3?n.parentNode:n}var mr=null,hr=null;function Ii(n){var e=xr(n);if(e&&(n=e.stateNode)){var t=n[ce]||null;n:switch(n=e.stateNode,e.type){case"input":if(Qa(n,t.value,t.defaultValue,t.defaultValue,t.checked,t.defaultChecked,t.type,t.name),e=t.name,t.type==="radio"&&e!=null){for(t=n;t.parentNode;)t=t.parentNode;for(t=t.querySelectorAll('input[name="'+_e(""+e)+'"][type="radio"]'),e=0;e<t.length;e++){var o=t[e];if(o!==n&&o.form===n.form){var a=o[ce]||null;if(!a)throw Error(l(90));Qa(o,a.value,a.defaultValue,a.defaultValue,a.checked,a.defaultChecked,a.type,a.name)}}for(e=0;e<t.length;e++)o=t[e],o.form===n.form&&Vi(o)}break n;case"textarea":Fi(n,t.value,t.defaultValue);break n;case"select":e=t.value,e!=null&&pr(n,!!t.multiple,e,!1)}}}var Wa=!1;function Pi(n,e,t){if(Wa)return n(e,t);Wa=!0;try{var o=n(e);return o}finally{if(Wa=!1,(mr!==null||hr!==null)&&(ta(),mr&&(e=mr,n=hr,hr=mr=null,Ii(e),n)))for(e=0;e<n.length;e++)Ii(n[e])}}function lo(n,e){var t=n.stateNode;if(t===null)return null;var o=t[ce]||null;if(o===null)return null;t=o[e];n:switch(e){case"onClick":case"onClickCapture":case"onDoubleClick":case"onDoubleClickCapture":case"onMouseDown":case"onMouseDownCapture":case"onMouseMove":case"onMouseMoveCapture":case"onMouseUp":case"onMouseUpCapture":case"onMouseEnter":(o=!o.disabled)||(n=n.type,o=!(n==="button"||n==="input"||n==="select"||n==="textarea")),n=!o;break n;default:n=!1}if(n)return null;if(t&&typeof t!="function")throw Error(l(231,e,typeof t));return t}var Ze=!(typeof window>"u"||typeof window.document>"u"||typeof window.document.createElement>"u"),$a=!1;if(Ze)try{var uo={};Object.defineProperty(uo,"passive",{get:function(){$a=!0}}),window.addEventListener("test",uo,uo),window.removeEventListener("test",uo,uo)}catch{$a=!1}var pt=null,Ia=null,h0=null;function nl(){if(h0)return h0;var n,e=Ia,t=e.length,o,a="value"in pt?pt.value:pt.textContent,c=a.length;for(n=0;n<t&&e[n]===a[n];n++);var x=t-n;for(o=1;o<=x&&e[t-o]===a[c-o];o++);return h0=a.slice(n,1<o?1-o:void 0)}function q0(n){var e=n.keyCode;return"charCode"in n?(n=n.charCode,n===0&&e===13&&(n=13)):n=e,n===10&&(n=13),32<=n||n===13?n:0}function d0(){return!0}function el(){return!1}function ie(n){function e(t,o,a,c,x){this._reactName=t,this._targetInst=a,this.type=o,this.nativeEvent=c,this.target=x,this.currentTarget=null;for(var p in n)n.hasOwnProperty(p)&&(t=n[p],this[p]=t?t(c):c[p]);return this.isDefaultPrevented=(c.defaultPrevented!=null?c.defaultPrevented:c.returnValue===!1)?d0:el,this.isPropagationStopped=el,this}return g(e.prototype,{preventDefault:function(){this.defaultPrevented=!0;var t=this.nativeEvent;t&&(t.preventDefault?t.preventDefault():typeof t.returnValue!="unknown"&&(t.returnValue=!1),this.isDefaultPrevented=d0)},stopPropagation:function(){var t=this.nativeEvent;t&&(t.stopPropagation?t.stopPropagation():typeof t.cancelBubble!="unknown"&&(t.cancelBubble=!0),this.isPropagationStopped=d0)},persist:function(){},isPersistent:d0}),e}var Yt={eventPhase:0,bubbles:0,cancelable:0,timeStamp:function(n){return n.timeStamp||Date.now()},defaultPrevented:0,isTrusted:0},O0=ie(Yt),xo=g({},Yt,{view:0,detail:0}),V1=ie(xo),Pa,nc,so,X0=g({},xo,{screenX:0,screenY:0,clientX:0,clientY:0,pageX:0,pageY:0,ctrlKey:0,shiftKey:0,altKey:0,metaKey:0,getModifierState:tc,button:0,buttons:0,relatedTarget:function(n){return n.relatedTarget===void 0?n.fromElement===n.srcElement?n.toElement:n.fromElement:n.relatedTarget},movementX:function(n){return"movementX"in n?n.movementX:(n!==so&&(so&&n.type==="mousemove"?(Pa=n.screenX-so.screenX,nc=n.screenY-so.screenY):nc=Pa=0,so=n),Pa)},movementY:function(n){return"movementY"in n?n.movementY:nc}}),tl=ie(X0),Z1=g({},X0,{dataTransfer:0}),F1=ie(Z1),J1=g({},xo,{relatedTarget:0}),ec=ie(J1),W1=g({},Yt,{animationName:0,elapsedTime:0,pseudoElement:0}),$1=ie(W1),I1=g({},Yt,{clipboardData:function(n){return"clipboardData"in n?n.clipboardData:window.clipboardData}}),P1=ie(I1),np=g({},Yt,{data:0}),rl=ie(np),ep={Esc:"Escape",Spacebar:" ",Left:"ArrowLeft",Up:"ArrowUp",Right:"ArrowRight",Down:"ArrowDown",Del:"Delete",Win:"OS",Menu:"ContextMenu",Apps:"ContextMenu",Scroll:"ScrollLock",MozPrintableKey:"Unidentified"},tp={8:"Backspace",9:"Tab",12:"Clear",13:"Enter",16:"Shift",17:"Control",18:"Alt",19:"Pause",20:"CapsLock",27:"Escape",32:" ",33:"PageUp",34:"PageDown",35:"End",36:"Home",37:"ArrowLeft",38:"ArrowUp",39:"ArrowRight",40:"ArrowDown",45:"Insert",46:"Delete",112:"F1",113:"F2",114:"F3",115:"F4",116:"F5",117:"F6",118:"F7",119:"F8",120:"F9",121:"F10",122:"F11",123:"F12",144:"NumLock",145:"ScrollLock",224:"Meta"},rp={Alt:"altKey",Control:"ctrlKey",Meta:"metaKey",Shift:"shiftKey"};function op(n){var e=this.nativeEvent;return e.getModifierState?e.getModifierState(n):(n=rp[n])?!!e[n]:!1}function tc(){return op}var ap=g({},xo,{key:function(n){if(n.key){var e=ep[n.key]||n.key;if(e!=="Unidentified")return e}return n.type==="keypress"?(n=q0(n),n===13?"Enter":String.fromCharCode(n)):n.type==="keydown"||n.type==="keyup"?tp[n.keyCode]||"Unidentified":""},code:0,location:0,ctrlKey:0,shiftKey:0,altKey:0,metaKey:0,repeat:0,locale:0,getModifierState:tc,charCode:function(n){return n.type==="keypress"?q0(n):0},keyCode:function(n){return n.type==="keydown"||n.type==="keyup"?n.keyCode:0},which:function(n){return n.type==="keypress"?q0(n):n.type==="keydown"||n.type==="keyup"?n.keyCode:0}}),cp=ie(ap),ip=g({},X0,{pointerId:0,width:0,height:0,pressure:0,tangentialPressure:0,tiltX:0,tiltY:0,twist:0,pointerType:0,isPrimary:0}),ol=ie(ip),lp=g({},xo,{touches:0,targetTouches:0,changedTouches:0,altKey:0,metaKey:0,ctrlKey:0,shiftKey:0,getModifierState:tc}),up=ie(lp),xp=g({},Yt,{propertyName:0,elapsedTime:0,pseudoElement:0}),sp=ie(xp),fp=g({},X0,{deltaX:function(n){return"deltaX"in n?n.deltaX:"wheelDeltaX"in n?-n.wheelDeltaX:0},deltaY:function(n){return"deltaY"in n?n.deltaY:"wheelDeltaY"in n?-n.wheelDeltaY:"wheelDelta"in n?-n.wheelDelta:0},deltaZ:0,deltaMode:0}),pp=ie(fp),yp=g({},Yt,{newState:0,oldState:0}),mp=ie(yp),hp=[9,13,27,32],rc=Ze&&"CompositionEvent"in window,fo=null;Ze&&"documentMode"in document&&(fo=document.documentMode);var qp=Ze&&"TextEvent"in window&&!fo,al=Ze&&(!rc||fo&&8<fo&&11>=fo),cl=" ",il=!1;function ll(n,e){switch(n){case"keyup":return hp.indexOf(e.keyCode)!==-1;case"keydown":return e.keyCode!==229;case"keypress":case"mousedown":case"focusout":return!0;default:return!1}}function ul(n){return n=n.detail,typeof n=="object"&&"data"in n?n.data:null}var qr=!1;function dp(n,e){switch(n){case"compositionend":return ul(e);case"keypress":return e.which!==32?null:(il=!0,cl);case"textInput":return n=e.data,n===cl&&il?null:n;default:return null}}function Op(n,e){if(qr)return n==="compositionend"||!rc&&ll(n,e)?(n=nl(),h0=Ia=pt=null,qr=!1,n):null;switch(n){case"paste":return null;case"keypress":if(!(e.ctrlKey||e.altKey||e.metaKey)||e.ctrlKey&&e.altKey){if(e.char&&1<e.char.length)return e.char;if(e.which)return String.fromCharCode(e.which)}return null;case"compositionend":return al&&e.locale!=="ko"?null:e.data;default:return null}}var Xp={color:!0,date:!0,datetime:!0,"datetime-local":!0,email:!0,month:!0,number:!0,password:!0,range:!0,search:!0,tel:!0,text:!0,time:!0,url:!0,week:!0};function xl(n){var e=n&&n.nodeName&&n.nodeName.toLowerCase();return e==="input"?!!Xp[n.type]:e==="textarea"}function sl(n,e,t,o){mr?hr?hr.push(o):hr=[o]:mr=o,e=ua(e,"onChange"),0<e.length&&(t=new O0("onChange","change",null,t,o),n.push({event:t,listeners:e}))}var po=null,yo=null;function gp(n){Zx(n,0)}function g0(n){var e=io(n);if(Vi(e))return n}function fl(n,e){if(n==="change")return e}var pl=!1;if(Ze){var oc;if(Ze){var ac="oninput"in document;if(!ac){var yl=document.createElement("div");yl.setAttribute("oninput","return;"),ac=typeof yl.oninput=="function"}oc=ac}else oc=!1;pl=oc&&(!document.documentMode||9<document.documentMode)}function ml(){po&&(po.detachEvent("onpropertychange",hl),yo=po=null)}function hl(n){if(n.propertyName==="value"&&g0(yo)){var e=[];sl(e,yo,n,Ja(n)),Pi(gp,e)}}function vp(n,e,t){n==="focusin"?(ml(),po=e,yo=t,po.attachEvent("onpropertychange",hl)):n==="focusout"&&ml()}function Sp(n){if(n==="selectionchange"||n==="keyup"||n==="keydown")return g0(yo)}function bp(n,e){if(n==="click")return g0(e)}function Ap(n,e){if(n==="input"||n==="change")return g0(e)}function _p(n,e){return n===e&&(n!==0||1/n===1/e)||n!==n&&e!==e}var de=typeof Object.is=="function"?Object.is:_p;function mo(n,e){if(de(n,e))return!0;if(typeof n!="object"||n===null||typeof e!="object"||e===null)return!1;var t=Object.keys(n),o=Object.keys(e);if(t.length!==o.length)return!1;for(o=0;o<t.length;o++){var a=t[o];if(!Ra.call(e,a)||!de(n[a],e[a]))return!1}return!0}function ql(n){for(;n&&n.firstChild;)n=n.firstChild;return n}function dl(n,e){var t=ql(n);n=0;for(var o;t;){if(t.nodeType===3){if(o=n+t.textContent.length,n<=e&&o>=e)return{node:t,offset:e-n};n=o}n:{for(;t;){if(t.nextSibling){t=t.nextSibling;break n}t=t.parentNode}t=void 0}t=ql(t)}}function Ol(n,e){return n&&e?n===e?!0:n&&n.nodeType===3?!1:e&&e.nodeType===3?Ol(n,e.parentNode):"contains"in n?n.contains(e):n.compareDocumentPosition?!!(n.compareDocumentPosition(e)&16):!1:!1}function Xl(n){n=n!=null&&n.ownerDocument!=null&&n.ownerDocument.defaultView!=null?n.ownerDocument.defaultView:window;for(var e=y0(n.document);e instanceof n.HTMLIFrameElement;){try{var t=typeof e.contentWindow.location.href=="string"}catch{t=!1}if(t)n=e.contentWindow;else break;e=y0(n.document)}return e}function cc(n){var e=n&&n.nodeName&&n.nodeName.toLowerCase();return e&&(e==="input"&&(n.type==="text"||n.type==="search"||n.type==="tel"||n.type==="url"||n.type==="password")||e==="textarea"||n.contentEditable==="true")}var Ep=Ze&&"documentMode"in document&&11>=document.documentMode,dr=null,ic=null,ho=null,lc=!1;function gl(n,e,t){var o=t.window===t?t.document:t.nodeType===9?t:t.ownerDocument;lc||dr==null||dr!==y0(o)||(o=dr,"selectionStart"in o&&cc(o)?o={start:o.selectionStart,end:o.selectionEnd}:(o=(o.ownerDocument&&o.ownerDocument.defaultView||window).getSelection(),o={anchorNode:o.anchorNode,anchorOffset:o.anchorOffset,focusNode:o.focusNode,focusOffset:o.focusOffset}),ho&&mo(ho,o)||(ho=o,o=ua(ic,"onSelect"),0<o.length&&(e=new O0("onSelect","select",null,e,t),n.push({event:e,listeners:o}),e.target=dr)))}function kt(n,e){var t={};return t[n.toLowerCase()]=e.toLowerCase(),t["Webkit"+n]="webkit"+e,t["Moz"+n]="moz"+e,t}var Or={animationend:kt("Animation","AnimationEnd"),animationiteration:kt("Animation","AnimationIteration"),animationstart:kt("Animation","AnimationStart"),transitionrun:kt("Transition","TransitionRun"),transitionstart:kt("Transition","TransitionStart"),transitioncancel:kt("Transition","TransitionCancel"),transitionend:kt("Transition","TransitionEnd")},uc={},vl={};Ze&&(vl=document.createElement("div").style,"AnimationEvent"in window||(delete Or.animationend.animation,delete Or.animationiteration.animation,delete Or.animationstart.animation),"TransitionEvent"in window||delete Or.transitionend.transition);function Gt(n){if(uc[n])return uc[n];if(!Or[n])return n;var e=Or[n],t;for(t in e)if(e.hasOwnProperty(t)&&t in vl)return uc[n]=e[t];return n}var Sl=Gt("animationend"),bl=Gt("animationiteration"),Al=Gt("animationstart"),Tp=Gt("transitionrun"),Np=Gt("transitionstart"),jp=Gt("transitioncancel"),_l=Gt("transitionend"),El=new Map,xc="abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(" ");xc.push("scrollEnd");function Re(n,e){El.set(n,e),Kt(e,[n])}var v0=typeof reportError=="function"?reportError:function(n){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var e=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof n=="object"&&n!==null&&typeof n.message=="string"?String(n.message):String(n),error:n});if(!window.dispatchEvent(e))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",n);return}console.error(n)},Ee=[],Xr=0,sc=0;function S0(){for(var n=Xr,e=sc=Xr=0;e<n;){var t=Ee[e];Ee[e++]=null;var o=Ee[e];Ee[e++]=null;var a=Ee[e];Ee[e++]=null;var c=Ee[e];if(Ee[e++]=null,o!==null&&a!==null){var x=o.pending;x===null?a.next=a:(a.next=x.next,x.next=a),o.pending=a}c!==0&&Tl(t,a,c)}}function b0(n,e,t,o){Ee[Xr++]=n,Ee[Xr++]=e,Ee[Xr++]=t,Ee[Xr++]=o,sc|=o,n.lanes|=o,n=n.alternate,n!==null&&(n.lanes|=o)}function fc(n,e,t,o){return b0(n,e,t,o),A0(n)}function Qt(n,e){return b0(n,null,null,e),A0(n)}function Tl(n,e,t){n.lanes|=t;var o=n.alternate;o!==null&&(o.lanes|=t);for(var a=!1,c=n.return;c!==null;)c.childLanes|=t,o=c.alternate,o!==null&&(o.childLanes|=t),c.tag===22&&(n=c.stateNode,n===null||n._visibility&1||(a=!0)),n=c,c=c.return;return n.tag===3?(c=n.stateNode,a&&e!==null&&(a=31-qe(t),n=c.hiddenUpdates,o=n[a],o===null?n[a]=[e]:o.push(e),e.lane=t|536870912),c):null}function A0(n){if(50<Ho)throw Ho=0,g2=null,Error(l(185));for(var e=n.return;e!==null;)n=e,e=n.return;return n.tag===3?n.stateNode:null}var gr={};function Mp(n,e,t,o){this.tag=n,this.key=t,this.sibling=this.child=this.return=this.stateNode=this.type=this.elementType=null,this.index=0,this.refCleanup=this.ref=null,this.pendingProps=e,this.dependencies=this.memoizedState=this.updateQueue=this.memoizedProps=null,this.mode=o,this.subtreeFlags=this.flags=0,this.deletions=null,this.childLanes=this.lanes=0,this.alternate=null}function Oe(n,e,t,o){return new Mp(n,e,t,o)}function pc(n){return n=n.prototype,!(!n||!n.isReactComponent)}function Fe(n,e){var t=n.alternate;return t===null?(t=Oe(n.tag,e,n.key,n.mode),t.elementType=n.elementType,t.type=n.type,t.stateNode=n.stateNode,t.alternate=n,n.alternate=t):(t.pendingProps=e,t.type=n.type,t.flags=0,t.subtreeFlags=0,t.deletions=null),t.flags=n.flags&65011712,t.childLanes=n.childLanes,t.lanes=n.lanes,t.child=n.child,t.memoizedProps=n.memoizedProps,t.memoizedState=n.memoizedState,t.updateQueue=n.updateQueue,e=n.dependencies,t.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext},t.sibling=n.sibling,t.index=n.index,t.ref=n.ref,t.refCleanup=n.refCleanup,t}function Nl(n,e){n.flags&=65011714;var t=n.alternate;return t===null?(n.childLanes=0,n.lanes=e,n.child=null,n.subtreeFlags=0,n.memoizedProps=null,n.memoizedState=null,n.updateQueue=null,n.dependencies=null,n.stateNode=null):(n.childLanes=t.childLanes,n.lanes=t.lanes,n.child=t.child,n.subtreeFlags=0,n.deletions=null,n.memoizedProps=t.memoizedProps,n.memoizedState=t.memoizedState,n.updateQueue=t.updateQueue,n.type=t.type,e=t.dependencies,n.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext}),n}function _0(n,e,t,o,a,c){var x=0;if(o=n,typeof n=="function")pc(n)&&(x=1);else if(typeof n=="string")x=Ry(n,t,Y.current)?26:n==="html"||n==="head"||n==="body"?27:5;else n:switch(n){case gn:return n=Oe(31,t,e,a),n.elementType=gn,n.lanes=c,n;case U:return Vt(t.children,a,c,e);case W:x=8,a|=24;break;case en:return n=Oe(12,t,e,a|2),n.elementType=en,n.lanes=c,n;case on:return n=Oe(13,t,e,a),n.elementType=on,n.lanes=c,n;case K:return n=Oe(19,t,e,a),n.elementType=K,n.lanes=c,n;default:if(typeof n=="object"&&n!==null)switch(n.$$typeof){case tn:x=10;break n;case G:x=9;break n;case un:x=11;break n;case Q:x=14;break n;case B:x=16,o=null;break n}x=29,t=Error(l(130,n===null?"null":typeof n,"")),o=null}return e=Oe(x,t,e,a),e.elementType=n,e.type=o,e.lanes=c,e}function Vt(n,e,t,o){return n=Oe(7,n,o,e),n.lanes=t,n}function yc(n,e,t){return n=Oe(6,n,null,e),n.lanes=t,n}function jl(n){var e=Oe(18,null,null,0);return e.stateNode=n,e}function mc(n,e,t){return e=Oe(4,n.children!==null?n.children:[],n.key,e),e.lanes=t,e.stateNode={containerInfo:n.containerInfo,pendingChildren:null,implementation:n.implementation},e}var Ml=new WeakMap;function Te(n,e){if(typeof n=="object"&&n!==null){var t=Ml.get(n);return t!==void 0?t:(e={value:n,source:e,stack:ji(e)},Ml.set(n,e),e)}return{value:n,source:e,stack:ji(e)}}var vr=[],Sr=0,E0=null,qo=0,Ne=[],je=0,yt=null,Le=1,Ke="";function Je(n,e){vr[Sr++]=qo,vr[Sr++]=E0,E0=n,qo=e}function Cl(n,e,t){Ne[je++]=Le,Ne[je++]=Ke,Ne[je++]=yt,yt=n;var o=Le;n=Ke;var a=32-qe(o)-1;o&=~(1<<a),t+=1;var c=32-qe(e)+a;if(30<c){var x=a-a%5;c=(o&(1<<x)-1).toString(32),o>>=x,a-=x,Le=1<<32-qe(e)+a|t<<a|o,Ke=c+n}else Le=1<<c|t<<a|o,Ke=n}function hc(n){n.return!==null&&(Je(n,1),Cl(n,1,0))}function qc(n){for(;n===E0;)E0=vr[--Sr],vr[Sr]=null,qo=vr[--Sr],vr[Sr]=null;for(;n===yt;)yt=Ne[--je],Ne[je]=null,Ke=Ne[--je],Ne[je]=null,Le=Ne[--je],Ne[je]=null}function zl(n,e){Ne[je++]=Le,Ne[je++]=Ke,Ne[je++]=yt,Le=e.id,Ke=e.overflow,yt=n}var Fn=null,jn=null,mn=!1,mt=null,Me=!1,dc=Error(l(519));function ht(n){var e=Error(l(418,1<arguments.length&&arguments[1]!==void 0&&arguments[1]?"text":"HTML",""));throw Oo(Te(e,n)),dc}function wl(n){var e=n.stateNode,t=n.type,o=n.memoizedProps;switch(e[Zn]=n,e[ce]=o,t){case"dialog":fn("cancel",e),fn("close",e);break;case"iframe":case"object":case"embed":fn("load",e);break;case"video":case"audio":for(t=0;t<Ko.length;t++)fn(Ko[t],e);break;case"source":fn("error",e);break;case"img":case"image":case"link":fn("error",e),fn("load",e);break;case"details":fn("toggle",e);break;case"input":fn("invalid",e),Zi(e,o.value,o.defaultValue,o.checked,o.defaultChecked,o.type,o.name,!0);break;case"select":fn("invalid",e);break;case"textarea":fn("invalid",e),Ji(e,o.value,o.defaultValue,o.children)}t=o.children,typeof t!="string"&&typeof t!="number"&&typeof t!="bigint"||e.textContent===""+t||o.suppressHydrationWarning===!0||$x(e.textContent,t)?(o.popover!=null&&(fn("beforetoggle",e),fn("toggle",e)),o.onScroll!=null&&fn("scroll",e),o.onScrollEnd!=null&&fn("scrollend",e),o.onClick!=null&&(e.onclick=Ve),e=!0):e=!1,e||ht(n,!0)}function Dl(n){for(Fn=n.return;Fn;)switch(Fn.tag){case 5:case 31:case 13:Me=!1;return;case 27:case 3:Me=!0;return;default:Fn=Fn.return}}function br(n){if(n!==Fn)return!1;if(!mn)return Dl(n),mn=!0,!1;var e=n.tag,t;if((t=e!==3&&e!==27)&&((t=e===5)&&(t=n.type,t=!(t!=="form"&&t!=="button")||R2(n.type,n.memoizedProps)),t=!t),t&&jn&&ht(n),Dl(n),e===13){if(n=n.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(317));jn=cs(n)}else if(e===31){if(n=n.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(317));jn=cs(n)}else e===27?(e=jn,jt(n.type)?(n=K2,K2=null,jn=n):jn=e):jn=Fn?ze(n.stateNode.nextSibling):null;return!0}function Zt(){jn=Fn=null,mn=!1}function Oc(){var n=mt;return n!==null&&(se===null?se=n:se.push.apply(se,n),mt=null),n}function Oo(n){mt===null?mt=[n]:mt.push(n)}var Xc=h(null),Ft=null,We=null;function qt(n,e,t){L(Xc,e._currentValue),e._currentValue=t}function $e(n){n._currentValue=Xc.current,j(Xc)}function gc(n,e,t){for(;n!==null;){var o=n.alternate;if((n.childLanes&e)!==e?(n.childLanes|=e,o!==null&&(o.childLanes|=e)):o!==null&&(o.childLanes&e)!==e&&(o.childLanes|=e),n===t)break;n=n.return}}function vc(n,e,t,o){var a=n.child;for(a!==null&&(a.return=n);a!==null;){var c=a.dependencies;if(c!==null){var x=a.child;c=c.firstContext;n:for(;c!==null;){var p=c;c=a;for(var O=0;O<e.length;O++)if(p.context===e[O]){c.lanes|=t,p=c.alternate,p!==null&&(p.lanes|=t),gc(c.return,t,n),o||(x=null);break n}c=p.next}}else if(a.tag===18){if(x=a.return,x===null)throw Error(l(341));x.lanes|=t,c=x.alternate,c!==null&&(c.lanes|=t),gc(x,t,n),x=null}else x=a.child;if(x!==null)x.return=a;else for(x=a;x!==null;){if(x===n){x=null;break}if(a=x.sibling,a!==null){a.return=x.return,x=a;break}x=x.return}a=x}}function Ar(n,e,t,o){n=null;for(var a=e,c=!1;a!==null;){if(!c){if((a.flags&524288)!==0)c=!0;else if((a.flags&262144)!==0)break}if(a.tag===10){var x=a.alternate;if(x===null)throw Error(l(387));if(x=x.memoizedProps,x!==null){var p=a.type;de(a.pendingProps.value,x.value)||(n!==null?n.push(p):n=[p])}}else if(a===rn.current){if(x=a.alternate,x===null)throw Error(l(387));x.memoizedState.memoizedState!==a.memoizedState.memoizedState&&(n!==null?n.push(Vo):n=[Vo])}a=a.return}n!==null&&vc(e,n,t,o),e.flags|=262144}function T0(n){for(n=n.firstContext;n!==null;){if(!de(n.context._currentValue,n.memoizedValue))return!0;n=n.next}return!1}function Jt(n){Ft=n,We=null,n=n.dependencies,n!==null&&(n.firstContext=null)}function Jn(n){return Rl(Ft,n)}function N0(n,e){return Ft===null&&Jt(n),Rl(n,e)}function Rl(n,e){var t=e._currentValue;if(e={context:e,memoizedValue:t,next:null},We===null){if(n===null)throw Error(l(308));We=e,n.dependencies={lanes:0,firstContext:e},n.flags|=524288}else We=We.next=e;return t}var Cp=typeof AbortController<"u"?AbortController:function(){var n=[],e=this.signal={aborted:!1,addEventListener:function(t,o){n.push(o)}};this.abort=function(){e.aborted=!0,n.forEach(function(t){return t()})}},zp=r.unstable_scheduleCallback,wp=r.unstable_NormalPriority,Un={$$typeof:tn,Consumer:null,Provider:null,_currentValue:null,_currentValue2:null,_threadCount:0};function Sc(){return{controller:new Cp,data:new Map,refCount:0}}function Xo(n){n.refCount--,n.refCount===0&&zp(wp,function(){n.controller.abort()})}var go=null,bc=0,_r=0,Er=null;function Dp(n,e){if(go===null){var t=go=[];bc=0,_r=E2(),Er={status:"pending",value:void 0,then:function(o){t.push(o)}}}return bc++,e.then(Bl,Bl),e}function Bl(){if(--bc===0&&go!==null){Er!==null&&(Er.status="fulfilled");var n=go;go=null,_r=0,Er=null;for(var e=0;e<n.length;e++)(0,n[e])()}}function Rp(n,e){var t=[],o={status:"pending",value:null,reason:null,then:function(a){t.push(a)}};return n.then(function(){o.status="fulfilled",o.value=e;for(var a=0;a<t.length;a++)(0,t[a])(e)},function(a){for(o.status="rejected",o.reason=a,a=0;a<t.length;a++)(0,t[a])(void 0)}),o}var Ul=C.S;C.S=function(n,e){gx=me(),typeof e=="object"&&e!==null&&typeof e.then=="function"&&Dp(n,e),Ul!==null&&Ul(n,e)};var Wt=h(null);function Ac(){var n=Wt.current;return n!==null?n:Nn.pooledCache}function j0(n,e){e===null?L(Wt,Wt.current):L(Wt,e.pool)}function Hl(){var n=Ac();return n===null?null:{parent:Un._currentValue,pool:n}}var Tr=Error(l(460)),_c=Error(l(474)),M0=Error(l(542)),C0={then:function(){}};function Ll(n){return n=n.status,n==="fulfilled"||n==="rejected"}function Kl(n,e,t){switch(t=n[t],t===void 0?n.push(e):t!==e&&(e.then(Ve,Ve),e=t),e.status){case"fulfilled":return e.value;case"rejected":throw n=e.reason,kl(n),n;default:if(typeof e.status=="string")e.then(Ve,Ve);else{if(n=Nn,n!==null&&100<n.shellSuspendCounter)throw Error(l(482));n=e,n.status="pending",n.then(function(o){if(e.status==="pending"){var a=e;a.status="fulfilled",a.value=o}},function(o){if(e.status==="pending"){var a=e;a.status="rejected",a.reason=o}})}switch(e.status){case"fulfilled":return e.value;case"rejected":throw n=e.reason,kl(n),n}throw It=e,Tr}}function $t(n){try{var e=n._init;return e(n._payload)}catch(t){throw t!==null&&typeof t=="object"&&typeof t.then=="function"?(It=t,Tr):t}}var It=null;function Yl(){if(It===null)throw Error(l(459));var n=It;return It=null,n}function kl(n){if(n===Tr||n===M0)throw Error(l(483))}var Nr=null,vo=0;function z0(n){var e=vo;return vo+=1,Nr===null&&(Nr=[]),Kl(Nr,n,e)}function So(n,e){e=e.props.ref,n.ref=e!==void 0?e:null}function w0(n,e){throw e.$$typeof===T?Error(l(525)):(n=Object.prototype.toString.call(e),Error(l(31,n==="[object Object]"?"object with keys {"+Object.keys(e).join(", ")+"}":n)))}function Gl(n){function e(S,v){if(n){var b=S.deletions;b===null?(S.deletions=[v],S.flags|=16):b.push(v)}}function t(S,v){if(!n)return null;for(;v!==null;)e(S,v),v=v.sibling;return null}function o(S){for(var v=new Map;S!==null;)S.key!==null?v.set(S.key,S):v.set(S.index,S),S=S.sibling;return v}function a(S,v){return S=Fe(S,v),S.index=0,S.sibling=null,S}function c(S,v,b){return S.index=b,n?(b=S.alternate,b!==null?(b=b.index,b<v?(S.flags|=67108866,v):b):(S.flags|=67108866,v)):(S.flags|=1048576,v)}function x(S){return n&&S.alternate===null&&(S.flags|=67108866),S}function p(S,v,b,w){return v===null||v.tag!==6?(v=yc(b,S.mode,w),v.return=S,v):(v=a(v,b),v.return=S,v)}function O(S,v,b,w){var P=b.type;return P===U?z(S,v,b.props.children,w,b.key):v!==null&&(v.elementType===P||typeof P=="object"&&P!==null&&P.$$typeof===B&&$t(P)===v.type)?(v=a(v,b.props),So(v,b),v.return=S,v):(v=_0(b.type,b.key,b.props,null,S.mode,w),So(v,b),v.return=S,v)}function A(S,v,b,w){return v===null||v.tag!==4||v.stateNode.containerInfo!==b.containerInfo||v.stateNode.implementation!==b.implementation?(v=mc(b,S.mode,w),v.return=S,v):(v=a(v,b.children||[]),v.return=S,v)}function z(S,v,b,w,P){return v===null||v.tag!==7?(v=Vt(b,S.mode,w,P),v.return=S,v):(v=a(v,b),v.return=S,v)}function D(S,v,b){if(typeof v=="string"&&v!==""||typeof v=="number"||typeof v=="bigint")return v=yc(""+v,S.mode,b),v.return=S,v;if(typeof v=="object"&&v!==null){switch(v.$$typeof){case M:return b=_0(v.type,v.key,v.props,null,S.mode,b),So(b,v),b.return=S,b;case R:return v=mc(v,S.mode,b),v.return=S,v;case B:return v=$t(v),D(S,v,b)}if(Pn(v)||zn(v))return v=Vt(v,S.mode,b,null),v.return=S,v;if(typeof v.then=="function")return D(S,z0(v),b);if(v.$$typeof===tn)return D(S,N0(S,v),b);w0(S,v)}return null}function _(S,v,b,w){var P=v!==null?v.key:null;if(typeof b=="string"&&b!==""||typeof b=="number"||typeof b=="bigint")return P!==null?null:p(S,v,""+b,w);if(typeof b=="object"&&b!==null){switch(b.$$typeof){case M:return b.key===P?O(S,v,b,w):null;case R:return b.key===P?A(S,v,b,w):null;case B:return b=$t(b),_(S,v,b,w)}if(Pn(b)||zn(b))return P!==null?null:z(S,v,b,w,null);if(typeof b.then=="function")return _(S,v,z0(b),w);if(b.$$typeof===tn)return _(S,v,N0(S,b),w);w0(S,b)}return null}function N(S,v,b,w,P){if(typeof w=="string"&&w!==""||typeof w=="number"||typeof w=="bigint")return S=S.get(b)||null,p(v,S,""+w,P);if(typeof w=="object"&&w!==null){switch(w.$$typeof){case M:return S=S.get(w.key===null?b:w.key)||null,O(v,S,w,P);case R:return S=S.get(w.key===null?b:w.key)||null,A(v,S,w,P);case B:return w=$t(w),N(S,v,b,w,P)}if(Pn(w)||zn(w))return S=S.get(b)||null,z(v,S,w,P,null);if(typeof w.then=="function")return N(S,v,b,z0(w),P);if(w.$$typeof===tn)return N(S,v,b,N0(v,w),P);w0(v,w)}return null}function V(S,v,b,w){for(var P=null,dn=null,F=v,ln=v=0,yn=null;F!==null&&ln<b.length;ln++){F.index>ln?(yn=F,F=null):yn=F.sibling;var On=_(S,F,b[ln],w);if(On===null){F===null&&(F=yn);break}n&&F&&On.alternate===null&&e(S,F),v=c(On,v,ln),dn===null?P=On:dn.sibling=On,dn=On,F=yn}if(ln===b.length)return t(S,F),mn&&Je(S,ln),P;if(F===null){for(;ln<b.length;ln++)F=D(S,b[ln],w),F!==null&&(v=c(F,v,ln),dn===null?P=F:dn.sibling=F,dn=F);return mn&&Je(S,ln),P}for(F=o(F);ln<b.length;ln++)yn=N(F,S,ln,b[ln],w),yn!==null&&(n&&yn.alternate!==null&&F.delete(yn.key===null?ln:yn.key),v=c(yn,v,ln),dn===null?P=yn:dn.sibling=yn,dn=yn);return n&&F.forEach(function(Dt){return e(S,Dt)}),mn&&Je(S,ln),P}function nn(S,v,b,w){if(b==null)throw Error(l(151));for(var P=null,dn=null,F=v,ln=v=0,yn=null,On=b.next();F!==null&&!On.done;ln++,On=b.next()){F.index>ln?(yn=F,F=null):yn=F.sibling;var Dt=_(S,F,On.value,w);if(Dt===null){F===null&&(F=yn);break}n&&F&&Dt.alternate===null&&e(S,F),v=c(Dt,v,ln),dn===null?P=Dt:dn.sibling=Dt,dn=Dt,F=yn}if(On.done)return t(S,F),mn&&Je(S,ln),P;if(F===null){for(;!On.done;ln++,On=b.next())On=D(S,On.value,w),On!==null&&(v=c(On,v,ln),dn===null?P=On:dn.sibling=On,dn=On);return mn&&Je(S,ln),P}for(F=o(F);!On.done;ln++,On=b.next())On=N(F,S,ln,On.value,w),On!==null&&(n&&On.alternate!==null&&F.delete(On.key===null?ln:On.key),v=c(On,v,ln),dn===null?P=On:dn.sibling=On,dn=On);return n&&F.forEach(function(Zy){return e(S,Zy)}),mn&&Je(S,ln),P}function En(S,v,b,w){if(typeof b=="object"&&b!==null&&b.type===U&&b.key===null&&(b=b.props.children),typeof b=="object"&&b!==null){switch(b.$$typeof){case M:n:{for(var P=b.key;v!==null;){if(v.key===P){if(P=b.type,P===U){if(v.tag===7){t(S,v.sibling),w=a(v,b.props.children),w.return=S,S=w;break n}}else if(v.elementType===P||typeof P=="object"&&P!==null&&P.$$typeof===B&&$t(P)===v.type){t(S,v.sibling),w=a(v,b.props),So(w,b),w.return=S,S=w;break n}t(S,v);break}else e(S,v);v=v.sibling}b.type===U?(w=Vt(b.props.children,S.mode,w,b.key),w.return=S,S=w):(w=_0(b.type,b.key,b.props,null,S.mode,w),So(w,b),w.return=S,S=w)}return x(S);case R:n:{for(P=b.key;v!==null;){if(v.key===P)if(v.tag===4&&v.stateNode.containerInfo===b.containerInfo&&v.stateNode.implementation===b.implementation){t(S,v.sibling),w=a(v,b.children||[]),w.return=S,S=w;break n}else{t(S,v);break}else e(S,v);v=v.sibling}w=mc(b,S.mode,w),w.return=S,S=w}return x(S);case B:return b=$t(b),En(S,v,b,w)}if(Pn(b))return V(S,v,b,w);if(zn(b)){if(P=zn(b),typeof P!="function")throw Error(l(150));return b=P.call(b),nn(S,v,b,w)}if(typeof b.then=="function")return En(S,v,z0(b),w);if(b.$$typeof===tn)return En(S,v,N0(S,b),w);w0(S,b)}return typeof b=="string"&&b!==""||typeof b=="number"||typeof b=="bigint"?(b=""+b,v!==null&&v.tag===6?(t(S,v.sibling),w=a(v,b),w.return=S,S=w):(t(S,v),w=yc(b,S.mode,w),w.return=S,S=w),x(S)):t(S,v)}return function(S,v,b,w){try{vo=0;var P=En(S,v,b,w);return Nr=null,P}catch(F){if(F===Tr||F===M0)throw F;var dn=Oe(29,F,null,S.mode);return dn.lanes=w,dn.return=S,dn}finally{}}}var Pt=Gl(!0),Ql=Gl(!1),dt=!1;function Ec(n){n.updateQueue={baseState:n.memoizedState,firstBaseUpdate:null,lastBaseUpdate:null,shared:{pending:null,lanes:0,hiddenCallbacks:null},callbacks:null}}function Tc(n,e){n=n.updateQueue,e.updateQueue===n&&(e.updateQueue={baseState:n.baseState,firstBaseUpdate:n.firstBaseUpdate,lastBaseUpdate:n.lastBaseUpdate,shared:n.shared,callbacks:null})}function Ot(n){return{lane:n,tag:0,payload:null,callback:null,next:null}}function Xt(n,e,t){var o=n.updateQueue;if(o===null)return null;if(o=o.shared,(Xn&2)!==0){var a=o.pending;return a===null?e.next=e:(e.next=a.next,a.next=e),o.pending=e,e=A0(n),Tl(n,null,t),e}return b0(n,o,e,t),A0(n)}function bo(n,e,t){if(e=e.updateQueue,e!==null&&(e=e.shared,(t&4194048)!==0)){var o=e.lanes;o&=n.pendingLanes,t|=o,e.lanes=t,Ri(n,t)}}function Nc(n,e){var t=n.updateQueue,o=n.alternate;if(o!==null&&(o=o.updateQueue,t===o)){var a=null,c=null;if(t=t.firstBaseUpdate,t!==null){do{var x={lane:t.lane,tag:t.tag,payload:t.payload,callback:null,next:null};c===null?a=c=x:c=c.next=x,t=t.next}while(t!==null);c===null?a=c=e:c=c.next=e}else a=c=e;t={baseState:o.baseState,firstBaseUpdate:a,lastBaseUpdate:c,shared:o.shared,callbacks:o.callbacks},n.updateQueue=t;return}n=t.lastBaseUpdate,n===null?t.firstBaseUpdate=e:n.next=e,t.lastBaseUpdate=e}var jc=!1;function Ao(){if(jc){var n=Er;if(n!==null)throw n}}function _o(n,e,t,o){jc=!1;var a=n.updateQueue;dt=!1;var c=a.firstBaseUpdate,x=a.lastBaseUpdate,p=a.shared.pending;if(p!==null){a.shared.pending=null;var O=p,A=O.next;O.next=null,x===null?c=A:x.next=A,x=O;var z=n.alternate;z!==null&&(z=z.updateQueue,p=z.lastBaseUpdate,p!==x&&(p===null?z.firstBaseUpdate=A:p.next=A,z.lastBaseUpdate=O))}if(c!==null){var D=a.baseState;x=0,z=A=O=null,p=c;do{var _=p.lane&-536870913,N=_!==p.lane;if(N?(pn&_)===_:(o&_)===_){_!==0&&_===_r&&(jc=!0),z!==null&&(z=z.next={lane:0,tag:p.tag,payload:p.payload,callback:null,next:null});n:{var V=n,nn=p;_=e;var En=t;switch(nn.tag){case 1:if(V=nn.payload,typeof V=="function"){D=V.call(En,D,_);break n}D=V;break n;case 3:V.flags=V.flags&-65537|128;case 0:if(V=nn.payload,_=typeof V=="function"?V.call(En,D,_):V,_==null)break n;D=g({},D,_);break n;case 2:dt=!0}}_=p.callback,_!==null&&(n.flags|=64,N&&(n.flags|=8192),N=a.callbacks,N===null?a.callbacks=[_]:N.push(_))}else N={lane:_,tag:p.tag,payload:p.payload,callback:p.callback,next:null},z===null?(A=z=N,O=D):z=z.next=N,x|=_;if(p=p.next,p===null){if(p=a.shared.pending,p===null)break;N=p,p=N.next,N.next=null,a.lastBaseUpdate=N,a.shared.pending=null}}while(!0);z===null&&(O=D),a.baseState=O,a.firstBaseUpdate=A,a.lastBaseUpdate=z,c===null&&(a.shared.lanes=0),At|=x,n.lanes=x,n.memoizedState=D}}function Vl(n,e){if(typeof n!="function")throw Error(l(191,n));n.call(e)}function Zl(n,e){var t=n.callbacks;if(t!==null)for(n.callbacks=null,n=0;n<t.length;n++)Vl(t[n],e)}var jr=h(null),D0=h(0);function Fl(n,e){n=ct,L(D0,n),L(jr,e),ct=n|e.baseLanes}function Mc(){L(D0,ct),L(jr,jr.current)}function Cc(){ct=D0.current,j(jr),j(D0)}var Xe=h(null),Ce=null;function gt(n){var e=n.alternate;L(Rn,Rn.current&1),L(Xe,n),Ce===null&&(e===null||jr.current!==null||e.memoizedState!==null)&&(Ce=n)}function zc(n){L(Rn,Rn.current),L(Xe,n),Ce===null&&(Ce=n)}function Jl(n){n.tag===22?(L(Rn,Rn.current),L(Xe,n),Ce===null&&(Ce=n)):vt()}function vt(){L(Rn,Rn.current),L(Xe,Xe.current)}function ge(n){j(Xe),Ce===n&&(Ce=null),j(Rn)}var Rn=h(0);function R0(n){for(var e=n;e!==null;){if(e.tag===13){var t=e.memoizedState;if(t!==null&&(t=t.dehydrated,t===null||H2(t)||L2(t)))return e}else if(e.tag===19&&(e.memoizedProps.revealOrder==="forwards"||e.memoizedProps.revealOrder==="backwards"||e.memoizedProps.revealOrder==="unstable_legacy-backwards"||e.memoizedProps.revealOrder==="together")){if((e.flags&128)!==0)return e}else if(e.child!==null){e.child.return=e,e=e.child;continue}if(e===n)break;for(;e.sibling===null;){if(e.return===null||e.return===n)return null;e=e.return}e.sibling.return=e.return,e=e.sibling}return null}var Ie=0,cn=null,An=null,Hn=null,B0=!1,Mr=!1,nr=!1,U0=0,Eo=0,Cr=null,Bp=0;function wn(){throw Error(l(321))}function wc(n,e){if(e===null)return!1;for(var t=0;t<e.length&&t<n.length;t++)if(!de(n[t],e[t]))return!1;return!0}function Dc(n,e,t,o,a,c){return Ie=c,cn=e,e.memoizedState=null,e.updateQueue=null,e.lanes=0,C.H=n===null||n.memoizedState===null?Cu:Wc,nr=!1,c=t(o,a),nr=!1,Mr&&(c=$l(e,t,o,a)),Wl(n),c}function Wl(n){C.H=jo;var e=An!==null&&An.next!==null;if(Ie=0,Hn=An=cn=null,B0=!1,Eo=0,Cr=null,e)throw Error(l(300));n===null||Ln||(n=n.dependencies,n!==null&&T0(n)&&(Ln=!0))}function $l(n,e,t,o){cn=n;var a=0;do{if(Mr&&(Cr=null),Eo=0,Mr=!1,25<=a)throw Error(l(301));if(a+=1,Hn=An=null,n.updateQueue!=null){var c=n.updateQueue;c.lastEffect=null,c.events=null,c.stores=null,c.memoCache!=null&&(c.memoCache.index=0)}C.H=zu,c=e(t,o)}while(Mr);return c}function Up(){var n=C.H,e=n.useState()[0];return e=typeof e.then=="function"?To(e):e,n=n.useState()[0],(An!==null?An.memoizedState:null)!==n&&(cn.flags|=1024),e}function Rc(){var n=U0!==0;return U0=0,n}function Bc(n,e,t){e.updateQueue=n.updateQueue,e.flags&=-2053,n.lanes&=~t}function Uc(n){if(B0){for(n=n.memoizedState;n!==null;){var e=n.queue;e!==null&&(e.pending=null),n=n.next}B0=!1}Ie=0,Hn=An=cn=null,Mr=!1,Eo=U0=0,Cr=null}function te(){var n={memoizedState:null,baseState:null,baseQueue:null,queue:null,next:null};return Hn===null?cn.memoizedState=Hn=n:Hn=Hn.next=n,Hn}function Bn(){if(An===null){var n=cn.alternate;n=n!==null?n.memoizedState:null}else n=An.next;var e=Hn===null?cn.memoizedState:Hn.next;if(e!==null)Hn=e,An=n;else{if(n===null)throw cn.alternate===null?Error(l(467)):Error(l(310));An=n,n={memoizedState:An.memoizedState,baseState:An.baseState,baseQueue:An.baseQueue,queue:An.queue,next:null},Hn===null?cn.memoizedState=Hn=n:Hn=Hn.next=n}return Hn}function H0(){return{lastEffect:null,events:null,stores:null,memoCache:null}}function To(n){var e=Eo;return Eo+=1,Cr===null&&(Cr=[]),n=Kl(Cr,n,e),e=cn,(Hn===null?e.memoizedState:Hn.next)===null&&(e=e.alternate,C.H=e===null||e.memoizedState===null?Cu:Wc),n}function L0(n){if(n!==null&&typeof n=="object"){if(typeof n.then=="function")return To(n);if(n.$$typeof===tn)return Jn(n)}throw Error(l(438,String(n)))}function Hc(n){var e=null,t=cn.updateQueue;if(t!==null&&(e=t.memoCache),e==null){var o=cn.alternate;o!==null&&(o=o.updateQueue,o!==null&&(o=o.memoCache,o!=null&&(e={data:o.data.map(function(a){return a.slice()}),index:0})))}if(e==null&&(e={data:[],index:0}),t===null&&(t=H0(),cn.updateQueue=t),t.memoCache=e,t=e.data[e.index],t===void 0)for(t=e.data[e.index]=Array(n),o=0;o<n;o++)t[o]=ye;return e.index++,t}function Pe(n,e){return typeof e=="function"?e(n):e}function K0(n){var e=Bn();return Lc(e,An,n)}function Lc(n,e,t){var o=n.queue;if(o===null)throw Error(l(311));o.lastRenderedReducer=t;var a=n.baseQueue,c=o.pending;if(c!==null){if(a!==null){var x=a.next;a.next=c.next,c.next=x}e.baseQueue=a=c,o.pending=null}if(c=n.baseState,a===null)n.memoizedState=c;else{e=a.next;var p=x=null,O=null,A=e,z=!1;do{var D=A.lane&-536870913;if(D!==A.lane?(pn&D)===D:(Ie&D)===D){var _=A.revertLane;if(_===0)O!==null&&(O=O.next={lane:0,revertLane:0,gesture:null,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null}),D===_r&&(z=!0);else if((Ie&_)===_){A=A.next,_===_r&&(z=!0);continue}else D={lane:0,revertLane:A.revertLane,gesture:null,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null},O===null?(p=O=D,x=c):O=O.next=D,cn.lanes|=_,At|=_;D=A.action,nr&&t(c,D),c=A.hasEagerState?A.eagerState:t(c,D)}else _={lane:D,revertLane:A.revertLane,gesture:A.gesture,action:A.action,hasEagerState:A.hasEagerState,eagerState:A.eagerState,next:null},O===null?(p=O=_,x=c):O=O.next=_,cn.lanes|=D,At|=D;A=A.next}while(A!==null&&A!==e);if(O===null?x=c:O.next=p,!de(c,n.memoizedState)&&(Ln=!0,z&&(t=Er,t!==null)))throw t;n.memoizedState=c,n.baseState=x,n.baseQueue=O,o.lastRenderedState=c}return a===null&&(o.lanes=0),[n.memoizedState,o.dispatch]}function Kc(n){var e=Bn(),t=e.queue;if(t===null)throw Error(l(311));t.lastRenderedReducer=n;var o=t.dispatch,a=t.pending,c=e.memoizedState;if(a!==null){t.pending=null;var x=a=a.next;do c=n(c,x.action),x=x.next;while(x!==a);de(c,e.memoizedState)||(Ln=!0),e.memoizedState=c,e.baseQueue===null&&(e.baseState=c),t.lastRenderedState=c}return[c,o]}function Il(n,e,t){var o=cn,a=Bn(),c=mn;if(c){if(t===void 0)throw Error(l(407));t=t()}else t=e();var x=!de((An||a).memoizedState,t);if(x&&(a.memoizedState=t,Ln=!0),a=a.queue,Gc(eu.bind(null,o,a,n),[n]),a.getSnapshot!==e||x||Hn!==null&&Hn.memoizedState.tag&1){if(o.flags|=2048,zr(9,{destroy:void 0},nu.bind(null,o,a,t,e),null),Nn===null)throw Error(l(349));c||(Ie&127)!==0||Pl(o,e,t)}return t}function Pl(n,e,t){n.flags|=16384,n={getSnapshot:e,value:t},e=cn.updateQueue,e===null?(e=H0(),cn.updateQueue=e,e.stores=[n]):(t=e.stores,t===null?e.stores=[n]:t.push(n))}function nu(n,e,t,o){e.value=t,e.getSnapshot=o,tu(e)&&ru(n)}function eu(n,e,t){return t(function(){tu(e)&&ru(n)})}function tu(n){var e=n.getSnapshot;n=n.value;try{var t=e();return!de(n,t)}catch{return!0}}function ru(n){var e=Qt(n,2);e!==null&&fe(e,n,2)}function Yc(n){var e=te();if(typeof n=="function"){var t=n;if(n=t(),nr){st(!0);try{t()}finally{st(!1)}}}return e.memoizedState=e.baseState=n,e.queue={pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:n},e}function ou(n,e,t,o){return n.baseState=t,Lc(n,An,typeof o=="function"?o:Pe)}function Hp(n,e,t,o,a){if(G0(n))throw Error(l(485));if(n=e.action,n!==null){var c={payload:a,action:n,next:null,isTransition:!0,status:"pending",value:null,reason:null,listeners:[],then:function(x){c.listeners.push(x)}};C.T!==null?t(!0):c.isTransition=!1,o(c),t=e.pending,t===null?(c.next=e.pending=c,au(e,c)):(c.next=t.next,e.pending=t.next=c)}}function au(n,e){var t=e.action,o=e.payload,a=n.state;if(e.isTransition){var c=C.T,x={};C.T=x;try{var p=t(a,o),O=C.S;O!==null&&O(x,p),cu(n,e,p)}catch(A){kc(n,e,A)}finally{c!==null&&x.types!==null&&(c.types=x.types),C.T=c}}else try{c=t(a,o),cu(n,e,c)}catch(A){kc(n,e,A)}}function cu(n,e,t){t!==null&&typeof t=="object"&&typeof t.then=="function"?t.then(function(o){iu(n,e,o)},function(o){return kc(n,e,o)}):iu(n,e,t)}function iu(n,e,t){e.status="fulfilled",e.value=t,lu(e),n.state=t,e=n.pending,e!==null&&(t=e.next,t===e?n.pending=null:(t=t.next,e.next=t,au(n,t)))}function kc(n,e,t){var o=n.pending;if(n.pending=null,o!==null){o=o.next;do e.status="rejected",e.reason=t,lu(e),e=e.next;while(e!==o)}n.action=null}function lu(n){n=n.listeners;for(var e=0;e<n.length;e++)(0,n[e])()}function uu(n,e){return e}function xu(n,e){if(mn){var t=Nn.formState;if(t!==null){n:{var o=cn;if(mn){if(jn){e:{for(var a=jn,c=Me;a.nodeType!==8;){if(!c){a=null;break e}if(a=ze(a.nextSibling),a===null){a=null;break e}}c=a.data,a=c==="F!"||c==="F"?a:null}if(a){jn=ze(a.nextSibling),o=a.data==="F!";break n}}ht(o)}o=!1}o&&(e=t[0])}}return t=te(),t.memoizedState=t.baseState=e,o={pending:null,lanes:0,dispatch:null,lastRenderedReducer:uu,lastRenderedState:e},t.queue=o,t=Nu.bind(null,cn,o),o.dispatch=t,o=Yc(!1),c=Jc.bind(null,cn,!1,o.queue),o=te(),a={state:e,dispatch:null,action:n,pending:null},o.queue=a,t=Hp.bind(null,cn,a,c,t),a.dispatch=t,o.memoizedState=n,[e,t,!1]}function su(n){var e=Bn();return fu(e,An,n)}function fu(n,e,t){if(e=Lc(n,e,uu)[0],n=K0(Pe)[0],typeof e=="object"&&e!==null&&typeof e.then=="function")try{var o=To(e)}catch(x){throw x===Tr?M0:x}else o=e;e=Bn();var a=e.queue,c=a.dispatch;return t!==e.memoizedState&&(cn.flags|=2048,zr(9,{destroy:void 0},Lp.bind(null,a,t),null)),[o,c,n]}function Lp(n,e){n.action=e}function pu(n){var e=Bn(),t=An;if(t!==null)return fu(e,t,n);Bn(),e=e.memoizedState,t=Bn();var o=t.queue.dispatch;return t.memoizedState=n,[e,o,!1]}function zr(n,e,t,o){return n={tag:n,create:t,deps:o,inst:e,next:null},e=cn.updateQueue,e===null&&(e=H0(),cn.updateQueue=e),t=e.lastEffect,t===null?e.lastEffect=n.next=n:(o=t.next,t.next=n,n.next=o,e.lastEffect=n),n}function yu(){return Bn().memoizedState}function Y0(n,e,t,o){var a=te();cn.flags|=n,a.memoizedState=zr(1|e,{destroy:void 0},t,o===void 0?null:o)}function k0(n,e,t,o){var a=Bn();o=o===void 0?null:o;var c=a.memoizedState.inst;An!==null&&o!==null&&wc(o,An.memoizedState.deps)?a.memoizedState=zr(e,c,t,o):(cn.flags|=n,a.memoizedState=zr(1|e,c,t,o))}function mu(n,e){Y0(8390656,8,n,e)}function Gc(n,e){k0(2048,8,n,e)}function Kp(n){cn.flags|=4;var e=cn.updateQueue;if(e===null)e=H0(),cn.updateQueue=e,e.events=[n];else{var t=e.events;t===null?e.events=[n]:t.push(n)}}function hu(n){var e=Bn().memoizedState;return Kp({ref:e,nextImpl:n}),function(){if((Xn&2)!==0)throw Error(l(440));return e.impl.apply(void 0,arguments)}}function qu(n,e){return k0(4,2,n,e)}function du(n,e){return k0(4,4,n,e)}function Ou(n,e){if(typeof e=="function"){n=n();var t=e(n);return function(){typeof t=="function"?t():e(null)}}if(e!=null)return n=n(),e.current=n,function(){e.current=null}}function Xu(n,e,t){t=t!=null?t.concat([n]):null,k0(4,4,Ou.bind(null,e,n),t)}function Qc(){}function gu(n,e){var t=Bn();e=e===void 0?null:e;var o=t.memoizedState;return e!==null&&wc(e,o[1])?o[0]:(t.memoizedState=[n,e],n)}function vu(n,e){var t=Bn();e=e===void 0?null:e;var o=t.memoizedState;if(e!==null&&wc(e,o[1]))return o[0];if(o=n(),nr){st(!0);try{n()}finally{st(!1)}}return t.memoizedState=[o,e],o}function Vc(n,e,t){return t===void 0||(Ie&1073741824)!==0&&(pn&261930)===0?n.memoizedState=e:(n.memoizedState=t,n=Sx(),cn.lanes|=n,At|=n,t)}function Su(n,e,t,o){return de(t,e)?t:jr.current!==null?(n=Vc(n,t,o),de(n,e)||(Ln=!0),n):(Ie&42)===0||(Ie&1073741824)!==0&&(pn&261930)===0?(Ln=!0,n.memoizedState=t):(n=Sx(),cn.lanes|=n,At|=n,e)}function bu(n,e,t,o,a){var c=H.p;H.p=c!==0&&8>c?c:8;var x=C.T,p={};C.T=p,Jc(n,!1,e,t);try{var O=a(),A=C.S;if(A!==null&&A(p,O),O!==null&&typeof O=="object"&&typeof O.then=="function"){var z=Rp(O,o);No(n,e,z,be(n))}else No(n,e,o,be(n))}catch(D){No(n,e,{then:function(){},status:"rejected",reason:D},be())}finally{H.p=c,x!==null&&p.types!==null&&(x.types=p.types),C.T=x}}function Yp(){}function Zc(n,e,t,o){if(n.tag!==5)throw Error(l(476));var a=Au(n).queue;bu(n,a,e,Z,t===null?Yp:function(){return _u(n),t(o)})}function Au(n){var e=n.memoizedState;if(e!==null)return e;e={memoizedState:Z,baseState:Z,baseQueue:null,queue:{pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:Z},next:null};var t={};return e.next={memoizedState:t,baseState:t,baseQueue:null,queue:{pending:null,lanes:0,dispatch:null,lastRenderedReducer:Pe,lastRenderedState:t},next:null},n.memoizedState=e,n=n.alternate,n!==null&&(n.memoizedState=e),e}function _u(n){var e=Au(n);e.next===null&&(e=n.alternate.memoizedState),No(n,e.next.queue,{},be())}function Fc(){return Jn(Vo)}function Eu(){return Bn().memoizedState}function Tu(){return Bn().memoizedState}function kp(n){for(var e=n.return;e!==null;){switch(e.tag){case 24:case 3:var t=be();n=Ot(t);var o=Xt(e,n,t);o!==null&&(fe(o,e,t),bo(o,e,t)),e={cache:Sc()},n.payload=e;return}e=e.return}}function Gp(n,e,t){var o=be();t={lane:o,revertLane:0,gesture:null,action:t,hasEagerState:!1,eagerState:null,next:null},G0(n)?ju(e,t):(t=fc(n,e,t,o),t!==null&&(fe(t,n,o),Mu(t,e,o)))}function Nu(n,e,t){var o=be();No(n,e,t,o)}function No(n,e,t,o){var a={lane:o,revertLane:0,gesture:null,action:t,hasEagerState:!1,eagerState:null,next:null};if(G0(n))ju(e,a);else{var c=n.alternate;if(n.lanes===0&&(c===null||c.lanes===0)&&(c=e.lastRenderedReducer,c!==null))try{var x=e.lastRenderedState,p=c(x,t);if(a.hasEagerState=!0,a.eagerState=p,de(p,x))return b0(n,e,a,0),Nn===null&&S0(),!1}catch{}finally{}if(t=fc(n,e,a,o),t!==null)return fe(t,n,o),Mu(t,e,o),!0}return!1}function Jc(n,e,t,o){if(o={lane:2,revertLane:E2(),gesture:null,action:o,hasEagerState:!1,eagerState:null,next:null},G0(n)){if(e)throw Error(l(479))}else e=fc(n,t,o,2),e!==null&&fe(e,n,2)}function G0(n){var e=n.alternate;return n===cn||e!==null&&e===cn}function ju(n,e){Mr=B0=!0;var t=n.pending;t===null?e.next=e:(e.next=t.next,t.next=e),n.pending=e}function Mu(n,e,t){if((t&4194048)!==0){var o=e.lanes;o&=n.pendingLanes,t|=o,e.lanes=t,Ri(n,t)}}var jo={readContext:Jn,use:L0,useCallback:wn,useContext:wn,useEffect:wn,useImperativeHandle:wn,useLayoutEffect:wn,useInsertionEffect:wn,useMemo:wn,useReducer:wn,useRef:wn,useState:wn,useDebugValue:wn,useDeferredValue:wn,useTransition:wn,useSyncExternalStore:wn,useId:wn,useHostTransitionStatus:wn,useFormState:wn,useActionState:wn,useOptimistic:wn,useMemoCache:wn,useCacheRefresh:wn};jo.useEffectEvent=wn;var Cu={readContext:Jn,use:L0,useCallback:function(n,e){return te().memoizedState=[n,e===void 0?null:e],n},useContext:Jn,useEffect:mu,useImperativeHandle:function(n,e,t){t=t!=null?t.concat([n]):null,Y0(4194308,4,Ou.bind(null,e,n),t)},useLayoutEffect:function(n,e){return Y0(4194308,4,n,e)},useInsertionEffect:function(n,e){Y0(4,2,n,e)},useMemo:function(n,e){var t=te();e=e===void 0?null:e;var o=n();if(nr){st(!0);try{n()}finally{st(!1)}}return t.memoizedState=[o,e],o},useReducer:function(n,e,t){var o=te();if(t!==void 0){var a=t(e);if(nr){st(!0);try{t(e)}finally{st(!1)}}}else a=e;return o.memoizedState=o.baseState=a,n={pending:null,lanes:0,dispatch:null,lastRenderedReducer:n,lastRenderedState:a},o.queue=n,n=n.dispatch=Gp.bind(null,cn,n),[o.memoizedState,n]},useRef:function(n){var e=te();return n={current:n},e.memoizedState=n},useState:function(n){n=Yc(n);var e=n.queue,t=Nu.bind(null,cn,e);return e.dispatch=t,[n.memoizedState,t]},useDebugValue:Qc,useDeferredValue:function(n,e){var t=te();return Vc(t,n,e)},useTransition:function(){var n=Yc(!1);return n=bu.bind(null,cn,n.queue,!0,!1),te().memoizedState=n,[!1,n]},useSyncExternalStore:function(n,e,t){var o=cn,a=te();if(mn){if(t===void 0)throw Error(l(407));t=t()}else{if(t=e(),Nn===null)throw Error(l(349));(pn&127)!==0||Pl(o,e,t)}a.memoizedState=t;var c={value:t,getSnapshot:e};return a.queue=c,mu(eu.bind(null,o,c,n),[n]),o.flags|=2048,zr(9,{destroy:void 0},nu.bind(null,o,c,t,e),null),t},useId:function(){var n=te(),e=Nn.identifierPrefix;if(mn){var t=Ke,o=Le;t=(o&~(1<<32-qe(o)-1)).toString(32)+t,e="_"+e+"R_"+t,t=U0++,0<t&&(e+="H"+t.toString(32)),e+="_"}else t=Bp++,e="_"+e+"r_"+t.toString(32)+"_";return n.memoizedState=e},useHostTransitionStatus:Fc,useFormState:xu,useActionState:xu,useOptimistic:function(n){var e=te();e.memoizedState=e.baseState=n;var t={pending:null,lanes:0,dispatch:null,lastRenderedReducer:null,lastRenderedState:null};return e.queue=t,e=Jc.bind(null,cn,!0,t),t.dispatch=e,[n,e]},useMemoCache:Hc,useCacheRefresh:function(){return te().memoizedState=kp.bind(null,cn)},useEffectEvent:function(n){var e=te(),t={impl:n};return e.memoizedState=t,function(){if((Xn&2)!==0)throw Error(l(440));return t.impl.apply(void 0,arguments)}}},Wc={readContext:Jn,use:L0,useCallback:gu,useContext:Jn,useEffect:Gc,useImperativeHandle:Xu,useInsertionEffect:qu,useLayoutEffect:du,useMemo:vu,useReducer:K0,useRef:yu,useState:function(){return K0(Pe)},useDebugValue:Qc,useDeferredValue:function(n,e){var t=Bn();return Su(t,An.memoizedState,n,e)},useTransition:function(){var n=K0(Pe)[0],e=Bn().memoizedState;return[typeof n=="boolean"?n:To(n),e]},useSyncExternalStore:Il,useId:Eu,useHostTransitionStatus:Fc,useFormState:su,useActionState:su,useOptimistic:function(n,e){var t=Bn();return ou(t,An,n,e)},useMemoCache:Hc,useCacheRefresh:Tu};Wc.useEffectEvent=hu;var zu={readContext:Jn,use:L0,useCallback:gu,useContext:Jn,useEffect:Gc,useImperativeHandle:Xu,useInsertionEffect:qu,useLayoutEffect:du,useMemo:vu,useReducer:Kc,useRef:yu,useState:function(){return Kc(Pe)},useDebugValue:Qc,useDeferredValue:function(n,e){var t=Bn();return An===null?Vc(t,n,e):Su(t,An.memoizedState,n,e)},useTransition:function(){var n=Kc(Pe)[0],e=Bn().memoizedState;return[typeof n=="boolean"?n:To(n),e]},useSyncExternalStore:Il,useId:Eu,useHostTransitionStatus:Fc,useFormState:pu,useActionState:pu,useOptimistic:function(n,e){var t=Bn();return An!==null?ou(t,An,n,e):(t.baseState=n,[n,t.queue.dispatch])},useMemoCache:Hc,useCacheRefresh:Tu};zu.useEffectEvent=hu;function $c(n,e,t,o){e=n.memoizedState,t=t(o,e),t=t==null?e:g({},e,t),n.memoizedState=t,n.lanes===0&&(n.updateQueue.baseState=t)}var Ic={enqueueSetState:function(n,e,t){n=n._reactInternals;var o=be(),a=Ot(o);a.payload=e,t!=null&&(a.callback=t),e=Xt(n,a,o),e!==null&&(fe(e,n,o),bo(e,n,o))},enqueueReplaceState:function(n,e,t){n=n._reactInternals;var o=be(),a=Ot(o);a.tag=1,a.payload=e,t!=null&&(a.callback=t),e=Xt(n,a,o),e!==null&&(fe(e,n,o),bo(e,n,o))},enqueueForceUpdate:function(n,e){n=n._reactInternals;var t=be(),o=Ot(t);o.tag=2,e!=null&&(o.callback=e),e=Xt(n,o,t),e!==null&&(fe(e,n,t),bo(e,n,t))}};function wu(n,e,t,o,a,c,x){return n=n.stateNode,typeof n.shouldComponentUpdate=="function"?n.shouldComponentUpdate(o,c,x):e.prototype&&e.prototype.isPureReactComponent?!mo(t,o)||!mo(a,c):!0}function Du(n,e,t,o){n=e.state,typeof e.componentWillReceiveProps=="function"&&e.componentWillReceiveProps(t,o),typeof e.UNSAFE_componentWillReceiveProps=="function"&&e.UNSAFE_componentWillReceiveProps(t,o),e.state!==n&&Ic.enqueueReplaceState(e,e.state,null)}function er(n,e){var t=e;if("ref"in e){t={};for(var o in e)o!=="ref"&&(t[o]=e[o])}if(n=n.defaultProps){t===e&&(t=g({},t));for(var a in n)t[a]===void 0&&(t[a]=n[a])}return t}function Ru(n){v0(n)}function Bu(n){console.error(n)}function Uu(n){v0(n)}function Q0(n,e){try{var t=n.onUncaughtError;t(e.value,{componentStack:e.stack})}catch(o){setTimeout(function(){throw o})}}function Hu(n,e,t){try{var o=n.onCaughtError;o(t.value,{componentStack:t.stack,errorBoundary:e.tag===1?e.stateNode:null})}catch(a){setTimeout(function(){throw a})}}function Pc(n,e,t){return t=Ot(t),t.tag=3,t.payload={element:null},t.callback=function(){Q0(n,e)},t}function Lu(n){return n=Ot(n),n.tag=3,n}function Ku(n,e,t,o){var a=t.type.getDerivedStateFromError;if(typeof a=="function"){var c=o.value;n.payload=function(){return a(c)},n.callback=function(){Hu(e,t,o)}}var x=t.stateNode;x!==null&&typeof x.componentDidCatch=="function"&&(n.callback=function(){Hu(e,t,o),typeof a!="function"&&(_t===null?_t=new Set([this]):_t.add(this));var p=o.stack;this.componentDidCatch(o.value,{componentStack:p!==null?p:""})})}function Qp(n,e,t,o,a){if(t.flags|=32768,o!==null&&typeof o=="object"&&typeof o.then=="function"){if(e=t.alternate,e!==null&&Ar(e,t,a,!0),t=Xe.current,t!==null){switch(t.tag){case 31:case 13:return Ce===null?ra():t.alternate===null&&Dn===0&&(Dn=3),t.flags&=-257,t.flags|=65536,t.lanes=a,o===C0?t.flags|=16384:(e=t.updateQueue,e===null?t.updateQueue=new Set([o]):e.add(o),b2(n,o,a)),!1;case 22:return t.flags|=65536,o===C0?t.flags|=16384:(e=t.updateQueue,e===null?(e={transitions:null,markerInstances:null,retryQueue:new Set([o])},t.updateQueue=e):(t=e.retryQueue,t===null?e.retryQueue=new Set([o]):t.add(o)),b2(n,o,a)),!1}throw Error(l(435,t.tag))}return b2(n,o,a),ra(),!1}if(mn)return e=Xe.current,e!==null?((e.flags&65536)===0&&(e.flags|=256),e.flags|=65536,e.lanes=a,o!==dc&&(n=Error(l(422),{cause:o}),Oo(Te(n,t)))):(o!==dc&&(e=Error(l(423),{cause:o}),Oo(Te(e,t))),n=n.current.alternate,n.flags|=65536,a&=-a,n.lanes|=a,o=Te(o,t),a=Pc(n.stateNode,o,a),Nc(n,a),Dn!==4&&(Dn=2)),!1;var c=Error(l(520),{cause:o});if(c=Te(c,t),Uo===null?Uo=[c]:Uo.push(c),Dn!==4&&(Dn=2),e===null)return!0;o=Te(o,t),t=e;do{switch(t.tag){case 3:return t.flags|=65536,n=a&-a,t.lanes|=n,n=Pc(t.stateNode,o,n),Nc(t,n),!1;case 1:if(e=t.type,c=t.stateNode,(t.flags&128)===0&&(typeof e.getDerivedStateFromError=="function"||c!==null&&typeof c.componentDidCatch=="function"&&(_t===null||!_t.has(c))))return t.flags|=65536,a&=-a,t.lanes|=a,a=Lu(a),Ku(a,n,t,o),Nc(t,a),!1}t=t.return}while(t!==null);return!1}var n2=Error(l(461)),Ln=!1;function Wn(n,e,t,o){e.child=n===null?Ql(e,null,t,o):Pt(e,n.child,t,o)}function Yu(n,e,t,o,a){t=t.render;var c=e.ref;if("ref"in o){var x={};for(var p in o)p!=="ref"&&(x[p]=o[p])}else x=o;return Jt(e),o=Dc(n,e,t,x,c,a),p=Rc(),n!==null&&!Ln?(Bc(n,e,a),nt(n,e,a)):(mn&&p&&hc(e),e.flags|=1,Wn(n,e,o,a),e.child)}function ku(n,e,t,o,a){if(n===null){var c=t.type;return typeof c=="function"&&!pc(c)&&c.defaultProps===void 0&&t.compare===null?(e.tag=15,e.type=c,Gu(n,e,c,o,a)):(n=_0(t.type,null,o,e,e.mode,a),n.ref=e.ref,n.return=e,e.child=n)}if(c=n.child,!l2(n,a)){var x=c.memoizedProps;if(t=t.compare,t=t!==null?t:mo,t(x,o)&&n.ref===e.ref)return nt(n,e,a)}return e.flags|=1,n=Fe(c,o),n.ref=e.ref,n.return=e,e.child=n}function Gu(n,e,t,o,a){if(n!==null){var c=n.memoizedProps;if(mo(c,o)&&n.ref===e.ref)if(Ln=!1,e.pendingProps=o=c,l2(n,a))(n.flags&131072)!==0&&(Ln=!0);else return e.lanes=n.lanes,nt(n,e,a)}return e2(n,e,t,o,a)}function Qu(n,e,t,o){var a=o.children,c=n!==null?n.memoizedState:null;if(n===null&&e.stateNode===null&&(e.stateNode={_visibility:1,_pendingMarkers:null,_retryCache:null,_transitions:null}),o.mode==="hidden"){if((e.flags&128)!==0){if(c=c!==null?c.baseLanes|t:t,n!==null){for(o=e.child=n.child,a=0;o!==null;)a=a|o.lanes|o.childLanes,o=o.sibling;o=a&~c}else o=0,e.child=null;return Vu(n,e,c,t,o)}if((t&536870912)!==0)e.memoizedState={baseLanes:0,cachePool:null},n!==null&&j0(e,c!==null?c.cachePool:null),c!==null?Fl(e,c):Mc(),Jl(e);else return o=e.lanes=536870912,Vu(n,e,c!==null?c.baseLanes|t:t,t,o)}else c!==null?(j0(e,c.cachePool),Fl(e,c),vt(),e.memoizedState=null):(n!==null&&j0(e,null),Mc(),vt());return Wn(n,e,a,t),e.child}function Mo(n,e){return n!==null&&n.tag===22||e.stateNode!==null||(e.stateNode={_visibility:1,_pendingMarkers:null,_retryCache:null,_transitions:null}),e.sibling}function Vu(n,e,t,o,a){var c=Ac();return c=c===null?null:{parent:Un._currentValue,pool:c},e.memoizedState={baseLanes:t,cachePool:c},n!==null&&j0(e,null),Mc(),Jl(e),n!==null&&Ar(n,e,o,!0),e.childLanes=a,null}function V0(n,e){return e=F0({mode:e.mode,children:e.children},n.mode),e.ref=n.ref,n.child=e,e.return=n,e}function Zu(n,e,t){return Pt(e,n.child,null,t),n=V0(e,e.pendingProps),n.flags|=2,ge(e),e.memoizedState=null,n}function Vp(n,e,t){var o=e.pendingProps,a=(e.flags&128)!==0;if(e.flags&=-129,n===null){if(mn){if(o.mode==="hidden")return n=V0(e,o),e.lanes=536870912,Mo(null,n);if(zc(e),(n=jn)?(n=as(n,Me),n=n!==null&&n.data==="&"?n:null,n!==null&&(e.memoizedState={dehydrated:n,treeContext:yt!==null?{id:Le,overflow:Ke}:null,retryLane:536870912,hydrationErrors:null},t=jl(n),t.return=e,e.child=t,Fn=e,jn=null)):n=null,n===null)throw ht(e);return e.lanes=536870912,null}return V0(e,o)}var c=n.memoizedState;if(c!==null){var x=c.dehydrated;if(zc(e),a)if(e.flags&256)e.flags&=-257,e=Zu(n,e,t);else if(e.memoizedState!==null)e.child=n.child,e.flags|=128,e=null;else throw Error(l(558));else if(Ln||Ar(n,e,t,!1),a=(t&n.childLanes)!==0,Ln||a){if(o=Nn,o!==null&&(x=Bi(o,t),x!==0&&x!==c.retryLane))throw c.retryLane=x,Qt(n,x),fe(o,n,x),n2;ra(),e=Zu(n,e,t)}else n=c.treeContext,jn=ze(x.nextSibling),Fn=e,mn=!0,mt=null,Me=!1,n!==null&&zl(e,n),e=V0(e,o),e.flags|=4096;return e}return n=Fe(n.child,{mode:o.mode,children:o.children}),n.ref=e.ref,e.child=n,n.return=e,n}function Z0(n,e){var t=e.ref;if(t===null)n!==null&&n.ref!==null&&(e.flags|=4194816);else{if(typeof t!="function"&&typeof t!="object")throw Error(l(284));(n===null||n.ref!==t)&&(e.flags|=4194816)}}function e2(n,e,t,o,a){return Jt(e),t=Dc(n,e,t,o,void 0,a),o=Rc(),n!==null&&!Ln?(Bc(n,e,a),nt(n,e,a)):(mn&&o&&hc(e),e.flags|=1,Wn(n,e,t,a),e.child)}function Fu(n,e,t,o,a,c){return Jt(e),e.updateQueue=null,t=$l(e,o,t,a),Wl(n),o=Rc(),n!==null&&!Ln?(Bc(n,e,c),nt(n,e,c)):(mn&&o&&hc(e),e.flags|=1,Wn(n,e,t,c),e.child)}function Ju(n,e,t,o,a){if(Jt(e),e.stateNode===null){var c=gr,x=t.contextType;typeof x=="object"&&x!==null&&(c=Jn(x)),c=new t(o,c),e.memoizedState=c.state!==null&&c.state!==void 0?c.state:null,c.updater=Ic,e.stateNode=c,c._reactInternals=e,c=e.stateNode,c.props=o,c.state=e.memoizedState,c.refs={},Ec(e),x=t.contextType,c.context=typeof x=="object"&&x!==null?Jn(x):gr,c.state=e.memoizedState,x=t.getDerivedStateFromProps,typeof x=="function"&&($c(e,t,x,o),c.state=e.memoizedState),typeof t.getDerivedStateFromProps=="function"||typeof c.getSnapshotBeforeUpdate=="function"||typeof c.UNSAFE_componentWillMount!="function"&&typeof c.componentWillMount!="function"||(x=c.state,typeof c.componentWillMount=="function"&&c.componentWillMount(),typeof c.UNSAFE_componentWillMount=="function"&&c.UNSAFE_componentWillMount(),x!==c.state&&Ic.enqueueReplaceState(c,c.state,null),_o(e,o,c,a),Ao(),c.state=e.memoizedState),typeof c.componentDidMount=="function"&&(e.flags|=4194308),o=!0}else if(n===null){c=e.stateNode;var p=e.memoizedProps,O=er(t,p);c.props=O;var A=c.context,z=t.contextType;x=gr,typeof z=="object"&&z!==null&&(x=Jn(z));var D=t.getDerivedStateFromProps;z=typeof D=="function"||typeof c.getSnapshotBeforeUpdate=="function",p=e.pendingProps!==p,z||typeof c.UNSAFE_componentWillReceiveProps!="function"&&typeof c.componentWillReceiveProps!="function"||(p||A!==x)&&Du(e,c,o,x),dt=!1;var _=e.memoizedState;c.state=_,_o(e,o,c,a),Ao(),A=e.memoizedState,p||_!==A||dt?(typeof D=="function"&&($c(e,t,D,o),A=e.memoizedState),(O=dt||wu(e,t,O,o,_,A,x))?(z||typeof c.UNSAFE_componentWillMount!="function"&&typeof c.componentWillMount!="function"||(typeof c.componentWillMount=="function"&&c.componentWillMount(),typeof c.UNSAFE_componentWillMount=="function"&&c.UNSAFE_componentWillMount()),typeof c.componentDidMount=="function"&&(e.flags|=4194308)):(typeof c.componentDidMount=="function"&&(e.flags|=4194308),e.memoizedProps=o,e.memoizedState=A),c.props=o,c.state=A,c.context=x,o=O):(typeof c.componentDidMount=="function"&&(e.flags|=4194308),o=!1)}else{c=e.stateNode,Tc(n,e),x=e.memoizedProps,z=er(t,x),c.props=z,D=e.pendingProps,_=c.context,A=t.contextType,O=gr,typeof A=="object"&&A!==null&&(O=Jn(A)),p=t.getDerivedStateFromProps,(A=typeof p=="function"||typeof c.getSnapshotBeforeUpdate=="function")||typeof c.UNSAFE_componentWillReceiveProps!="function"&&typeof c.componentWillReceiveProps!="function"||(x!==D||_!==O)&&Du(e,c,o,O),dt=!1,_=e.memoizedState,c.state=_,_o(e,o,c,a),Ao();var N=e.memoizedState;x!==D||_!==N||dt||n!==null&&n.dependencies!==null&&T0(n.dependencies)?(typeof p=="function"&&($c(e,t,p,o),N=e.memoizedState),(z=dt||wu(e,t,z,o,_,N,O)||n!==null&&n.dependencies!==null&&T0(n.dependencies))?(A||typeof c.UNSAFE_componentWillUpdate!="function"&&typeof c.componentWillUpdate!="function"||(typeof c.componentWillUpdate=="function"&&c.componentWillUpdate(o,N,O),typeof c.UNSAFE_componentWillUpdate=="function"&&c.UNSAFE_componentWillUpdate(o,N,O)),typeof c.componentDidUpdate=="function"&&(e.flags|=4),typeof c.getSnapshotBeforeUpdate=="function"&&(e.flags|=1024)):(typeof c.componentDidUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=4),typeof c.getSnapshotBeforeUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=1024),e.memoizedProps=o,e.memoizedState=N),c.props=o,c.state=N,c.context=O,o=z):(typeof c.componentDidUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=4),typeof c.getSnapshotBeforeUpdate!="function"||x===n.memoizedProps&&_===n.memoizedState||(e.flags|=1024),o=!1)}return c=o,Z0(n,e),o=(e.flags&128)!==0,c||o?(c=e.stateNode,t=o&&typeof t.getDerivedStateFromError!="function"?null:c.render(),e.flags|=1,n!==null&&o?(e.child=Pt(e,n.child,null,a),e.child=Pt(e,null,t,a)):Wn(n,e,t,a),e.memoizedState=c.state,n=e.child):n=nt(n,e,a),n}function Wu(n,e,t,o){return Zt(),e.flags|=256,Wn(n,e,t,o),e.child}var t2={dehydrated:null,treeContext:null,retryLane:0,hydrationErrors:null};function r2(n){return{baseLanes:n,cachePool:Hl()}}function o2(n,e,t){return n=n!==null?n.childLanes&~t:0,e&&(n|=Se),n}function $u(n,e,t){var o=e.pendingProps,a=!1,c=(e.flags&128)!==0,x;if((x=c)||(x=n!==null&&n.memoizedState===null?!1:(Rn.current&2)!==0),x&&(a=!0,e.flags&=-129),x=(e.flags&32)!==0,e.flags&=-33,n===null){if(mn){if(a?gt(e):vt(),(n=jn)?(n=as(n,Me),n=n!==null&&n.data!=="&"?n:null,n!==null&&(e.memoizedState={dehydrated:n,treeContext:yt!==null?{id:Le,overflow:Ke}:null,retryLane:536870912,hydrationErrors:null},t=jl(n),t.return=e,e.child=t,Fn=e,jn=null)):n=null,n===null)throw ht(e);return L2(n)?e.lanes=32:e.lanes=536870912,null}var p=o.children;return o=o.fallback,a?(vt(),a=e.mode,p=F0({mode:"hidden",children:p},a),o=Vt(o,a,t,null),p.return=e,o.return=e,p.sibling=o,e.child=p,o=e.child,o.memoizedState=r2(t),o.childLanes=o2(n,x,t),e.memoizedState=t2,Mo(null,o)):(gt(e),a2(e,p))}var O=n.memoizedState;if(O!==null&&(p=O.dehydrated,p!==null)){if(c)e.flags&256?(gt(e),e.flags&=-257,e=c2(n,e,t)):e.memoizedState!==null?(vt(),e.child=n.child,e.flags|=128,e=null):(vt(),p=o.fallback,a=e.mode,o=F0({mode:"visible",children:o.children},a),p=Vt(p,a,t,null),p.flags|=2,o.return=e,p.return=e,o.sibling=p,e.child=o,Pt(e,n.child,null,t),o=e.child,o.memoizedState=r2(t),o.childLanes=o2(n,x,t),e.memoizedState=t2,e=Mo(null,o));else if(gt(e),L2(p)){if(x=p.nextSibling&&p.nextSibling.dataset,x)var A=x.dgst;x=A,o=Error(l(419)),o.stack="",o.digest=x,Oo({value:o,source:null,stack:null}),e=c2(n,e,t)}else if(Ln||Ar(n,e,t,!1),x=(t&n.childLanes)!==0,Ln||x){if(x=Nn,x!==null&&(o=Bi(x,t),o!==0&&o!==O.retryLane))throw O.retryLane=o,Qt(n,o),fe(x,n,o),n2;H2(p)||ra(),e=c2(n,e,t)}else H2(p)?(e.flags|=192,e.child=n.child,e=null):(n=O.treeContext,jn=ze(p.nextSibling),Fn=e,mn=!0,mt=null,Me=!1,n!==null&&zl(e,n),e=a2(e,o.children),e.flags|=4096);return e}return a?(vt(),p=o.fallback,a=e.mode,O=n.child,A=O.sibling,o=Fe(O,{mode:"hidden",children:o.children}),o.subtreeFlags=O.subtreeFlags&65011712,A!==null?p=Fe(A,p):(p=Vt(p,a,t,null),p.flags|=2),p.return=e,o.return=e,o.sibling=p,e.child=o,Mo(null,o),o=e.child,p=n.child.memoizedState,p===null?p=r2(t):(a=p.cachePool,a!==null?(O=Un._currentValue,a=a.parent!==O?{parent:O,pool:O}:a):a=Hl(),p={baseLanes:p.baseLanes|t,cachePool:a}),o.memoizedState=p,o.childLanes=o2(n,x,t),e.memoizedState=t2,Mo(n.child,o)):(gt(e),t=n.child,n=t.sibling,t=Fe(t,{mode:"visible",children:o.children}),t.return=e,t.sibling=null,n!==null&&(x=e.deletions,x===null?(e.deletions=[n],e.flags|=16):x.push(n)),e.child=t,e.memoizedState=null,t)}function a2(n,e){return e=F0({mode:"visible",children:e},n.mode),e.return=n,n.child=e}function F0(n,e){return n=Oe(22,n,null,e),n.lanes=0,n}function c2(n,e,t){return Pt(e,n.child,null,t),n=a2(e,e.pendingProps.children),n.flags|=2,e.memoizedState=null,n}function Iu(n,e,t){n.lanes|=e;var o=n.alternate;o!==null&&(o.lanes|=e),gc(n.return,e,t)}function i2(n,e,t,o,a,c){var x=n.memoizedState;x===null?n.memoizedState={isBackwards:e,rendering:null,renderingStartTime:0,last:o,tail:t,tailMode:a,treeForkCount:c}:(x.isBackwards=e,x.rendering=null,x.renderingStartTime=0,x.last=o,x.tail=t,x.tailMode=a,x.treeForkCount=c)}function Pu(n,e,t){var o=e.pendingProps,a=o.revealOrder,c=o.tail;o=o.children;var x=Rn.current,p=(x&2)!==0;if(p?(x=x&1|2,e.flags|=128):x&=1,L(Rn,x),Wn(n,e,o,t),o=mn?qo:0,!p&&n!==null&&(n.flags&128)!==0)n:for(n=e.child;n!==null;){if(n.tag===13)n.memoizedState!==null&&Iu(n,t,e);else if(n.tag===19)Iu(n,t,e);else if(n.child!==null){n.child.return=n,n=n.child;continue}if(n===e)break n;for(;n.sibling===null;){if(n.return===null||n.return===e)break n;n=n.return}n.sibling.return=n.return,n=n.sibling}switch(a){case"forwards":for(t=e.child,a=null;t!==null;)n=t.alternate,n!==null&&R0(n)===null&&(a=t),t=t.sibling;t=a,t===null?(a=e.child,e.child=null):(a=t.sibling,t.sibling=null),i2(e,!1,a,t,c,o);break;case"backwards":case"unstable_legacy-backwards":for(t=null,a=e.child,e.child=null;a!==null;){if(n=a.alternate,n!==null&&R0(n)===null){e.child=a;break}n=a.sibling,a.sibling=t,t=a,a=n}i2(e,!0,t,null,c,o);break;case"together":i2(e,!1,null,null,void 0,o);break;default:e.memoizedState=null}return e.child}function nt(n,e,t){if(n!==null&&(e.dependencies=n.dependencies),At|=e.lanes,(t&e.childLanes)===0)if(n!==null){if(Ar(n,e,t,!1),(t&e.childLanes)===0)return null}else return null;if(n!==null&&e.child!==n.child)throw Error(l(153));if(e.child!==null){for(n=e.child,t=Fe(n,n.pendingProps),e.child=t,t.return=e;n.sibling!==null;)n=n.sibling,t=t.sibling=Fe(n,n.pendingProps),t.return=e;t.sibling=null}return e.child}function l2(n,e){return(n.lanes&e)!==0?!0:(n=n.dependencies,!!(n!==null&&T0(n)))}function Zp(n,e,t){switch(e.tag){case 3:hn(e,e.stateNode.containerInfo),qt(e,Un,n.memoizedState.cache),Zt();break;case 27:case 5:to(e);break;case 4:hn(e,e.stateNode.containerInfo);break;case 10:qt(e,e.type,e.memoizedProps.value);break;case 31:if(e.memoizedState!==null)return e.flags|=128,zc(e),null;break;case 13:var o=e.memoizedState;if(o!==null)return o.dehydrated!==null?(gt(e),e.flags|=128,null):(t&e.child.childLanes)!==0?$u(n,e,t):(gt(e),n=nt(n,e,t),n!==null?n.sibling:null);gt(e);break;case 19:var a=(n.flags&128)!==0;if(o=(t&e.childLanes)!==0,o||(Ar(n,e,t,!1),o=(t&e.childLanes)!==0),a){if(o)return Pu(n,e,t);e.flags|=128}if(a=e.memoizedState,a!==null&&(a.rendering=null,a.tail=null,a.lastEffect=null),L(Rn,Rn.current),o)break;return null;case 22:return e.lanes=0,Qu(n,e,t,e.pendingProps);case 24:qt(e,Un,n.memoizedState.cache)}return nt(n,e,t)}function nx(n,e,t){if(n!==null)if(n.memoizedProps!==e.pendingProps)Ln=!0;else{if(!l2(n,t)&&(e.flags&128)===0)return Ln=!1,Zp(n,e,t);Ln=(n.flags&131072)!==0}else Ln=!1,mn&&(e.flags&1048576)!==0&&Cl(e,qo,e.index);switch(e.lanes=0,e.tag){case 16:n:{var o=e.pendingProps;if(n=$t(e.elementType),e.type=n,typeof n=="function")pc(n)?(o=er(n,o),e.tag=1,e=Ju(null,e,n,o,t)):(e.tag=0,e=e2(null,e,n,o,t));else{if(n!=null){var a=n.$$typeof;if(a===un){e.tag=11,e=Yu(null,e,n,o,t);break n}else if(a===Q){e.tag=14,e=ku(null,e,n,o,t);break n}}throw e=ae(n)||n,Error(l(306,e,""))}}return e;case 0:return e2(n,e,e.type,e.pendingProps,t);case 1:return o=e.type,a=er(o,e.pendingProps),Ju(n,e,o,a,t);case 3:n:{if(hn(e,e.stateNode.containerInfo),n===null)throw Error(l(387));o=e.pendingProps;var c=e.memoizedState;a=c.element,Tc(n,e),_o(e,o,null,t);var x=e.memoizedState;if(o=x.cache,qt(e,Un,o),o!==c.cache&&vc(e,[Un],t,!0),Ao(),o=x.element,c.isDehydrated)if(c={element:o,isDehydrated:!1,cache:x.cache},e.updateQueue.baseState=c,e.memoizedState=c,e.flags&256){e=Wu(n,e,o,t);break n}else if(o!==a){a=Te(Error(l(424)),e),Oo(a),e=Wu(n,e,o,t);break n}else{switch(n=e.stateNode.containerInfo,n.nodeType){case 9:n=n.body;break;default:n=n.nodeName==="HTML"?n.ownerDocument.body:n}for(jn=ze(n.firstChild),Fn=e,mn=!0,mt=null,Me=!0,t=Ql(e,null,o,t),e.child=t;t;)t.flags=t.flags&-3|4096,t=t.sibling}else{if(Zt(),o===a){e=nt(n,e,t);break n}Wn(n,e,o,t)}e=e.child}return e;case 26:return Z0(n,e),n===null?(t=ss(e.type,null,e.pendingProps,null))?e.memoizedState=t:mn||(t=e.type,n=e.pendingProps,o=xa(J.current).createElement(t),o[Zn]=e,o[ce]=n,$n(o,t,n),Qn(o),e.stateNode=o):e.memoizedState=ss(e.type,n.memoizedProps,e.pendingProps,n.memoizedState),null;case 27:return to(e),n===null&&mn&&(o=e.stateNode=ls(e.type,e.pendingProps,J.current),Fn=e,Me=!0,a=jn,jt(e.type)?(K2=a,jn=ze(o.firstChild)):jn=a),Wn(n,e,e.pendingProps.children,t),Z0(n,e),n===null&&(e.flags|=4194304),e.child;case 5:return n===null&&mn&&((a=o=jn)&&(o=Sy(o,e.type,e.pendingProps,Me),o!==null?(e.stateNode=o,Fn=e,jn=ze(o.firstChild),Me=!1,a=!0):a=!1),a||ht(e)),to(e),a=e.type,c=e.pendingProps,x=n!==null?n.memoizedProps:null,o=c.children,R2(a,c)?o=null:x!==null&&R2(a,x)&&(e.flags|=32),e.memoizedState!==null&&(a=Dc(n,e,Up,null,null,t),Vo._currentValue=a),Z0(n,e),Wn(n,e,o,t),e.child;case 6:return n===null&&mn&&((n=t=jn)&&(t=by(t,e.pendingProps,Me),t!==null?(e.stateNode=t,Fn=e,jn=null,n=!0):n=!1),n||ht(e)),null;case 13:return $u(n,e,t);case 4:return hn(e,e.stateNode.containerInfo),o=e.pendingProps,n===null?e.child=Pt(e,null,o,t):Wn(n,e,o,t),e.child;case 11:return Yu(n,e,e.type,e.pendingProps,t);case 7:return Wn(n,e,e.pendingProps,t),e.child;case 8:return Wn(n,e,e.pendingProps.children,t),e.child;case 12:return Wn(n,e,e.pendingProps.children,t),e.child;case 10:return o=e.pendingProps,qt(e,e.type,o.value),Wn(n,e,o.children,t),e.child;case 9:return a=e.type._context,o=e.pendingProps.children,Jt(e),a=Jn(a),o=o(a),e.flags|=1,Wn(n,e,o,t),e.child;case 14:return ku(n,e,e.type,e.pendingProps,t);case 15:return Gu(n,e,e.type,e.pendingProps,t);case 19:return Pu(n,e,t);case 31:return Vp(n,e,t);case 22:return Qu(n,e,t,e.pendingProps);case 24:return Jt(e),o=Jn(Un),n===null?(a=Ac(),a===null&&(a=Nn,c=Sc(),a.pooledCache=c,c.refCount++,c!==null&&(a.pooledCacheLanes|=t),a=c),e.memoizedState={parent:o,cache:a},Ec(e),qt(e,Un,a)):((n.lanes&t)!==0&&(Tc(n,e),_o(e,null,null,t),Ao()),a=n.memoizedState,c=e.memoizedState,a.parent!==o?(a={parent:o,cache:o},e.memoizedState=a,e.lanes===0&&(e.memoizedState=e.updateQueue.baseState=a),qt(e,Un,o)):(o=c.cache,qt(e,Un,o),o!==a.cache&&vc(e,[Un],t,!0))),Wn(n,e,e.pendingProps.children,t),e.child;case 29:throw e.pendingProps}throw Error(l(156,e.tag))}function et(n){n.flags|=4}function u2(n,e,t,o,a){if((e=(n.mode&32)!==0)&&(e=!1),e){if(n.flags|=16777216,(a&335544128)===a)if(n.stateNode.complete)n.flags|=8192;else if(Ex())n.flags|=8192;else throw It=C0,_c}else n.flags&=-16777217}function ex(n,e){if(e.type!=="stylesheet"||(e.state.loading&4)!==0)n.flags&=-16777217;else if(n.flags|=16777216,!hs(e))if(Ex())n.flags|=8192;else throw It=C0,_c}function J0(n,e){e!==null&&(n.flags|=4),n.flags&16384&&(e=n.tag!==22?wi():536870912,n.lanes|=e,Br|=e)}function Co(n,e){if(!mn)switch(n.tailMode){case"hidden":e=n.tail;for(var t=null;e!==null;)e.alternate!==null&&(t=e),e=e.sibling;t===null?n.tail=null:t.sibling=null;break;case"collapsed":t=n.tail;for(var o=null;t!==null;)t.alternate!==null&&(o=t),t=t.sibling;o===null?e||n.tail===null?n.tail=null:n.tail.sibling=null:o.sibling=null}}function Mn(n){var e=n.alternate!==null&&n.alternate.child===n.child,t=0,o=0;if(e)for(var a=n.child;a!==null;)t|=a.lanes|a.childLanes,o|=a.subtreeFlags&65011712,o|=a.flags&65011712,a.return=n,a=a.sibling;else for(a=n.child;a!==null;)t|=a.lanes|a.childLanes,o|=a.subtreeFlags,o|=a.flags,a.return=n,a=a.sibling;return n.subtreeFlags|=o,n.childLanes=t,e}function Fp(n,e,t){var o=e.pendingProps;switch(qc(e),e.tag){case 16:case 15:case 0:case 11:case 7:case 8:case 12:case 9:case 14:return Mn(e),null;case 1:return Mn(e),null;case 3:return t=e.stateNode,o=null,n!==null&&(o=n.memoizedState.cache),e.memoizedState.cache!==o&&(e.flags|=2048),$e(Un),Tn(),t.pendingContext&&(t.context=t.pendingContext,t.pendingContext=null),(n===null||n.child===null)&&(br(e)?et(e):n===null||n.memoizedState.isDehydrated&&(e.flags&256)===0||(e.flags|=1024,Oc())),Mn(e),null;case 26:var a=e.type,c=e.memoizedState;return n===null?(et(e),c!==null?(Mn(e),ex(e,c)):(Mn(e),u2(e,a,null,o,t))):c?c!==n.memoizedState?(et(e),Mn(e),ex(e,c)):(Mn(e),e.flags&=-16777217):(n=n.memoizedProps,n!==o&&et(e),Mn(e),u2(e,a,n,o,t)),null;case 27:if(c0(e),t=J.current,a=e.type,n!==null&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(!o){if(e.stateNode===null)throw Error(l(166));return Mn(e),null}n=Y.current,br(e)?wl(e):(n=ls(a,o,t),e.stateNode=n,et(e))}return Mn(e),null;case 5:if(c0(e),a=e.type,n!==null&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(!o){if(e.stateNode===null)throw Error(l(166));return Mn(e),null}if(c=Y.current,br(e))wl(e);else{var x=xa(J.current);switch(c){case 1:c=x.createElementNS("http://www.w3.org/2000/svg",a);break;case 2:c=x.createElementNS("http://www.w3.org/1998/Math/MathML",a);break;default:switch(a){case"svg":c=x.createElementNS("http://www.w3.org/2000/svg",a);break;case"math":c=x.createElementNS("http://www.w3.org/1998/Math/MathML",a);break;case"script":c=x.createElement("div"),c.innerHTML="<script><\/script>",c=c.removeChild(c.firstChild);break;case"select":c=typeof o.is=="string"?x.createElement("select",{is:o.is}):x.createElement("select"),o.multiple?c.multiple=!0:o.size&&(c.size=o.size);break;default:c=typeof o.is=="string"?x.createElement(a,{is:o.is}):x.createElement(a)}}c[Zn]=e,c[ce]=o;n:for(x=e.child;x!==null;){if(x.tag===5||x.tag===6)c.appendChild(x.stateNode);else if(x.tag!==4&&x.tag!==27&&x.child!==null){x.child.return=x,x=x.child;continue}if(x===e)break n;for(;x.sibling===null;){if(x.return===null||x.return===e)break n;x=x.return}x.sibling.return=x.return,x=x.sibling}e.stateNode=c;n:switch($n(c,a,o),a){case"button":case"input":case"select":case"textarea":o=!!o.autoFocus;break n;case"img":o=!0;break n;default:o=!1}o&&et(e)}}return Mn(e),u2(e,e.type,n===null?null:n.memoizedProps,e.pendingProps,t),null;case 6:if(n&&e.stateNode!=null)n.memoizedProps!==o&&et(e);else{if(typeof o!="string"&&e.stateNode===null)throw Error(l(166));if(n=J.current,br(e)){if(n=e.stateNode,t=e.memoizedProps,o=null,a=Fn,a!==null)switch(a.tag){case 27:case 5:o=a.memoizedProps}n[Zn]=e,n=!!(n.nodeValue===t||o!==null&&o.suppressHydrationWarning===!0||$x(n.nodeValue,t)),n||ht(e,!0)}else n=xa(n).createTextNode(o),n[Zn]=e,e.stateNode=n}return Mn(e),null;case 31:if(t=e.memoizedState,n===null||n.memoizedState!==null){if(o=br(e),t!==null){if(n===null){if(!o)throw Error(l(318));if(n=e.memoizedState,n=n!==null?n.dehydrated:null,!n)throw Error(l(557));n[Zn]=e}else Zt(),(e.flags&128)===0&&(e.memoizedState=null),e.flags|=4;Mn(e),n=!1}else t=Oc(),n!==null&&n.memoizedState!==null&&(n.memoizedState.hydrationErrors=t),n=!0;if(!n)return e.flags&256?(ge(e),e):(ge(e),null);if((e.flags&128)!==0)throw Error(l(558))}return Mn(e),null;case 13:if(o=e.memoizedState,n===null||n.memoizedState!==null&&n.memoizedState.dehydrated!==null){if(a=br(e),o!==null&&o.dehydrated!==null){if(n===null){if(!a)throw Error(l(318));if(a=e.memoizedState,a=a!==null?a.dehydrated:null,!a)throw Error(l(317));a[Zn]=e}else Zt(),(e.flags&128)===0&&(e.memoizedState=null),e.flags|=4;Mn(e),a=!1}else a=Oc(),n!==null&&n.memoizedState!==null&&(n.memoizedState.hydrationErrors=a),a=!0;if(!a)return e.flags&256?(ge(e),e):(ge(e),null)}return ge(e),(e.flags&128)!==0?(e.lanes=t,e):(t=o!==null,n=n!==null&&n.memoizedState!==null,t&&(o=e.child,a=null,o.alternate!==null&&o.alternate.memoizedState!==null&&o.alternate.memoizedState.cachePool!==null&&(a=o.alternate.memoizedState.cachePool.pool),c=null,o.memoizedState!==null&&o.memoizedState.cachePool!==null&&(c=o.memoizedState.cachePool.pool),c!==a&&(o.flags|=2048)),t!==n&&t&&(e.child.flags|=8192),J0(e,e.updateQueue),Mn(e),null);case 4:return Tn(),n===null&&M2(e.stateNode.containerInfo),Mn(e),null;case 10:return $e(e.type),Mn(e),null;case 19:if(j(Rn),o=e.memoizedState,o===null)return Mn(e),null;if(a=(e.flags&128)!==0,c=o.rendering,c===null)if(a)Co(o,!1);else{if(Dn!==0||n!==null&&(n.flags&128)!==0)for(n=e.child;n!==null;){if(c=R0(n),c!==null){for(e.flags|=128,Co(o,!1),n=c.updateQueue,e.updateQueue=n,J0(e,n),e.subtreeFlags=0,n=t,t=e.child;t!==null;)Nl(t,n),t=t.sibling;return L(Rn,Rn.current&1|2),mn&&Je(e,o.treeForkCount),e.child}n=n.sibling}o.tail!==null&&me()>na&&(e.flags|=128,a=!0,Co(o,!1),e.lanes=4194304)}else{if(!a)if(n=R0(c),n!==null){if(e.flags|=128,a=!0,n=n.updateQueue,e.updateQueue=n,J0(e,n),Co(o,!0),o.tail===null&&o.tailMode==="hidden"&&!c.alternate&&!mn)return Mn(e),null}else 2*me()-o.renderingStartTime>na&&t!==536870912&&(e.flags|=128,a=!0,Co(o,!1),e.lanes=4194304);o.isBackwards?(c.sibling=e.child,e.child=c):(n=o.last,n!==null?n.sibling=c:e.child=c,o.last=c)}return o.tail!==null?(n=o.tail,o.rendering=n,o.tail=n.sibling,o.renderingStartTime=me(),n.sibling=null,t=Rn.current,L(Rn,a?t&1|2:t&1),mn&&Je(e,o.treeForkCount),n):(Mn(e),null);case 22:case 23:return ge(e),Cc(),o=e.memoizedState!==null,n!==null?n.memoizedState!==null!==o&&(e.flags|=8192):o&&(e.flags|=8192),o?(t&536870912)!==0&&(e.flags&128)===0&&(Mn(e),e.subtreeFlags&6&&(e.flags|=8192)):Mn(e),t=e.updateQueue,t!==null&&J0(e,t.retryQueue),t=null,n!==null&&n.memoizedState!==null&&n.memoizedState.cachePool!==null&&(t=n.memoizedState.cachePool.pool),o=null,e.memoizedState!==null&&e.memoizedState.cachePool!==null&&(o=e.memoizedState.cachePool.pool),o!==t&&(e.flags|=2048),n!==null&&j(Wt),null;case 24:return t=null,n!==null&&(t=n.memoizedState.cache),e.memoizedState.cache!==t&&(e.flags|=2048),$e(Un),Mn(e),null;case 25:return null;case 30:return null}throw Error(l(156,e.tag))}function Jp(n,e){switch(qc(e),e.tag){case 1:return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 3:return $e(Un),Tn(),n=e.flags,(n&65536)!==0&&(n&128)===0?(e.flags=n&-65537|128,e):null;case 26:case 27:case 5:return c0(e),null;case 31:if(e.memoizedState!==null){if(ge(e),e.alternate===null)throw Error(l(340));Zt()}return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 13:if(ge(e),n=e.memoizedState,n!==null&&n.dehydrated!==null){if(e.alternate===null)throw Error(l(340));Zt()}return n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 19:return j(Rn),null;case 4:return Tn(),null;case 10:return $e(e.type),null;case 22:case 23:return ge(e),Cc(),n!==null&&j(Wt),n=e.flags,n&65536?(e.flags=n&-65537|128,e):null;case 24:return $e(Un),null;case 25:return null;default:return null}}function tx(n,e){switch(qc(e),e.tag){case 3:$e(Un),Tn();break;case 26:case 27:case 5:c0(e);break;case 4:Tn();break;case 31:e.memoizedState!==null&&ge(e);break;case 13:ge(e);break;case 19:j(Rn);break;case 10:$e(e.type);break;case 22:case 23:ge(e),Cc(),n!==null&&j(Wt);break;case 24:$e(Un)}}function zo(n,e){try{var t=e.updateQueue,o=t!==null?t.lastEffect:null;if(o!==null){var a=o.next;t=a;do{if((t.tag&n)===n){o=void 0;var c=t.create,x=t.inst;o=c(),x.destroy=o}t=t.next}while(t!==a)}}catch(p){bn(e,e.return,p)}}function St(n,e,t){try{var o=e.updateQueue,a=o!==null?o.lastEffect:null;if(a!==null){var c=a.next;o=c;do{if((o.tag&n)===n){var x=o.inst,p=x.destroy;if(p!==void 0){x.destroy=void 0,a=e;var O=t,A=p;try{A()}catch(z){bn(a,O,z)}}}o=o.next}while(o!==c)}}catch(z){bn(e,e.return,z)}}function rx(n){var e=n.updateQueue;if(e!==null){var t=n.stateNode;try{Zl(e,t)}catch(o){bn(n,n.return,o)}}}function ox(n,e,t){t.props=er(n.type,n.memoizedProps),t.state=n.memoizedState;try{t.componentWillUnmount()}catch(o){bn(n,e,o)}}function wo(n,e){try{var t=n.ref;if(t!==null){switch(n.tag){case 26:case 27:case 5:var o=n.stateNode;break;case 30:o=n.stateNode;break;default:o=n.stateNode}typeof t=="function"?n.refCleanup=t(o):t.current=o}}catch(a){bn(n,e,a)}}function Ye(n,e){var t=n.ref,o=n.refCleanup;if(t!==null)if(typeof o=="function")try{o()}catch(a){bn(n,e,a)}finally{n.refCleanup=null,n=n.alternate,n!=null&&(n.refCleanup=null)}else if(typeof t=="function")try{t(null)}catch(a){bn(n,e,a)}else t.current=null}function ax(n){var e=n.type,t=n.memoizedProps,o=n.stateNode;try{n:switch(e){case"button":case"input":case"select":case"textarea":t.autoFocus&&o.focus();break n;case"img":t.src?o.src=t.src:t.srcSet&&(o.srcset=t.srcSet)}}catch(a){bn(n,n.return,a)}}function x2(n,e,t){try{var o=n.stateNode;qy(o,n.type,t,e),o[ce]=e}catch(a){bn(n,n.return,a)}}function cx(n){return n.tag===5||n.tag===3||n.tag===26||n.tag===27&&jt(n.type)||n.tag===4}function s2(n){n:for(;;){for(;n.sibling===null;){if(n.return===null||cx(n.return))return null;n=n.return}for(n.sibling.return=n.return,n=n.sibling;n.tag!==5&&n.tag!==6&&n.tag!==18;){if(n.tag===27&&jt(n.type)||n.flags&2||n.child===null||n.tag===4)continue n;n.child.return=n,n=n.child}if(!(n.flags&2))return n.stateNode}}function f2(n,e,t){var o=n.tag;if(o===5||o===6)n=n.stateNode,e?(t.nodeType===9?t.body:t.nodeName==="HTML"?t.ownerDocument.body:t).insertBefore(n,e):(e=t.nodeType===9?t.body:t.nodeName==="HTML"?t.ownerDocument.body:t,e.appendChild(n),t=t._reactRootContainer,t!=null||e.onclick!==null||(e.onclick=Ve));else if(o!==4&&(o===27&&jt(n.type)&&(t=n.stateNode,e=null),n=n.child,n!==null))for(f2(n,e,t),n=n.sibling;n!==null;)f2(n,e,t),n=n.sibling}function W0(n,e,t){var o=n.tag;if(o===5||o===6)n=n.stateNode,e?t.insertBefore(n,e):t.appendChild(n);else if(o!==4&&(o===27&&jt(n.type)&&(t=n.stateNode),n=n.child,n!==null))for(W0(n,e,t),n=n.sibling;n!==null;)W0(n,e,t),n=n.sibling}function ix(n){var e=n.stateNode,t=n.memoizedProps;try{for(var o=n.type,a=e.attributes;a.length;)e.removeAttributeNode(a[0]);$n(e,o,t),e[Zn]=n,e[ce]=t}catch(c){bn(n,n.return,c)}}var tt=!1,Kn=!1,p2=!1,lx=typeof WeakSet=="function"?WeakSet:Set,Vn=null;function Wp(n,e){if(n=n.containerInfo,w2=qa,n=Xl(n),cc(n)){if("selectionStart"in n)var t={start:n.selectionStart,end:n.selectionEnd};else n:{t=(t=n.ownerDocument)&&t.defaultView||window;var o=t.getSelection&&t.getSelection();if(o&&o.rangeCount!==0){t=o.anchorNode;var a=o.anchorOffset,c=o.focusNode;o=o.focusOffset;try{t.nodeType,c.nodeType}catch{t=null;break n}var x=0,p=-1,O=-1,A=0,z=0,D=n,_=null;e:for(;;){for(var N;D!==t||a!==0&&D.nodeType!==3||(p=x+a),D!==c||o!==0&&D.nodeType!==3||(O=x+o),D.nodeType===3&&(x+=D.nodeValue.length),(N=D.firstChild)!==null;)_=D,D=N;for(;;){if(D===n)break e;if(_===t&&++A===a&&(p=x),_===c&&++z===o&&(O=x),(N=D.nextSibling)!==null)break;D=_,_=D.parentNode}D=N}t=p===-1||O===-1?null:{start:p,end:O}}else t=null}t=t||{start:0,end:0}}else t=null;for(D2={focusedElem:n,selectionRange:t},qa=!1,Vn=e;Vn!==null;)if(e=Vn,n=e.child,(e.subtreeFlags&1028)!==0&&n!==null)n.return=e,Vn=n;else for(;Vn!==null;){switch(e=Vn,c=e.alternate,n=e.flags,e.tag){case 0:if((n&4)!==0&&(n=e.updateQueue,n=n!==null?n.events:null,n!==null))for(t=0;t<n.length;t++)a=n[t],a.ref.impl=a.nextImpl;break;case 11:case 15:break;case 1:if((n&1024)!==0&&c!==null){n=void 0,t=e,a=c.memoizedProps,c=c.memoizedState,o=t.stateNode;try{var V=er(t.type,a);n=o.getSnapshotBeforeUpdate(V,c),o.__reactInternalSnapshotBeforeUpdate=n}catch(nn){bn(t,t.return,nn)}}break;case 3:if((n&1024)!==0){if(n=e.stateNode.containerInfo,t=n.nodeType,t===9)U2(n);else if(t===1)switch(n.nodeName){case"HEAD":case"HTML":case"BODY":U2(n);break;default:n.textContent=""}}break;case 5:case 26:case 27:case 6:case 4:case 17:break;default:if((n&1024)!==0)throw Error(l(163))}if(n=e.sibling,n!==null){n.return=e.return,Vn=n;break}Vn=e.return}}function ux(n,e,t){var o=t.flags;switch(t.tag){case 0:case 11:case 15:ot(n,t),o&4&&zo(5,t);break;case 1:if(ot(n,t),o&4)if(n=t.stateNode,e===null)try{n.componentDidMount()}catch(x){bn(t,t.return,x)}else{var a=er(t.type,e.memoizedProps);e=e.memoizedState;try{n.componentDidUpdate(a,e,n.__reactInternalSnapshotBeforeUpdate)}catch(x){bn(t,t.return,x)}}o&64&&rx(t),o&512&&wo(t,t.return);break;case 3:if(ot(n,t),o&64&&(n=t.updateQueue,n!==null)){if(e=null,t.child!==null)switch(t.child.tag){case 27:case 5:e=t.child.stateNode;break;case 1:e=t.child.stateNode}try{Zl(n,e)}catch(x){bn(t,t.return,x)}}break;case 27:e===null&&o&4&&ix(t);case 26:case 5:ot(n,t),e===null&&o&4&&ax(t),o&512&&wo(t,t.return);break;case 12:ot(n,t);break;case 31:ot(n,t),o&4&&fx(n,t);break;case 13:ot(n,t),o&4&&px(n,t),o&64&&(n=t.memoizedState,n!==null&&(n=n.dehydrated,n!==null&&(t=ay.bind(null,t),Ay(n,t))));break;case 22:if(o=t.memoizedState!==null||tt,!o){e=e!==null&&e.memoizedState!==null||Kn,a=tt;var c=Kn;tt=o,(Kn=e)&&!c?at(n,t,(t.subtreeFlags&8772)!==0):ot(n,t),tt=a,Kn=c}break;case 30:break;default:ot(n,t)}}function xx(n){var e=n.alternate;e!==null&&(n.alternate=null,xx(e)),n.child=null,n.deletions=null,n.sibling=null,n.tag===5&&(e=n.stateNode,e!==null&&ka(e)),n.stateNode=null,n.return=null,n.dependencies=null,n.memoizedProps=null,n.memoizedState=null,n.pendingProps=null,n.stateNode=null,n.updateQueue=null}var Cn=null,le=!1;function rt(n,e,t){for(t=t.child;t!==null;)sx(n,e,t),t=t.sibling}function sx(n,e,t){if(he&&typeof he.onCommitFiberUnmount=="function")try{he.onCommitFiberUnmount(ro,t)}catch{}switch(t.tag){case 26:Kn||Ye(t,e),rt(n,e,t),t.memoizedState?t.memoizedState.count--:t.stateNode&&(t=t.stateNode,t.parentNode.removeChild(t));break;case 27:Kn||Ye(t,e);var o=Cn,a=le;jt(t.type)&&(Cn=t.stateNode,le=!1),rt(n,e,t),ko(t.stateNode),Cn=o,le=a;break;case 5:Kn||Ye(t,e);case 6:if(o=Cn,a=le,Cn=null,rt(n,e,t),Cn=o,le=a,Cn!==null)if(le)try{(Cn.nodeType===9?Cn.body:Cn.nodeName==="HTML"?Cn.ownerDocument.body:Cn).removeChild(t.stateNode)}catch(c){bn(t,e,c)}else try{Cn.removeChild(t.stateNode)}catch(c){bn(t,e,c)}break;case 18:Cn!==null&&(le?(n=Cn,rs(n.nodeType===9?n.body:n.nodeName==="HTML"?n.ownerDocument.body:n,t.stateNode),Qr(n)):rs(Cn,t.stateNode));break;case 4:o=Cn,a=le,Cn=t.stateNode.containerInfo,le=!0,rt(n,e,t),Cn=o,le=a;break;case 0:case 11:case 14:case 15:St(2,t,e),Kn||St(4,t,e),rt(n,e,t);break;case 1:Kn||(Ye(t,e),o=t.stateNode,typeof o.componentWillUnmount=="function"&&ox(t,e,o)),rt(n,e,t);break;case 21:rt(n,e,t);break;case 22:Kn=(o=Kn)||t.memoizedState!==null,rt(n,e,t),Kn=o;break;default:rt(n,e,t)}}function fx(n,e){if(e.memoizedState===null&&(n=e.alternate,n!==null&&(n=n.memoizedState,n!==null))){n=n.dehydrated;try{Qr(n)}catch(t){bn(e,e.return,t)}}}function px(n,e){if(e.memoizedState===null&&(n=e.alternate,n!==null&&(n=n.memoizedState,n!==null&&(n=n.dehydrated,n!==null))))try{Qr(n)}catch(t){bn(e,e.return,t)}}function $p(n){switch(n.tag){case 31:case 13:case 19:var e=n.stateNode;return e===null&&(e=n.stateNode=new lx),e;case 22:return n=n.stateNode,e=n._retryCache,e===null&&(e=n._retryCache=new lx),e;default:throw Error(l(435,n.tag))}}function $0(n,e){var t=$p(n);e.forEach(function(o){if(!t.has(o)){t.add(o);var a=cy.bind(null,n,o);o.then(a,a)}})}function ue(n,e){var t=e.deletions;if(t!==null)for(var o=0;o<t.length;o++){var a=t[o],c=n,x=e,p=x;n:for(;p!==null;){switch(p.tag){case 27:if(jt(p.type)){Cn=p.stateNode,le=!1;break n}break;case 5:Cn=p.stateNode,le=!1;break n;case 3:case 4:Cn=p.stateNode.containerInfo,le=!0;break n}p=p.return}if(Cn===null)throw Error(l(160));sx(c,x,a),Cn=null,le=!1,c=a.alternate,c!==null&&(c.return=null),a.return=null}if(e.subtreeFlags&13886)for(e=e.child;e!==null;)yx(e,n),e=e.sibling}var Be=null;function yx(n,e){var t=n.alternate,o=n.flags;switch(n.tag){case 0:case 11:case 14:case 15:ue(e,n),xe(n),o&4&&(St(3,n,n.return),zo(3,n),St(5,n,n.return));break;case 1:ue(e,n),xe(n),o&512&&(Kn||t===null||Ye(t,t.return)),o&64&&tt&&(n=n.updateQueue,n!==null&&(o=n.callbacks,o!==null&&(t=n.shared.hiddenCallbacks,n.shared.hiddenCallbacks=t===null?o:t.concat(o))));break;case 26:var a=Be;if(ue(e,n),xe(n),o&512&&(Kn||t===null||Ye(t,t.return)),o&4){var c=t!==null?t.memoizedState:null;if(o=n.memoizedState,t===null)if(o===null)if(n.stateNode===null){n:{o=n.type,t=n.memoizedProps,a=a.ownerDocument||a;e:switch(o){case"title":c=a.getElementsByTagName("title")[0],(!c||c[co]||c[Zn]||c.namespaceURI==="http://www.w3.org/2000/svg"||c.hasAttribute("itemprop"))&&(c=a.createElement(o),a.head.insertBefore(c,a.querySelector("head > title"))),$n(c,o,t),c[Zn]=n,Qn(c),o=c;break n;case"link":var x=ys("link","href",a).get(o+(t.href||""));if(x){for(var p=0;p<x.length;p++)if(c=x[p],c.getAttribute("href")===(t.href==null||t.href===""?null:t.href)&&c.getAttribute("rel")===(t.rel==null?null:t.rel)&&c.getAttribute("title")===(t.title==null?null:t.title)&&c.getAttribute("crossorigin")===(t.crossOrigin==null?null:t.crossOrigin)){x.splice(p,1);break e}}c=a.createElement(o),$n(c,o,t),a.head.appendChild(c);break;case"meta":if(x=ys("meta","content",a).get(o+(t.content||""))){for(p=0;p<x.length;p++)if(c=x[p],c.getAttribute("content")===(t.content==null?null:""+t.content)&&c.getAttribute("name")===(t.name==null?null:t.name)&&c.getAttribute("property")===(t.property==null?null:t.property)&&c.getAttribute("http-equiv")===(t.httpEquiv==null?null:t.httpEquiv)&&c.getAttribute("charset")===(t.charSet==null?null:t.charSet)){x.splice(p,1);break e}}c=a.createElement(o),$n(c,o,t),a.head.appendChild(c);break;default:throw Error(l(468,o))}c[Zn]=n,Qn(c),o=c}n.stateNode=o}else ms(a,n.type,n.stateNode);else n.stateNode=ps(a,o,n.memoizedProps);else c!==o?(c===null?t.stateNode!==null&&(t=t.stateNode,t.parentNode.removeChild(t)):c.count--,o===null?ms(a,n.type,n.stateNode):ps(a,o,n.memoizedProps)):o===null&&n.stateNode!==null&&x2(n,n.memoizedProps,t.memoizedProps)}break;case 27:ue(e,n),xe(n),o&512&&(Kn||t===null||Ye(t,t.return)),t!==null&&o&4&&x2(n,n.memoizedProps,t.memoizedProps);break;case 5:if(ue(e,n),xe(n),o&512&&(Kn||t===null||Ye(t,t.return)),n.flags&32){a=n.stateNode;try{yr(a,"")}catch(V){bn(n,n.return,V)}}o&4&&n.stateNode!=null&&(a=n.memoizedProps,x2(n,a,t!==null?t.memoizedProps:a)),o&1024&&(p2=!0);break;case 6:if(ue(e,n),xe(n),o&4){if(n.stateNode===null)throw Error(l(162));o=n.memoizedProps,t=n.stateNode;try{t.nodeValue=o}catch(V){bn(n,n.return,V)}}break;case 3:if(pa=null,a=Be,Be=sa(e.containerInfo),ue(e,n),Be=a,xe(n),o&4&&t!==null&&t.memoizedState.isDehydrated)try{Qr(e.containerInfo)}catch(V){bn(n,n.return,V)}p2&&(p2=!1,mx(n));break;case 4:o=Be,Be=sa(n.stateNode.containerInfo),ue(e,n),xe(n),Be=o;break;case 12:ue(e,n),xe(n);break;case 31:ue(e,n),xe(n),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,$0(n,o)));break;case 13:ue(e,n),xe(n),n.child.flags&8192&&n.memoizedState!==null!=(t!==null&&t.memoizedState!==null)&&(P0=me()),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,$0(n,o)));break;case 22:a=n.memoizedState!==null;var O=t!==null&&t.memoizedState!==null,A=tt,z=Kn;if(tt=A||a,Kn=z||O,ue(e,n),Kn=z,tt=A,xe(n),o&8192)n:for(e=n.stateNode,e._visibility=a?e._visibility&-2:e._visibility|1,a&&(t===null||O||tt||Kn||tr(n)),t=null,e=n;;){if(e.tag===5||e.tag===26){if(t===null){O=t=e;try{if(c=O.stateNode,a)x=c.style,typeof x.setProperty=="function"?x.setProperty("display","none","important"):x.display="none";else{p=O.stateNode;var D=O.memoizedProps.style,_=D!=null&&D.hasOwnProperty("display")?D.display:null;p.style.display=_==null||typeof _=="boolean"?"":(""+_).trim()}}catch(V){bn(O,O.return,V)}}}else if(e.tag===6){if(t===null){O=e;try{O.stateNode.nodeValue=a?"":O.memoizedProps}catch(V){bn(O,O.return,V)}}}else if(e.tag===18){if(t===null){O=e;try{var N=O.stateNode;a?os(N,!0):os(O.stateNode,!1)}catch(V){bn(O,O.return,V)}}}else if((e.tag!==22&&e.tag!==23||e.memoizedState===null||e===n)&&e.child!==null){e.child.return=e,e=e.child;continue}if(e===n)break n;for(;e.sibling===null;){if(e.return===null||e.return===n)break n;t===e&&(t=null),e=e.return}t===e&&(t=null),e.sibling.return=e.return,e=e.sibling}o&4&&(o=n.updateQueue,o!==null&&(t=o.retryQueue,t!==null&&(o.retryQueue=null,$0(n,t))));break;case 19:ue(e,n),xe(n),o&4&&(o=n.updateQueue,o!==null&&(n.updateQueue=null,$0(n,o)));break;case 30:break;case 21:break;default:ue(e,n),xe(n)}}function xe(n){var e=n.flags;if(e&2){try{for(var t,o=n.return;o!==null;){if(cx(o)){t=o;break}o=o.return}if(t==null)throw Error(l(160));switch(t.tag){case 27:var a=t.stateNode,c=s2(n);W0(n,c,a);break;case 5:var x=t.stateNode;t.flags&32&&(yr(x,""),t.flags&=-33);var p=s2(n);W0(n,p,x);break;case 3:case 4:var O=t.stateNode.containerInfo,A=s2(n);f2(n,A,O);break;default:throw Error(l(161))}}catch(z){bn(n,n.return,z)}n.flags&=-3}e&4096&&(n.flags&=-4097)}function mx(n){if(n.subtreeFlags&1024)for(n=n.child;n!==null;){var e=n;mx(e),e.tag===5&&e.flags&1024&&e.stateNode.reset(),n=n.sibling}}function ot(n,e){if(e.subtreeFlags&8772)for(e=e.child;e!==null;)ux(n,e.alternate,e),e=e.sibling}function tr(n){for(n=n.child;n!==null;){var e=n;switch(e.tag){case 0:case 11:case 14:case 15:St(4,e,e.return),tr(e);break;case 1:Ye(e,e.return);var t=e.stateNode;typeof t.componentWillUnmount=="function"&&ox(e,e.return,t),tr(e);break;case 27:ko(e.stateNode);case 26:case 5:Ye(e,e.return),tr(e);break;case 22:e.memoizedState===null&&tr(e);break;case 30:tr(e);break;default:tr(e)}n=n.sibling}}function at(n,e,t){for(t=t&&(e.subtreeFlags&8772)!==0,e=e.child;e!==null;){var o=e.alternate,a=n,c=e,x=c.flags;switch(c.tag){case 0:case 11:case 15:at(a,c,t),zo(4,c);break;case 1:if(at(a,c,t),o=c,a=o.stateNode,typeof a.componentDidMount=="function")try{a.componentDidMount()}catch(A){bn(o,o.return,A)}if(o=c,a=o.updateQueue,a!==null){var p=o.stateNode;try{var O=a.shared.hiddenCallbacks;if(O!==null)for(a.shared.hiddenCallbacks=null,a=0;a<O.length;a++)Vl(O[a],p)}catch(A){bn(o,o.return,A)}}t&&x&64&&rx(c),wo(c,c.return);break;case 27:ix(c);case 26:case 5:at(a,c,t),t&&o===null&&x&4&&ax(c),wo(c,c.return);break;case 12:at(a,c,t);break;case 31:at(a,c,t),t&&x&4&&fx(a,c);break;case 13:at(a,c,t),t&&x&4&&px(a,c);break;case 22:c.memoizedState===null&&at(a,c,t),wo(c,c.return);break;case 30:break;default:at(a,c,t)}e=e.sibling}}function y2(n,e){var t=null;n!==null&&n.memoizedState!==null&&n.memoizedState.cachePool!==null&&(t=n.memoizedState.cachePool.pool),n=null,e.memoizedState!==null&&e.memoizedState.cachePool!==null&&(n=e.memoizedState.cachePool.pool),n!==t&&(n!=null&&n.refCount++,t!=null&&Xo(t))}function m2(n,e){n=null,e.alternate!==null&&(n=e.alternate.memoizedState.cache),e=e.memoizedState.cache,e!==n&&(e.refCount++,n!=null&&Xo(n))}function Ue(n,e,t,o){if(e.subtreeFlags&10256)for(e=e.child;e!==null;)hx(n,e,t,o),e=e.sibling}function hx(n,e,t,o){var a=e.flags;switch(e.tag){case 0:case 11:case 15:Ue(n,e,t,o),a&2048&&zo(9,e);break;case 1:Ue(n,e,t,o);break;case 3:Ue(n,e,t,o),a&2048&&(n=null,e.alternate!==null&&(n=e.alternate.memoizedState.cache),e=e.memoizedState.cache,e!==n&&(e.refCount++,n!=null&&Xo(n)));break;case 12:if(a&2048){Ue(n,e,t,o),n=e.stateNode;try{var c=e.memoizedProps,x=c.id,p=c.onPostCommit;typeof p=="function"&&p(x,e.alternate===null?"mount":"update",n.passiveEffectDuration,-0)}catch(O){bn(e,e.return,O)}}else Ue(n,e,t,o);break;case 31:Ue(n,e,t,o);break;case 13:Ue(n,e,t,o);break;case 23:break;case 22:c=e.stateNode,x=e.alternate,e.memoizedState!==null?c._visibility&2?Ue(n,e,t,o):Do(n,e):c._visibility&2?Ue(n,e,t,o):(c._visibility|=2,wr(n,e,t,o,(e.subtreeFlags&10256)!==0||!1)),a&2048&&y2(x,e);break;case 24:Ue(n,e,t,o),a&2048&&m2(e.alternate,e);break;default:Ue(n,e,t,o)}}function wr(n,e,t,o,a){for(a=a&&((e.subtreeFlags&10256)!==0||!1),e=e.child;e!==null;){var c=n,x=e,p=t,O=o,A=x.flags;switch(x.tag){case 0:case 11:case 15:wr(c,x,p,O,a),zo(8,x);break;case 23:break;case 22:var z=x.stateNode;x.memoizedState!==null?z._visibility&2?wr(c,x,p,O,a):Do(c,x):(z._visibility|=2,wr(c,x,p,O,a)),a&&A&2048&&y2(x.alternate,x);break;case 24:wr(c,x,p,O,a),a&&A&2048&&m2(x.alternate,x);break;default:wr(c,x,p,O,a)}e=e.sibling}}function Do(n,e){if(e.subtreeFlags&10256)for(e=e.child;e!==null;){var t=n,o=e,a=o.flags;switch(o.tag){case 22:Do(t,o),a&2048&&y2(o.alternate,o);break;case 24:Do(t,o),a&2048&&m2(o.alternate,o);break;default:Do(t,o)}e=e.sibling}}var Ro=8192;function Dr(n,e,t){if(n.subtreeFlags&Ro)for(n=n.child;n!==null;)qx(n,e,t),n=n.sibling}function qx(n,e,t){switch(n.tag){case 26:Dr(n,e,t),n.flags&Ro&&n.memoizedState!==null&&By(t,Be,n.memoizedState,n.memoizedProps);break;case 5:Dr(n,e,t);break;case 3:case 4:var o=Be;Be=sa(n.stateNode.containerInfo),Dr(n,e,t),Be=o;break;case 22:n.memoizedState===null&&(o=n.alternate,o!==null&&o.memoizedState!==null?(o=Ro,Ro=16777216,Dr(n,e,t),Ro=o):Dr(n,e,t));break;default:Dr(n,e,t)}}function dx(n){var e=n.alternate;if(e!==null&&(n=e.child,n!==null)){e.child=null;do e=n.sibling,n.sibling=null,n=e;while(n!==null)}}function Bo(n){var e=n.deletions;if((n.flags&16)!==0){if(e!==null)for(var t=0;t<e.length;t++){var o=e[t];Vn=o,Xx(o,n)}dx(n)}if(n.subtreeFlags&10256)for(n=n.child;n!==null;)Ox(n),n=n.sibling}function Ox(n){switch(n.tag){case 0:case 11:case 15:Bo(n),n.flags&2048&&St(9,n,n.return);break;case 3:Bo(n);break;case 12:Bo(n);break;case 22:var e=n.stateNode;n.memoizedState!==null&&e._visibility&2&&(n.return===null||n.return.tag!==13)?(e._visibility&=-3,I0(n)):Bo(n);break;default:Bo(n)}}function I0(n){var e=n.deletions;if((n.flags&16)!==0){if(e!==null)for(var t=0;t<e.length;t++){var o=e[t];Vn=o,Xx(o,n)}dx(n)}for(n=n.child;n!==null;){switch(e=n,e.tag){case 0:case 11:case 15:St(8,e,e.return),I0(e);break;case 22:t=e.stateNode,t._visibility&2&&(t._visibility&=-3,I0(e));break;default:I0(e)}n=n.sibling}}function Xx(n,e){for(;Vn!==null;){var t=Vn;switch(t.tag){case 0:case 11:case 15:St(8,t,e);break;case 23:case 22:if(t.memoizedState!==null&&t.memoizedState.cachePool!==null){var o=t.memoizedState.cachePool.pool;o!=null&&o.refCount++}break;case 24:Xo(t.memoizedState.cache)}if(o=t.child,o!==null)o.return=t,Vn=o;else n:for(t=n;Vn!==null;){o=Vn;var a=o.sibling,c=o.return;if(xx(o),o===t){Vn=null;break n}if(a!==null){a.return=c,Vn=a;break n}Vn=c}}}var Ip={getCacheForType:function(n){var e=Jn(Un),t=e.data.get(n);return t===void 0&&(t=n(),e.data.set(n,t)),t},cacheSignal:function(){return Jn(Un).controller.signal}},Pp=typeof WeakMap=="function"?WeakMap:Map,Xn=0,Nn=null,sn=null,pn=0,Sn=0,ve=null,bt=!1,Rr=!1,h2=!1,ct=0,Dn=0,At=0,rr=0,q2=0,Se=0,Br=0,Uo=null,se=null,d2=!1,P0=0,gx=0,na=1/0,ea=null,_t=null,kn=0,Et=null,Ur=null,it=0,O2=0,X2=null,vx=null,Ho=0,g2=null;function be(){return(Xn&2)!==0&&pn!==0?pn&-pn:C.T!==null?E2():Ui()}function Sx(){if(Se===0)if((pn&536870912)===0||mn){var n=u0;u0<<=1,(u0&3932160)===0&&(u0=262144),Se=n}else Se=536870912;return n=Xe.current,n!==null&&(n.flags|=32),Se}function fe(n,e,t){(n===Nn&&(Sn===2||Sn===9)||n.cancelPendingCommit!==null)&&(Hr(n,0),Tt(n,pn,Se,!1)),ao(n,t),((Xn&2)===0||n!==Nn)&&(n===Nn&&((Xn&2)===0&&(rr|=t),Dn===4&&Tt(n,pn,Se,!1)),ke(n))}function bx(n,e,t){if((Xn&6)!==0)throw Error(l(327));var o=!t&&(e&127)===0&&(e&n.expiredLanes)===0||oo(n,e),a=o?ty(n,e):S2(n,e,!0),c=o;do{if(a===0){Rr&&!o&&Tt(n,e,0,!1);break}else{if(t=n.current.alternate,c&&!ny(t)){a=S2(n,e,!1),c=!1;continue}if(a===2){if(c=e,n.errorRecoveryDisabledLanes&c)var x=0;else x=n.pendingLanes&-536870913,x=x!==0?x:x&536870912?536870912:0;if(x!==0){e=x;n:{var p=n;a=Uo;var O=p.current.memoizedState.isDehydrated;if(O&&(Hr(p,x).flags|=256),x=S2(p,x,!1),x!==2){if(h2&&!O){p.errorRecoveryDisabledLanes|=c,rr|=c,a=4;break n}c=se,se=a,c!==null&&(se===null?se=c:se.push.apply(se,c))}a=x}if(c=!1,a!==2)continue}}if(a===1){Hr(n,0),Tt(n,e,0,!0);break}n:{switch(o=n,c=a,c){case 0:case 1:throw Error(l(345));case 4:if((e&4194048)!==e)break;case 6:Tt(o,e,Se,!bt);break n;case 2:se=null;break;case 3:case 5:break;default:throw Error(l(329))}if((e&62914560)===e&&(a=P0+300-me(),10<a)){if(Tt(o,e,Se,!bt),s0(o,0,!0)!==0)break n;it=e,o.timeoutHandle=es(Ax.bind(null,o,t,se,ea,d2,e,Se,rr,Br,bt,c,"Throttled",-0,0),a);break n}Ax(o,t,se,ea,d2,e,Se,rr,Br,bt,c,null,-0,0)}}break}while(!0);ke(n)}function Ax(n,e,t,o,a,c,x,p,O,A,z,D,_,N){if(n.timeoutHandle=-1,D=e.subtreeFlags,D&8192||(D&16785408)===16785408){D={stylesheets:null,count:0,imgCount:0,imgBytes:0,suspenseyImages:[],waitingForImages:!0,waitingForViewTransition:!1,unsuspend:Ve},qx(e,c,D);var V=(c&62914560)===c?P0-me():(c&4194048)===c?gx-me():0;if(V=Uy(D,V),V!==null){it=c,n.cancelPendingCommit=V(zx.bind(null,n,e,c,t,o,a,x,p,O,z,D,null,_,N)),Tt(n,c,x,!A);return}}zx(n,e,c,t,o,a,x,p,O)}function ny(n){for(var e=n;;){var t=e.tag;if((t===0||t===11||t===15)&&e.flags&16384&&(t=e.updateQueue,t!==null&&(t=t.stores,t!==null)))for(var o=0;o<t.length;o++){var a=t[o],c=a.getSnapshot;a=a.value;try{if(!de(c(),a))return!1}catch{return!1}}if(t=e.child,e.subtreeFlags&16384&&t!==null)t.return=e,e=t;else{if(e===n)break;for(;e.sibling===null;){if(e.return===null||e.return===n)return!0;e=e.return}e.sibling.return=e.return,e=e.sibling}}return!0}function Tt(n,e,t,o){e&=~q2,e&=~rr,n.suspendedLanes|=e,n.pingedLanes&=~e,o&&(n.warmLanes|=e),o=n.expirationTimes;for(var a=e;0<a;){var c=31-qe(a),x=1<<c;o[c]=-1,a&=~x}t!==0&&Di(n,t,e)}function ta(){return(Xn&6)===0?(Lo(0),!1):!0}function v2(){if(sn!==null){if(Sn===0)var n=sn.return;else n=sn,We=Ft=null,Uc(n),Nr=null,vo=0,n=sn;for(;n!==null;)tx(n.alternate,n),n=n.return;sn=null}}function Hr(n,e){var t=n.timeoutHandle;t!==-1&&(n.timeoutHandle=-1,Xy(t)),t=n.cancelPendingCommit,t!==null&&(n.cancelPendingCommit=null,t()),it=0,v2(),Nn=n,sn=t=Fe(n.current,null),pn=e,Sn=0,ve=null,bt=!1,Rr=oo(n,e),h2=!1,Br=Se=q2=rr=At=Dn=0,se=Uo=null,d2=!1,(e&8)!==0&&(e|=e&32);var o=n.entangledLanes;if(o!==0)for(n=n.entanglements,o&=e;0<o;){var a=31-qe(o),c=1<<a;e|=n[a],o&=~c}return ct=e,S0(),t}function _x(n,e){cn=null,C.H=jo,e===Tr||e===M0?(e=Yl(),Sn=3):e===_c?(e=Yl(),Sn=4):Sn=e===n2?8:e!==null&&typeof e=="object"&&typeof e.then=="function"?6:1,ve=e,sn===null&&(Dn=1,Q0(n,Te(e,n.current)))}function Ex(){var n=Xe.current;return n===null?!0:(pn&4194048)===pn?Ce===null:(pn&62914560)===pn||(pn&536870912)!==0?n===Ce:!1}function Tx(){var n=C.H;return C.H=jo,n===null?jo:n}function Nx(){var n=C.A;return C.A=Ip,n}function ra(){Dn=4,bt||(pn&4194048)!==pn&&Xe.current!==null||(Rr=!0),(At&134217727)===0&&(rr&134217727)===0||Nn===null||Tt(Nn,pn,Se,!1)}function S2(n,e,t){var o=Xn;Xn|=2;var a=Tx(),c=Nx();(Nn!==n||pn!==e)&&(ea=null,Hr(n,e)),e=!1;var x=Dn;n:do try{if(Sn!==0&&sn!==null){var p=sn,O=ve;switch(Sn){case 8:v2(),x=6;break n;case 3:case 2:case 9:case 6:Xe.current===null&&(e=!0);var A=Sn;if(Sn=0,ve=null,Lr(n,p,O,A),t&&Rr){x=0;break n}break;default:A=Sn,Sn=0,ve=null,Lr(n,p,O,A)}}ey(),x=Dn;break}catch(z){_x(n,z)}while(!0);return e&&n.shellSuspendCounter++,We=Ft=null,Xn=o,C.H=a,C.A=c,sn===null&&(Nn=null,pn=0,S0()),x}function ey(){for(;sn!==null;)jx(sn)}function ty(n,e){var t=Xn;Xn|=2;var o=Tx(),a=Nx();Nn!==n||pn!==e?(ea=null,na=me()+500,Hr(n,e)):Rr=oo(n,e);n:do try{if(Sn!==0&&sn!==null){e=sn;var c=ve;e:switch(Sn){case 1:Sn=0,ve=null,Lr(n,e,c,1);break;case 2:case 9:if(Ll(c)){Sn=0,ve=null,Mx(e);break}e=function(){Sn!==2&&Sn!==9||Nn!==n||(Sn=7),ke(n)},c.then(e,e);break n;case 3:Sn=7;break n;case 4:Sn=5;break n;case 7:Ll(c)?(Sn=0,ve=null,Mx(e)):(Sn=0,ve=null,Lr(n,e,c,7));break;case 5:var x=null;switch(sn.tag){case 26:x=sn.memoizedState;case 5:case 27:var p=sn;if(x?hs(x):p.stateNode.complete){Sn=0,ve=null;var O=p.sibling;if(O!==null)sn=O;else{var A=p.return;A!==null?(sn=A,oa(A)):sn=null}break e}}Sn=0,ve=null,Lr(n,e,c,5);break;case 6:Sn=0,ve=null,Lr(n,e,c,6);break;case 8:v2(),Dn=6;break n;default:throw Error(l(462))}}ry();break}catch(z){_x(n,z)}while(!0);return We=Ft=null,C.H=o,C.A=a,Xn=t,sn!==null?0:(Nn=null,pn=0,S0(),Dn)}function ry(){for(;sn!==null&&!_1();)jx(sn)}function jx(n){var e=nx(n.alternate,n,ct);n.memoizedProps=n.pendingProps,e===null?oa(n):sn=e}function Mx(n){var e=n,t=e.alternate;switch(e.tag){case 15:case 0:e=Fu(t,e,e.pendingProps,e.type,void 0,pn);break;case 11:e=Fu(t,e,e.pendingProps,e.type.render,e.ref,pn);break;case 5:Uc(e);default:tx(t,e),e=sn=Nl(e,ct),e=nx(t,e,ct)}n.memoizedProps=n.pendingProps,e===null?oa(n):sn=e}function Lr(n,e,t,o){We=Ft=null,Uc(e),Nr=null,vo=0;var a=e.return;try{if(Qp(n,a,e,t,pn)){Dn=1,Q0(n,Te(t,n.current)),sn=null;return}}catch(c){if(a!==null)throw sn=a,c;Dn=1,Q0(n,Te(t,n.current)),sn=null;return}e.flags&32768?(mn||o===1?n=!0:Rr||(pn&536870912)!==0?n=!1:(bt=n=!0,(o===2||o===9||o===3||o===6)&&(o=Xe.current,o!==null&&o.tag===13&&(o.flags|=16384))),Cx(e,n)):oa(e)}function oa(n){var e=n;do{if((e.flags&32768)!==0){Cx(e,bt);return}n=e.return;var t=Fp(e.alternate,e,ct);if(t!==null){sn=t;return}if(e=e.sibling,e!==null){sn=e;return}sn=e=n}while(e!==null);Dn===0&&(Dn=5)}function Cx(n,e){do{var t=Jp(n.alternate,n);if(t!==null){t.flags&=32767,sn=t;return}if(t=n.return,t!==null&&(t.flags|=32768,t.subtreeFlags=0,t.deletions=null),!e&&(n=n.sibling,n!==null)){sn=n;return}sn=n=t}while(n!==null);Dn=6,sn=null}function zx(n,e,t,o,a,c,x,p,O){n.cancelPendingCommit=null;do aa();while(kn!==0);if((Xn&6)!==0)throw Error(l(327));if(e!==null){if(e===n.current)throw Error(l(177));if(c=e.lanes|e.childLanes,c|=sc,R1(n,t,c,x,p,O),n===Nn&&(sn=Nn=null,pn=0),Ur=e,Et=n,it=t,O2=c,X2=a,vx=o,(e.subtreeFlags&10256)!==0||(e.flags&10256)!==0?(n.callbackNode=null,n.callbackPriority=0,iy(i0,function(){return Ux(),null})):(n.callbackNode=null,n.callbackPriority=0),o=(e.flags&13878)!==0,(e.subtreeFlags&13878)!==0||o){o=C.T,C.T=null,a=H.p,H.p=2,x=Xn,Xn|=4;try{Wp(n,e,t)}finally{Xn=x,H.p=a,C.T=o}}kn=1,wx(),Dx(),Rx()}}function wx(){if(kn===1){kn=0;var n=Et,e=Ur,t=(e.flags&13878)!==0;if((e.subtreeFlags&13878)!==0||t){t=C.T,C.T=null;var o=H.p;H.p=2;var a=Xn;Xn|=4;try{yx(e,n);var c=D2,x=Xl(n.containerInfo),p=c.focusedElem,O=c.selectionRange;if(x!==p&&p&&p.ownerDocument&&Ol(p.ownerDocument.documentElement,p)){if(O!==null&&cc(p)){var A=O.start,z=O.end;if(z===void 0&&(z=A),"selectionStart"in p)p.selectionStart=A,p.selectionEnd=Math.min(z,p.value.length);else{var D=p.ownerDocument||document,_=D&&D.defaultView||window;if(_.getSelection){var N=_.getSelection(),V=p.textContent.length,nn=Math.min(O.start,V),En=O.end===void 0?nn:Math.min(O.end,V);!N.extend&&nn>En&&(x=En,En=nn,nn=x);var S=dl(p,nn),v=dl(p,En);if(S&&v&&(N.rangeCount!==1||N.anchorNode!==S.node||N.anchorOffset!==S.offset||N.focusNode!==v.node||N.focusOffset!==v.offset)){var b=D.createRange();b.setStart(S.node,S.offset),N.removeAllRanges(),nn>En?(N.addRange(b),N.extend(v.node,v.offset)):(b.setEnd(v.node,v.offset),N.addRange(b))}}}}for(D=[],N=p;N=N.parentNode;)N.nodeType===1&&D.push({element:N,left:N.scrollLeft,top:N.scrollTop});for(typeof p.focus=="function"&&p.focus(),p=0;p<D.length;p++){var w=D[p];w.element.scrollLeft=w.left,w.element.scrollTop=w.top}}qa=!!w2,D2=w2=null}finally{Xn=a,H.p=o,C.T=t}}n.current=e,kn=2}}function Dx(){if(kn===2){kn=0;var n=Et,e=Ur,t=(e.flags&8772)!==0;if((e.subtreeFlags&8772)!==0||t){t=C.T,C.T=null;var o=H.p;H.p=2;var a=Xn;Xn|=4;try{ux(n,e.alternate,e)}finally{Xn=a,H.p=o,C.T=t}}kn=3}}function Rx(){if(kn===4||kn===3){kn=0,E1();var n=Et,e=Ur,t=it,o=vx;(e.subtreeFlags&10256)!==0||(e.flags&10256)!==0?kn=5:(kn=0,Ur=Et=null,Bx(n,n.pendingLanes));var a=n.pendingLanes;if(a===0&&(_t=null),Ka(t),e=e.stateNode,he&&typeof he.onCommitFiberRoot=="function")try{he.onCommitFiberRoot(ro,e,void 0,(e.current.flags&128)===128)}catch{}if(o!==null){e=C.T,a=H.p,H.p=2,C.T=null;try{for(var c=n.onRecoverableError,x=0;x<o.length;x++){var p=o[x];c(p.value,{componentStack:p.stack})}}finally{C.T=e,H.p=a}}(it&3)!==0&&aa(),ke(n),a=n.pendingLanes,(t&261930)!==0&&(a&42)!==0?n===g2?Ho++:(Ho=0,g2=n):Ho=0,Lo(0)}}function Bx(n,e){(n.pooledCacheLanes&=e)===0&&(e=n.pooledCache,e!=null&&(n.pooledCache=null,Xo(e)))}function aa(){return wx(),Dx(),Rx(),Ux()}function Ux(){if(kn!==5)return!1;var n=Et,e=O2;O2=0;var t=Ka(it),o=C.T,a=H.p;try{H.p=32>t?32:t,C.T=null,t=X2,X2=null;var c=Et,x=it;if(kn=0,Ur=Et=null,it=0,(Xn&6)!==0)throw Error(l(331));var p=Xn;if(Xn|=4,Ox(c.current),hx(c,c.current,x,t),Xn=p,Lo(0,!1),he&&typeof he.onPostCommitFiberRoot=="function")try{he.onPostCommitFiberRoot(ro,c)}catch{}return!0}finally{H.p=a,C.T=o,Bx(n,e)}}function Hx(n,e,t){e=Te(t,e),e=Pc(n.stateNode,e,2),n=Xt(n,e,2),n!==null&&(ao(n,2),ke(n))}function bn(n,e,t){if(n.tag===3)Hx(n,n,t);else for(;e!==null;){if(e.tag===3){Hx(e,n,t);break}else if(e.tag===1){var o=e.stateNode;if(typeof e.type.getDerivedStateFromError=="function"||typeof o.componentDidCatch=="function"&&(_t===null||!_t.has(o))){n=Te(t,n),t=Lu(2),o=Xt(e,t,2),o!==null&&(Ku(t,o,e,n),ao(o,2),ke(o));break}}e=e.return}}function b2(n,e,t){var o=n.pingCache;if(o===null){o=n.pingCache=new Pp;var a=new Set;o.set(e,a)}else a=o.get(e),a===void 0&&(a=new Set,o.set(e,a));a.has(t)||(h2=!0,a.add(t),n=oy.bind(null,n,e,t),e.then(n,n))}function oy(n,e,t){var o=n.pingCache;o!==null&&o.delete(e),n.pingedLanes|=n.suspendedLanes&t,n.warmLanes&=~t,Nn===n&&(pn&t)===t&&(Dn===4||Dn===3&&(pn&62914560)===pn&&300>me()-P0?(Xn&2)===0&&Hr(n,0):q2|=t,Br===pn&&(Br=0)),ke(n)}function Lx(n,e){e===0&&(e=wi()),n=Qt(n,e),n!==null&&(ao(n,e),ke(n))}function ay(n){var e=n.memoizedState,t=0;e!==null&&(t=e.retryLane),Lx(n,t)}function cy(n,e){var t=0;switch(n.tag){case 31:case 13:var o=n.stateNode,a=n.memoizedState;a!==null&&(t=a.retryLane);break;case 19:o=n.stateNode;break;case 22:o=n.stateNode._retryCache;break;default:throw Error(l(314))}o!==null&&o.delete(e),Lx(n,t)}function iy(n,e){return Ba(n,e)}var ca=null,Kr=null,A2=!1,ia=!1,_2=!1,Nt=0;function ke(n){n!==Kr&&n.next===null&&(Kr===null?ca=Kr=n:Kr=Kr.next=n),ia=!0,A2||(A2=!0,uy())}function Lo(n,e){if(!_2&&ia){_2=!0;do for(var t=!1,o=ca;o!==null;){if(n!==0){var a=o.pendingLanes;if(a===0)var c=0;else{var x=o.suspendedLanes,p=o.pingedLanes;c=(1<<31-qe(42|n)+1)-1,c&=a&~(x&~p),c=c&201326741?c&201326741|1:c?c|2:0}c!==0&&(t=!0,Gx(o,c))}else c=pn,c=s0(o,o===Nn?c:0,o.cancelPendingCommit!==null||o.timeoutHandle!==-1),(c&3)===0||oo(o,c)||(t=!0,Gx(o,c));o=o.next}while(t);_2=!1}}function ly(){Kx()}function Kx(){ia=A2=!1;var n=0;Nt!==0&&Oy()&&(n=Nt);for(var e=me(),t=null,o=ca;o!==null;){var a=o.next,c=Yx(o,e);c===0?(o.next=null,t===null?ca=a:t.next=a,a===null&&(Kr=t)):(t=o,(n!==0||(c&3)!==0)&&(ia=!0)),o=a}kn!==0&&kn!==5||Lo(n),Nt!==0&&(Nt=0)}function Yx(n,e){for(var t=n.suspendedLanes,o=n.pingedLanes,a=n.expirationTimes,c=n.pendingLanes&-62914561;0<c;){var x=31-qe(c),p=1<<x,O=a[x];O===-1?((p&t)===0||(p&o)!==0)&&(a[x]=D1(p,e)):O<=e&&(n.expiredLanes|=p),c&=~p}if(e=Nn,t=pn,t=s0(n,n===e?t:0,n.cancelPendingCommit!==null||n.timeoutHandle!==-1),o=n.callbackNode,t===0||n===e&&(Sn===2||Sn===9)||n.cancelPendingCommit!==null)return o!==null&&o!==null&&Ua(o),n.callbackNode=null,n.callbackPriority=0;if((t&3)===0||oo(n,t)){if(e=t&-t,e===n.callbackPriority)return e;switch(o!==null&&Ua(o),Ka(t)){case 2:case 8:t=Ci;break;case 32:t=i0;break;case 268435456:t=zi;break;default:t=i0}return o=kx.bind(null,n),t=Ba(t,o),n.callbackPriority=e,n.callbackNode=t,e}return o!==null&&o!==null&&Ua(o),n.callbackPriority=2,n.callbackNode=null,2}function kx(n,e){if(kn!==0&&kn!==5)return n.callbackNode=null,n.callbackPriority=0,null;var t=n.callbackNode;if(aa()&&n.callbackNode!==t)return null;var o=pn;return o=s0(n,n===Nn?o:0,n.cancelPendingCommit!==null||n.timeoutHandle!==-1),o===0?null:(bx(n,o,e),Yx(n,me()),n.callbackNode!=null&&n.callbackNode===t?kx.bind(null,n):null)}function Gx(n,e){if(aa())return null;bx(n,e,!0)}function uy(){gy(function(){(Xn&6)!==0?Ba(Mi,ly):Kx()})}function E2(){if(Nt===0){var n=_r;n===0&&(n=l0,l0<<=1,(l0&261888)===0&&(l0=256)),Nt=n}return Nt}function Qx(n){return n==null||typeof n=="symbol"||typeof n=="boolean"?null:typeof n=="function"?n:m0(""+n)}function Vx(n,e){var t=e.ownerDocument.createElement("input");return t.name=e.name,t.value=e.value,n.id&&t.setAttribute("form",n.id),e.parentNode.insertBefore(t,e),n=new FormData(n),t.parentNode.removeChild(t),n}function xy(n,e,t,o,a){if(e==="submit"&&t&&t.stateNode===a){var c=Qx((a[ce]||null).action),x=o.submitter;x&&(e=(e=x[ce]||null)?Qx(e.formAction):x.getAttribute("formAction"),e!==null&&(c=e,x=null));var p=new O0("action","action",null,o,a);n.push({event:p,listeners:[{instance:null,listener:function(){if(o.defaultPrevented){if(Nt!==0){var O=x?Vx(a,x):new FormData(a);Zc(t,{pending:!0,data:O,method:a.method,action:c},null,O)}}else typeof c=="function"&&(p.preventDefault(),O=x?Vx(a,x):new FormData(a),Zc(t,{pending:!0,data:O,method:a.method,action:c},c,O))},currentTarget:a}]})}}for(var T2=0;T2<xc.length;T2++){var N2=xc[T2],sy=N2.toLowerCase(),fy=N2[0].toUpperCase()+N2.slice(1);Re(sy,"on"+fy)}Re(Sl,"onAnimationEnd"),Re(bl,"onAnimationIteration"),Re(Al,"onAnimationStart"),Re("dblclick","onDoubleClick"),Re("focusin","onFocus"),Re("focusout","onBlur"),Re(Tp,"onTransitionRun"),Re(Np,"onTransitionStart"),Re(jp,"onTransitionCancel"),Re(_l,"onTransitionEnd"),fr("onMouseEnter",["mouseout","mouseover"]),fr("onMouseLeave",["mouseout","mouseover"]),fr("onPointerEnter",["pointerout","pointerover"]),fr("onPointerLeave",["pointerout","pointerover"]),Kt("onChange","change click focusin focusout input keydown keyup selectionchange".split(" ")),Kt("onSelect","focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange".split(" ")),Kt("onBeforeInput",["compositionend","keypress","textInput","paste"]),Kt("onCompositionEnd","compositionend focusout keydown keypress keyup mousedown".split(" ")),Kt("onCompositionStart","compositionstart focusout keydown keypress keyup mousedown".split(" ")),Kt("onCompositionUpdate","compositionupdate focusout keydown keypress keyup mousedown".split(" "));var Ko="abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting".split(" "),py=new Set("beforetoggle cancel close invalid load scroll scrollend toggle".split(" ").concat(Ko));function Zx(n,e){e=(e&4)!==0;for(var t=0;t<n.length;t++){var o=n[t],a=o.event;o=o.listeners;n:{var c=void 0;if(e)for(var x=o.length-1;0<=x;x--){var p=o[x],O=p.instance,A=p.currentTarget;if(p=p.listener,O!==c&&a.isPropagationStopped())break n;c=p,a.currentTarget=A;try{c(a)}catch(z){v0(z)}a.currentTarget=null,c=O}else for(x=0;x<o.length;x++){if(p=o[x],O=p.instance,A=p.currentTarget,p=p.listener,O!==c&&a.isPropagationStopped())break n;c=p,a.currentTarget=A;try{c(a)}catch(z){v0(z)}a.currentTarget=null,c=O}}}}function fn(n,e){var t=e[Ya];t===void 0&&(t=e[Ya]=new Set);var o=n+"__bubble";t.has(o)||(Fx(e,n,2,!1),t.add(o))}function j2(n,e,t){var o=0;e&&(o|=4),Fx(t,n,o,e)}var la="_reactListening"+Math.random().toString(36).slice(2);function M2(n){if(!n[la]){n[la]=!0,Ki.forEach(function(t){t!=="selectionchange"&&(py.has(t)||j2(t,!1,n),j2(t,!0,n))});var e=n.nodeType===9?n:n.ownerDocument;e===null||e[la]||(e[la]=!0,j2("selectionchange",!1,e))}}function Fx(n,e,t,o){switch(Ss(e)){case 2:var a=Ky;break;case 8:a=Yy;break;default:a=V2}t=a.bind(null,e,t,n),a=void 0,!$a||e!=="touchstart"&&e!=="touchmove"&&e!=="wheel"||(a=!0),o?a!==void 0?n.addEventListener(e,t,{capture:!0,passive:a}):n.addEventListener(e,t,!0):a!==void 0?n.addEventListener(e,t,{passive:a}):n.addEventListener(e,t,!1)}function C2(n,e,t,o,a){var c=o;if((e&1)===0&&(e&2)===0&&o!==null)n:for(;;){if(o===null)return;var x=o.tag;if(x===3||x===4){var p=o.stateNode.containerInfo;if(p===a)break;if(x===4)for(x=o.return;x!==null;){var O=x.tag;if((O===3||O===4)&&x.stateNode.containerInfo===a)return;x=x.return}for(;p!==null;){if(x=ur(p),x===null)return;if(O=x.tag,O===5||O===6||O===26||O===27){o=c=x;continue n}p=p.parentNode}}o=o.return}Pi(function(){var A=c,z=Ja(t),D=[];n:{var _=El.get(n);if(_!==void 0){var N=O0,V=n;switch(n){case"keypress":if(q0(t)===0)break n;case"keydown":case"keyup":N=cp;break;case"focusin":V="focus",N=ec;break;case"focusout":V="blur",N=ec;break;case"beforeblur":case"afterblur":N=ec;break;case"click":if(t.button===2)break n;case"auxclick":case"dblclick":case"mousedown":case"mousemove":case"mouseup":case"mouseout":case"mouseover":case"contextmenu":N=tl;break;case"drag":case"dragend":case"dragenter":case"dragexit":case"dragleave":case"dragover":case"dragstart":case"drop":N=F1;break;case"touchcancel":case"touchend":case"touchmove":case"touchstart":N=up;break;case Sl:case bl:case Al:N=$1;break;case _l:N=sp;break;case"scroll":case"scrollend":N=V1;break;case"wheel":N=pp;break;case"copy":case"cut":case"paste":N=P1;break;case"gotpointercapture":case"lostpointercapture":case"pointercancel":case"pointerdown":case"pointermove":case"pointerout":case"pointerover":case"pointerup":N=ol;break;case"toggle":case"beforetoggle":N=mp}var nn=(e&4)!==0,En=!nn&&(n==="scroll"||n==="scrollend"),S=nn?_!==null?_+"Capture":null:_;nn=[];for(var v=A,b;v!==null;){var w=v;if(b=w.stateNode,w=w.tag,w!==5&&w!==26&&w!==27||b===null||S===null||(w=lo(v,S),w!=null&&nn.push(Yo(v,w,b))),En)break;v=v.return}0<nn.length&&(_=new N(_,V,null,t,z),D.push({event:_,listeners:nn}))}}if((e&7)===0){n:{if(_=n==="mouseover"||n==="pointerover",N=n==="mouseout"||n==="pointerout",_&&t!==Fa&&(V=t.relatedTarget||t.fromElement)&&(ur(V)||V[lr]))break n;if((N||_)&&(_=z.window===z?z:(_=z.ownerDocument)?_.defaultView||_.parentWindow:window,N?(V=t.relatedTarget||t.toElement,N=A,V=V?ur(V):null,V!==null&&(En=m(V),nn=V.tag,V!==En||nn!==5&&nn!==27&&nn!==6)&&(V=null)):(N=null,V=A),N!==V)){if(nn=tl,w="onMouseLeave",S="onMouseEnter",v="mouse",(n==="pointerout"||n==="pointerover")&&(nn=ol,w="onPointerLeave",S="onPointerEnter",v="pointer"),En=N==null?_:io(N),b=V==null?_:io(V),_=new nn(w,v+"leave",N,t,z),_.target=En,_.relatedTarget=b,w=null,ur(z)===A&&(nn=new nn(S,v+"enter",V,t,z),nn.target=b,nn.relatedTarget=En,w=nn),En=w,N&&V)e:{for(nn=yy,S=N,v=V,b=0,w=S;w;w=nn(w))b++;w=0;for(var P=v;P;P=nn(P))w++;for(;0<b-w;)S=nn(S),b--;for(;0<w-b;)v=nn(v),w--;for(;b--;){if(S===v||v!==null&&S===v.alternate){nn=S;break e}S=nn(S),v=nn(v)}nn=null}else nn=null;N!==null&&Jx(D,_,N,nn,!1),V!==null&&En!==null&&Jx(D,En,V,nn,!0)}}n:{if(_=A?io(A):window,N=_.nodeName&&_.nodeName.toLowerCase(),N==="select"||N==="input"&&_.type==="file")var dn=fl;else if(xl(_))if(pl)dn=Ap;else{dn=Sp;var F=vp}else N=_.nodeName,!N||N.toLowerCase()!=="input"||_.type!=="checkbox"&&_.type!=="radio"?A&&Za(A.elementType)&&(dn=fl):dn=bp;if(dn&&(dn=dn(n,A))){sl(D,dn,t,z);break n}F&&F(n,_,A),n==="focusout"&&A&&_.type==="number"&&A.memoizedProps.value!=null&&Va(_,"number",_.value)}switch(F=A?io(A):window,n){case"focusin":(xl(F)||F.contentEditable==="true")&&(dr=F,ic=A,ho=null);break;case"focusout":ho=ic=dr=null;break;case"mousedown":lc=!0;break;case"contextmenu":case"mouseup":case"dragend":lc=!1,gl(D,t,z);break;case"selectionchange":if(Ep)break;case"keydown":case"keyup":gl(D,t,z)}var ln;if(rc)n:{switch(n){case"compositionstart":var yn="onCompositionStart";break n;case"compositionend":yn="onCompositionEnd";break n;case"compositionupdate":yn="onCompositionUpdate";break n}yn=void 0}else qr?ll(n,t)&&(yn="onCompositionEnd"):n==="keydown"&&t.keyCode===229&&(yn="onCompositionStart");yn&&(al&&t.locale!=="ko"&&(qr||yn!=="onCompositionStart"?yn==="onCompositionEnd"&&qr&&(ln=nl()):(pt=z,Ia="value"in pt?pt.value:pt.textContent,qr=!0)),F=ua(A,yn),0<F.length&&(yn=new rl(yn,n,null,t,z),D.push({event:yn,listeners:F}),ln?yn.data=ln:(ln=ul(t),ln!==null&&(yn.data=ln)))),(ln=qp?dp(n,t):Op(n,t))&&(yn=ua(A,"onBeforeInput"),0<yn.length&&(F=new rl("onBeforeInput","beforeinput",null,t,z),D.push({event:F,listeners:yn}),F.data=ln)),xy(D,n,A,t,z)}Zx(D,e)})}function Yo(n,e,t){return{instance:n,listener:e,currentTarget:t}}function ua(n,e){for(var t=e+"Capture",o=[];n!==null;){var a=n,c=a.stateNode;if(a=a.tag,a!==5&&a!==26&&a!==27||c===null||(a=lo(n,t),a!=null&&o.unshift(Yo(n,a,c)),a=lo(n,e),a!=null&&o.push(Yo(n,a,c))),n.tag===3)return o;n=n.return}return[]}function yy(n){if(n===null)return null;do n=n.return;while(n&&n.tag!==5&&n.tag!==27);return n||null}function Jx(n,e,t,o,a){for(var c=e._reactName,x=[];t!==null&&t!==o;){var p=t,O=p.alternate,A=p.stateNode;if(p=p.tag,O!==null&&O===o)break;p!==5&&p!==26&&p!==27||A===null||(O=A,a?(A=lo(t,c),A!=null&&x.unshift(Yo(t,A,O))):a||(A=lo(t,c),A!=null&&x.push(Yo(t,A,O)))),t=t.return}x.length!==0&&n.push({event:e,listeners:x})}var my=/\r\n?/g,hy=/\u0000|\uFFFD/g;function Wx(n){return(typeof n=="string"?n:""+n).replace(my,`
+`).replace(hy,"")}function $x(n,e){return e=Wx(e),Wx(n)===e}function _n(n,e,t,o,a,c){switch(t){case"children":typeof o=="string"?e==="body"||e==="textarea"&&o===""||yr(n,o):(typeof o=="number"||typeof o=="bigint")&&e!=="body"&&yr(n,""+o);break;case"className":p0(n,"class",o);break;case"tabIndex":p0(n,"tabindex",o);break;case"dir":case"role":case"viewBox":case"width":case"height":p0(n,t,o);break;case"style":$i(n,o,c);break;case"data":if(e!=="object"){p0(n,"data",o);break}case"src":case"href":if(o===""&&(e!=="a"||t!=="href")){n.removeAttribute(t);break}if(o==null||typeof o=="function"||typeof o=="symbol"||typeof o=="boolean"){n.removeAttribute(t);break}o=m0(""+o),n.setAttribute(t,o);break;case"action":case"formAction":if(typeof o=="function"){n.setAttribute(t,"javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')");break}else typeof c=="function"&&(t==="formAction"?(e!=="input"&&_n(n,e,"name",a.name,a,null),_n(n,e,"formEncType",a.formEncType,a,null),_n(n,e,"formMethod",a.formMethod,a,null),_n(n,e,"formTarget",a.formTarget,a,null)):(_n(n,e,"encType",a.encType,a,null),_n(n,e,"method",a.method,a,null),_n(n,e,"target",a.target,a,null)));if(o==null||typeof o=="symbol"||typeof o=="boolean"){n.removeAttribute(t);break}o=m0(""+o),n.setAttribute(t,o);break;case"onClick":o!=null&&(n.onclick=Ve);break;case"onScroll":o!=null&&fn("scroll",n);break;case"onScrollEnd":o!=null&&fn("scrollend",n);break;case"dangerouslySetInnerHTML":if(o!=null){if(typeof o!="object"||!("__html"in o))throw Error(l(61));if(t=o.__html,t!=null){if(a.children!=null)throw Error(l(60));n.innerHTML=t}}break;case"multiple":n.multiple=o&&typeof o!="function"&&typeof o!="symbol";break;case"muted":n.muted=o&&typeof o!="function"&&typeof o!="symbol";break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"defaultValue":case"defaultChecked":case"innerHTML":case"ref":break;case"autoFocus":break;case"xlinkHref":if(o==null||typeof o=="function"||typeof o=="boolean"||typeof o=="symbol"){n.removeAttribute("xlink:href");break}t=m0(""+o),n.setAttributeNS("http://www.w3.org/1999/xlink","xlink:href",t);break;case"contentEditable":case"spellCheck":case"draggable":case"value":case"autoReverse":case"externalResourcesRequired":case"focusable":case"preserveAlpha":o!=null&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,""+o):n.removeAttribute(t);break;case"inert":case"allowFullScreen":case"async":case"autoPlay":case"controls":case"default":case"defer":case"disabled":case"disablePictureInPicture":case"disableRemotePlayback":case"formNoValidate":case"hidden":case"loop":case"noModule":case"noValidate":case"open":case"playsInline":case"readOnly":case"required":case"reversed":case"scoped":case"seamless":case"itemScope":o&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,""):n.removeAttribute(t);break;case"capture":case"download":o===!0?n.setAttribute(t,""):o!==!1&&o!=null&&typeof o!="function"&&typeof o!="symbol"?n.setAttribute(t,o):n.removeAttribute(t);break;case"cols":case"rows":case"size":case"span":o!=null&&typeof o!="function"&&typeof o!="symbol"&&!isNaN(o)&&1<=o?n.setAttribute(t,o):n.removeAttribute(t);break;case"rowSpan":case"start":o==null||typeof o=="function"||typeof o=="symbol"||isNaN(o)?n.removeAttribute(t):n.setAttribute(t,o);break;case"popover":fn("beforetoggle",n),fn("toggle",n),f0(n,"popover",o);break;case"xlinkActuate":Qe(n,"http://www.w3.org/1999/xlink","xlink:actuate",o);break;case"xlinkArcrole":Qe(n,"http://www.w3.org/1999/xlink","xlink:arcrole",o);break;case"xlinkRole":Qe(n,"http://www.w3.org/1999/xlink","xlink:role",o);break;case"xlinkShow":Qe(n,"http://www.w3.org/1999/xlink","xlink:show",o);break;case"xlinkTitle":Qe(n,"http://www.w3.org/1999/xlink","xlink:title",o);break;case"xlinkType":Qe(n,"http://www.w3.org/1999/xlink","xlink:type",o);break;case"xmlBase":Qe(n,"http://www.w3.org/XML/1998/namespace","xml:base",o);break;case"xmlLang":Qe(n,"http://www.w3.org/XML/1998/namespace","xml:lang",o);break;case"xmlSpace":Qe(n,"http://www.w3.org/XML/1998/namespace","xml:space",o);break;case"is":f0(n,"is",o);break;case"innerText":case"textContent":break;default:(!(2<t.length)||t[0]!=="o"&&t[0]!=="O"||t[1]!=="n"&&t[1]!=="N")&&(t=G1.get(t)||t,f0(n,t,o))}}function z2(n,e,t,o,a,c){switch(t){case"style":$i(n,o,c);break;case"dangerouslySetInnerHTML":if(o!=null){if(typeof o!="object"||!("__html"in o))throw Error(l(61));if(t=o.__html,t!=null){if(a.children!=null)throw Error(l(60));n.innerHTML=t}}break;case"children":typeof o=="string"?yr(n,o):(typeof o=="number"||typeof o=="bigint")&&yr(n,""+o);break;case"onScroll":o!=null&&fn("scroll",n);break;case"onScrollEnd":o!=null&&fn("scrollend",n);break;case"onClick":o!=null&&(n.onclick=Ve);break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"innerHTML":case"ref":break;case"innerText":case"textContent":break;default:if(!Yi.hasOwnProperty(t))n:{if(t[0]==="o"&&t[1]==="n"&&(a=t.endsWith("Capture"),e=t.slice(2,a?t.length-7:void 0),c=n[ce]||null,c=c!=null?c[t]:null,typeof c=="function"&&n.removeEventListener(e,c,a),typeof o=="function")){typeof c!="function"&&c!==null&&(t in n?n[t]=null:n.hasAttribute(t)&&n.removeAttribute(t)),n.addEventListener(e,o,a);break n}t in n?n[t]=o:o===!0?n.setAttribute(t,""):f0(n,t,o)}}}function $n(n,e,t){switch(e){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"img":fn("error",n),fn("load",n);var o=!1,a=!1,c;for(c in t)if(t.hasOwnProperty(c)){var x=t[c];if(x!=null)switch(c){case"src":o=!0;break;case"srcSet":a=!0;break;case"children":case"dangerouslySetInnerHTML":throw Error(l(137,e));default:_n(n,e,c,x,t,null)}}a&&_n(n,e,"srcSet",t.srcSet,t,null),o&&_n(n,e,"src",t.src,t,null);return;case"input":fn("invalid",n);var p=c=x=a=null,O=null,A=null;for(o in t)if(t.hasOwnProperty(o)){var z=t[o];if(z!=null)switch(o){case"name":a=z;break;case"type":x=z;break;case"checked":O=z;break;case"defaultChecked":A=z;break;case"value":c=z;break;case"defaultValue":p=z;break;case"children":case"dangerouslySetInnerHTML":if(z!=null)throw Error(l(137,e));break;default:_n(n,e,o,z,t,null)}}Zi(n,c,p,O,A,x,a,!1);return;case"select":fn("invalid",n),o=x=c=null;for(a in t)if(t.hasOwnProperty(a)&&(p=t[a],p!=null))switch(a){case"value":c=p;break;case"defaultValue":x=p;break;case"multiple":o=p;default:_n(n,e,a,p,t,null)}e=c,t=x,n.multiple=!!o,e!=null?pr(n,!!o,e,!1):t!=null&&pr(n,!!o,t,!0);return;case"textarea":fn("invalid",n),c=a=o=null;for(x in t)if(t.hasOwnProperty(x)&&(p=t[x],p!=null))switch(x){case"value":o=p;break;case"defaultValue":a=p;break;case"children":c=p;break;case"dangerouslySetInnerHTML":if(p!=null)throw Error(l(91));break;default:_n(n,e,x,p,t,null)}Ji(n,o,a,c);return;case"option":for(O in t)if(t.hasOwnProperty(O)&&(o=t[O],o!=null))switch(O){case"selected":n.selected=o&&typeof o!="function"&&typeof o!="symbol";break;default:_n(n,e,O,o,t,null)}return;case"dialog":fn("beforetoggle",n),fn("toggle",n),fn("cancel",n),fn("close",n);break;case"iframe":case"object":fn("load",n);break;case"video":case"audio":for(o=0;o<Ko.length;o++)fn(Ko[o],n);break;case"image":fn("error",n),fn("load",n);break;case"details":fn("toggle",n);break;case"embed":case"source":case"link":fn("error",n),fn("load",n);case"area":case"base":case"br":case"col":case"hr":case"keygen":case"meta":case"param":case"track":case"wbr":case"menuitem":for(A in t)if(t.hasOwnProperty(A)&&(o=t[A],o!=null))switch(A){case"children":case"dangerouslySetInnerHTML":throw Error(l(137,e));default:_n(n,e,A,o,t,null)}return;default:if(Za(e)){for(z in t)t.hasOwnProperty(z)&&(o=t[z],o!==void 0&&z2(n,e,z,o,t,void 0));return}}for(p in t)t.hasOwnProperty(p)&&(o=t[p],o!=null&&_n(n,e,p,o,t,null))}function qy(n,e,t,o){switch(e){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"input":var a=null,c=null,x=null,p=null,O=null,A=null,z=null;for(N in t){var D=t[N];if(t.hasOwnProperty(N)&&D!=null)switch(N){case"checked":break;case"value":break;case"defaultValue":O=D;default:o.hasOwnProperty(N)||_n(n,e,N,null,o,D)}}for(var _ in o){var N=o[_];if(D=t[_],o.hasOwnProperty(_)&&(N!=null||D!=null))switch(_){case"type":c=N;break;case"name":a=N;break;case"checked":A=N;break;case"defaultChecked":z=N;break;case"value":x=N;break;case"defaultValue":p=N;break;case"children":case"dangerouslySetInnerHTML":if(N!=null)throw Error(l(137,e));break;default:N!==D&&_n(n,e,_,N,o,D)}}Qa(n,x,p,O,A,z,c,a);return;case"select":N=x=p=_=null;for(c in t)if(O=t[c],t.hasOwnProperty(c)&&O!=null)switch(c){case"value":break;case"multiple":N=O;default:o.hasOwnProperty(c)||_n(n,e,c,null,o,O)}for(a in o)if(c=o[a],O=t[a],o.hasOwnProperty(a)&&(c!=null||O!=null))switch(a){case"value":_=c;break;case"defaultValue":p=c;break;case"multiple":x=c;default:c!==O&&_n(n,e,a,c,o,O)}e=p,t=x,o=N,_!=null?pr(n,!!t,_,!1):!!o!=!!t&&(e!=null?pr(n,!!t,e,!0):pr(n,!!t,t?[]:"",!1));return;case"textarea":N=_=null;for(p in t)if(a=t[p],t.hasOwnProperty(p)&&a!=null&&!o.hasOwnProperty(p))switch(p){case"value":break;case"children":break;default:_n(n,e,p,null,o,a)}for(x in o)if(a=o[x],c=t[x],o.hasOwnProperty(x)&&(a!=null||c!=null))switch(x){case"value":_=a;break;case"defaultValue":N=a;break;case"children":break;case"dangerouslySetInnerHTML":if(a!=null)throw Error(l(91));break;default:a!==c&&_n(n,e,x,a,o,c)}Fi(n,_,N);return;case"option":for(var V in t)if(_=t[V],t.hasOwnProperty(V)&&_!=null&&!o.hasOwnProperty(V))switch(V){case"selected":n.selected=!1;break;default:_n(n,e,V,null,o,_)}for(O in o)if(_=o[O],N=t[O],o.hasOwnProperty(O)&&_!==N&&(_!=null||N!=null))switch(O){case"selected":n.selected=_&&typeof _!="function"&&typeof _!="symbol";break;default:_n(n,e,O,_,o,N)}return;case"img":case"link":case"area":case"base":case"br":case"col":case"embed":case"hr":case"keygen":case"meta":case"param":case"source":case"track":case"wbr":case"menuitem":for(var nn in t)_=t[nn],t.hasOwnProperty(nn)&&_!=null&&!o.hasOwnProperty(nn)&&_n(n,e,nn,null,o,_);for(A in o)if(_=o[A],N=t[A],o.hasOwnProperty(A)&&_!==N&&(_!=null||N!=null))switch(A){case"children":case"dangerouslySetInnerHTML":if(_!=null)throw Error(l(137,e));break;default:_n(n,e,A,_,o,N)}return;default:if(Za(e)){for(var En in t)_=t[En],t.hasOwnProperty(En)&&_!==void 0&&!o.hasOwnProperty(En)&&z2(n,e,En,void 0,o,_);for(z in o)_=o[z],N=t[z],!o.hasOwnProperty(z)||_===N||_===void 0&&N===void 0||z2(n,e,z,_,o,N);return}}for(var S in t)_=t[S],t.hasOwnProperty(S)&&_!=null&&!o.hasOwnProperty(S)&&_n(n,e,S,null,o,_);for(D in o)_=o[D],N=t[D],!o.hasOwnProperty(D)||_===N||_==null&&N==null||_n(n,e,D,_,o,N)}function Ix(n){switch(n){case"css":case"script":case"font":case"img":case"image":case"input":case"link":return!0;default:return!1}}function dy(){if(typeof performance.getEntriesByType=="function"){for(var n=0,e=0,t=performance.getEntriesByType("resource"),o=0;o<t.length;o++){var a=t[o],c=a.transferSize,x=a.initiatorType,p=a.duration;if(c&&p&&Ix(x)){for(x=0,p=a.responseEnd,o+=1;o<t.length;o++){var O=t[o],A=O.startTime;if(A>p)break;var z=O.transferSize,D=O.initiatorType;z&&Ix(D)&&(O=O.responseEnd,x+=z*(O<p?1:(p-A)/(O-A)))}if(--o,e+=8*(c+x)/(a.duration/1e3),n++,10<n)break}}if(0<n)return e/n/1e6}return navigator.connection&&(n=navigator.connection.downlink,typeof n=="number")?n:5}var w2=null,D2=null;function xa(n){return n.nodeType===9?n:n.ownerDocument}function Px(n){switch(n){case"http://www.w3.org/2000/svg":return 1;case"http://www.w3.org/1998/Math/MathML":return 2;default:return 0}}function ns(n,e){if(n===0)switch(e){case"svg":return 1;case"math":return 2;default:return 0}return n===1&&e==="foreignObject"?0:n}function R2(n,e){return n==="textarea"||n==="noscript"||typeof e.children=="string"||typeof e.children=="number"||typeof e.children=="bigint"||typeof e.dangerouslySetInnerHTML=="object"&&e.dangerouslySetInnerHTML!==null&&e.dangerouslySetInnerHTML.__html!=null}var B2=null;function Oy(){var n=window.event;return n&&n.type==="popstate"?n===B2?!1:(B2=n,!0):(B2=null,!1)}var es=typeof setTimeout=="function"?setTimeout:void 0,Xy=typeof clearTimeout=="function"?clearTimeout:void 0,ts=typeof Promise=="function"?Promise:void 0,gy=typeof queueMicrotask=="function"?queueMicrotask:typeof ts<"u"?function(n){return ts.resolve(null).then(n).catch(vy)}:es;function vy(n){setTimeout(function(){throw n})}function jt(n){return n==="head"}function rs(n,e){var t=e,o=0;do{var a=t.nextSibling;if(n.removeChild(t),a&&a.nodeType===8)if(t=a.data,t==="/$"||t==="/&"){if(o===0){n.removeChild(a),Qr(e);return}o--}else if(t==="$"||t==="$?"||t==="$~"||t==="$!"||t==="&")o++;else if(t==="html")ko(n.ownerDocument.documentElement);else if(t==="head"){t=n.ownerDocument.head,ko(t);for(var c=t.firstChild;c;){var x=c.nextSibling,p=c.nodeName;c[co]||p==="SCRIPT"||p==="STYLE"||p==="LINK"&&c.rel.toLowerCase()==="stylesheet"||t.removeChild(c),c=x}}else t==="body"&&ko(n.ownerDocument.body);t=a}while(t);Qr(e)}function os(n,e){var t=n;n=0;do{var o=t.nextSibling;if(t.nodeType===1?e?(t._stashedDisplay=t.style.display,t.style.display="none"):(t.style.display=t._stashedDisplay||"",t.getAttribute("style")===""&&t.removeAttribute("style")):t.nodeType===3&&(e?(t._stashedText=t.nodeValue,t.nodeValue=""):t.nodeValue=t._stashedText||""),o&&o.nodeType===8)if(t=o.data,t==="/$"){if(n===0)break;n--}else t!=="$"&&t!=="$?"&&t!=="$~"&&t!=="$!"||n++;t=o}while(t)}function U2(n){var e=n.firstChild;for(e&&e.nodeType===10&&(e=e.nextSibling);e;){var t=e;switch(e=e.nextSibling,t.nodeName){case"HTML":case"HEAD":case"BODY":U2(t),ka(t);continue;case"SCRIPT":case"STYLE":continue;case"LINK":if(t.rel.toLowerCase()==="stylesheet")continue}n.removeChild(t)}}function Sy(n,e,t,o){for(;n.nodeType===1;){var a=t;if(n.nodeName.toLowerCase()!==e.toLowerCase()){if(!o&&(n.nodeName!=="INPUT"||n.type!=="hidden"))break}else if(o){if(!n[co])switch(e){case"meta":if(!n.hasAttribute("itemprop"))break;return n;case"link":if(c=n.getAttribute("rel"),c==="stylesheet"&&n.hasAttribute("data-precedence"))break;if(c!==a.rel||n.getAttribute("href")!==(a.href==null||a.href===""?null:a.href)||n.getAttribute("crossorigin")!==(a.crossOrigin==null?null:a.crossOrigin)||n.getAttribute("title")!==(a.title==null?null:a.title))break;return n;case"style":if(n.hasAttribute("data-precedence"))break;return n;case"script":if(c=n.getAttribute("src"),(c!==(a.src==null?null:a.src)||n.getAttribute("type")!==(a.type==null?null:a.type)||n.getAttribute("crossorigin")!==(a.crossOrigin==null?null:a.crossOrigin))&&c&&n.hasAttribute("async")&&!n.hasAttribute("itemprop"))break;return n;default:return n}}else if(e==="input"&&n.type==="hidden"){var c=a.name==null?null:""+a.name;if(a.type==="hidden"&&n.getAttribute("name")===c)return n}else return n;if(n=ze(n.nextSibling),n===null)break}return null}function by(n,e,t){if(e==="")return null;for(;n.nodeType!==3;)if((n.nodeType!==1||n.nodeName!=="INPUT"||n.type!=="hidden")&&!t||(n=ze(n.nextSibling),n===null))return null;return n}function as(n,e){for(;n.nodeType!==8;)if((n.nodeType!==1||n.nodeName!=="INPUT"||n.type!=="hidden")&&!e||(n=ze(n.nextSibling),n===null))return null;return n}function H2(n){return n.data==="$?"||n.data==="$~"}function L2(n){return n.data==="$!"||n.data==="$?"&&n.ownerDocument.readyState!=="loading"}function Ay(n,e){var t=n.ownerDocument;if(n.data==="$~")n._reactRetry=e;else if(n.data!=="$?"||t.readyState!=="loading")e();else{var o=function(){e(),t.removeEventListener("DOMContentLoaded",o)};t.addEventListener("DOMContentLoaded",o),n._reactRetry=o}}function ze(n){for(;n!=null;n=n.nextSibling){var e=n.nodeType;if(e===1||e===3)break;if(e===8){if(e=n.data,e==="$"||e==="$!"||e==="$?"||e==="$~"||e==="&"||e==="F!"||e==="F")break;if(e==="/$"||e==="/&")return null}}return n}var K2=null;function cs(n){n=n.nextSibling;for(var e=0;n;){if(n.nodeType===8){var t=n.data;if(t==="/$"||t==="/&"){if(e===0)return ze(n.nextSibling);e--}else t!=="$"&&t!=="$!"&&t!=="$?"&&t!=="$~"&&t!=="&"||e++}n=n.nextSibling}return null}function is(n){n=n.previousSibling;for(var e=0;n;){if(n.nodeType===8){var t=n.data;if(t==="$"||t==="$!"||t==="$?"||t==="$~"||t==="&"){if(e===0)return n;e--}else t!=="/$"&&t!=="/&"||e++}n=n.previousSibling}return null}function ls(n,e,t){switch(e=xa(t),n){case"html":if(n=e.documentElement,!n)throw Error(l(452));return n;case"head":if(n=e.head,!n)throw Error(l(453));return n;case"body":if(n=e.body,!n)throw Error(l(454));return n;default:throw Error(l(451))}}function ko(n){for(var e=n.attributes;e.length;)n.removeAttributeNode(e[0]);ka(n)}var we=new Map,us=new Set;function sa(n){return typeof n.getRootNode=="function"?n.getRootNode():n.nodeType===9?n:n.ownerDocument}var lt=H.d;H.d={f:_y,r:Ey,D:Ty,C:Ny,L:jy,m:My,X:zy,S:Cy,M:wy};function _y(){var n=lt.f(),e=ta();return n||e}function Ey(n){var e=xr(n);e!==null&&e.tag===5&&e.type==="form"?_u(e):lt.r(n)}var Yr=typeof document>"u"?null:document;function xs(n,e,t){var o=Yr;if(o&&typeof e=="string"&&e){var a=_e(e);a='link[rel="'+n+'"][href="'+a+'"]',typeof t=="string"&&(a+='[crossorigin="'+t+'"]'),us.has(a)||(us.add(a),n={rel:n,crossOrigin:t,href:e},o.querySelector(a)===null&&(e=o.createElement("link"),$n(e,"link",n),Qn(e),o.head.appendChild(e)))}}function Ty(n){lt.D(n),xs("dns-prefetch",n,null)}function Ny(n,e){lt.C(n,e),xs("preconnect",n,e)}function jy(n,e,t){lt.L(n,e,t);var o=Yr;if(o&&n&&e){var a='link[rel="preload"][as="'+_e(e)+'"]';e==="image"&&t&&t.imageSrcSet?(a+='[imagesrcset="'+_e(t.imageSrcSet)+'"]',typeof t.imageSizes=="string"&&(a+='[imagesizes="'+_e(t.imageSizes)+'"]')):a+='[href="'+_e(n)+'"]';var c=a;switch(e){case"style":c=kr(n);break;case"script":c=Gr(n)}we.has(c)||(n=g({rel:"preload",href:e==="image"&&t&&t.imageSrcSet?void 0:n,as:e},t),we.set(c,n),o.querySelector(a)!==null||e==="style"&&o.querySelector(Go(c))||e==="script"&&o.querySelector(Qo(c))||(e=o.createElement("link"),$n(e,"link",n),Qn(e),o.head.appendChild(e)))}}function My(n,e){lt.m(n,e);var t=Yr;if(t&&n){var o=e&&typeof e.as=="string"?e.as:"script",a='link[rel="modulepreload"][as="'+_e(o)+'"][href="'+_e(n)+'"]',c=a;switch(o){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":c=Gr(n)}if(!we.has(c)&&(n=g({rel:"modulepreload",href:n},e),we.set(c,n),t.querySelector(a)===null)){switch(o){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":if(t.querySelector(Qo(c)))return}o=t.createElement("link"),$n(o,"link",n),Qn(o),t.head.appendChild(o)}}}function Cy(n,e,t){lt.S(n,e,t);var o=Yr;if(o&&n){var a=sr(o).hoistableStyles,c=kr(n);e=e||"default";var x=a.get(c);if(!x){var p={loading:0,preload:null};if(x=o.querySelector(Go(c)))p.loading=5;else{n=g({rel:"stylesheet",href:n,"data-precedence":e},t),(t=we.get(c))&&Y2(n,t);var O=x=o.createElement("link");Qn(O),$n(O,"link",n),O._p=new Promise(function(A,z){O.onload=A,O.onerror=z}),O.addEventListener("load",function(){p.loading|=1}),O.addEventListener("error",function(){p.loading|=2}),p.loading|=4,fa(x,e,o)}x={type:"stylesheet",instance:x,count:1,state:p},a.set(c,x)}}}function zy(n,e){lt.X(n,e);var t=Yr;if(t&&n){var o=sr(t).hoistableScripts,a=Gr(n),c=o.get(a);c||(c=t.querySelector(Qo(a)),c||(n=g({src:n,async:!0},e),(e=we.get(a))&&k2(n,e),c=t.createElement("script"),Qn(c),$n(c,"link",n),t.head.appendChild(c)),c={type:"script",instance:c,count:1,state:null},o.set(a,c))}}function wy(n,e){lt.M(n,e);var t=Yr;if(t&&n){var o=sr(t).hoistableScripts,a=Gr(n),c=o.get(a);c||(c=t.querySelector(Qo(a)),c||(n=g({src:n,async:!0,type:"module"},e),(e=we.get(a))&&k2(n,e),c=t.createElement("script"),Qn(c),$n(c,"link",n),t.head.appendChild(c)),c={type:"script",instance:c,count:1,state:null},o.set(a,c))}}function ss(n,e,t,o){var a=(a=J.current)?sa(a):null;if(!a)throw Error(l(446));switch(n){case"meta":case"title":return null;case"style":return typeof t.precedence=="string"&&typeof t.href=="string"?(e=kr(t.href),t=sr(a).hoistableStyles,o=t.get(e),o||(o={type:"style",instance:null,count:0,state:null},t.set(e,o)),o):{type:"void",instance:null,count:0,state:null};case"link":if(t.rel==="stylesheet"&&typeof t.href=="string"&&typeof t.precedence=="string"){n=kr(t.href);var c=sr(a).hoistableStyles,x=c.get(n);if(x||(a=a.ownerDocument||a,x={type:"stylesheet",instance:null,count:0,state:{loading:0,preload:null}},c.set(n,x),(c=a.querySelector(Go(n)))&&!c._p&&(x.instance=c,x.state.loading=5),we.has(n)||(t={rel:"preload",as:"style",href:t.href,crossOrigin:t.crossOrigin,integrity:t.integrity,media:t.media,hrefLang:t.hrefLang,referrerPolicy:t.referrerPolicy},we.set(n,t),c||Dy(a,n,t,x.state))),e&&o===null)throw Error(l(528,""));return x}if(e&&o!==null)throw Error(l(529,""));return null;case"script":return e=t.async,t=t.src,typeof t=="string"&&e&&typeof e!="function"&&typeof e!="symbol"?(e=Gr(t),t=sr(a).hoistableScripts,o=t.get(e),o||(o={type:"script",instance:null,count:0,state:null},t.set(e,o)),o):{type:"void",instance:null,count:0,state:null};default:throw Error(l(444,n))}}function kr(n){return'href="'+_e(n)+'"'}function Go(n){return'link[rel="stylesheet"]['+n+"]"}function fs(n){return g({},n,{"data-precedence":n.precedence,precedence:null})}function Dy(n,e,t,o){n.querySelector('link[rel="preload"][as="style"]['+e+"]")?o.loading=1:(e=n.createElement("link"),o.preload=e,e.addEventListener("load",function(){return o.loading|=1}),e.addEventListener("error",function(){return o.loading|=2}),$n(e,"link",t),Qn(e),n.head.appendChild(e))}function Gr(n){return'[src="'+_e(n)+'"]'}function Qo(n){return"script[async]"+n}function ps(n,e,t){if(e.count++,e.instance===null)switch(e.type){case"style":var o=n.querySelector('style[data-href~="'+_e(t.href)+'"]');if(o)return e.instance=o,Qn(o),o;var a=g({},t,{"data-href":t.href,"data-precedence":t.precedence,href:null,precedence:null});return o=(n.ownerDocument||n).createElement("style"),Qn(o),$n(o,"style",a),fa(o,t.precedence,n),e.instance=o;case"stylesheet":a=kr(t.href);var c=n.querySelector(Go(a));if(c)return e.state.loading|=4,e.instance=c,Qn(c),c;o=fs(t),(a=we.get(a))&&Y2(o,a),c=(n.ownerDocument||n).createElement("link"),Qn(c);var x=c;return x._p=new Promise(function(p,O){x.onload=p,x.onerror=O}),$n(c,"link",o),e.state.loading|=4,fa(c,t.precedence,n),e.instance=c;case"script":return c=Gr(t.src),(a=n.querySelector(Qo(c)))?(e.instance=a,Qn(a),a):(o=t,(a=we.get(c))&&(o=g({},t),k2(o,a)),n=n.ownerDocument||n,a=n.createElement("script"),Qn(a),$n(a,"link",o),n.head.appendChild(a),e.instance=a);case"void":return null;default:throw Error(l(443,e.type))}else e.type==="stylesheet"&&(e.state.loading&4)===0&&(o=e.instance,e.state.loading|=4,fa(o,t.precedence,n));return e.instance}function fa(n,e,t){for(var o=t.querySelectorAll('link[rel="stylesheet"][data-precedence],style[data-precedence]'),a=o.length?o[o.length-1]:null,c=a,x=0;x<o.length;x++){var p=o[x];if(p.dataset.precedence===e)c=p;else if(c!==a)break}c?c.parentNode.insertBefore(n,c.nextSibling):(e=t.nodeType===9?t.head:t,e.insertBefore(n,e.firstChild))}function Y2(n,e){n.crossOrigin==null&&(n.crossOrigin=e.crossOrigin),n.referrerPolicy==null&&(n.referrerPolicy=e.referrerPolicy),n.title==null&&(n.title=e.title)}function k2(n,e){n.crossOrigin==null&&(n.crossOrigin=e.crossOrigin),n.referrerPolicy==null&&(n.referrerPolicy=e.referrerPolicy),n.integrity==null&&(n.integrity=e.integrity)}var pa=null;function ys(n,e,t){if(pa===null){var o=new Map,a=pa=new Map;a.set(t,o)}else a=pa,o=a.get(t),o||(o=new Map,a.set(t,o));if(o.has(n))return o;for(o.set(n,null),t=t.getElementsByTagName(n),a=0;a<t.length;a++){var c=t[a];if(!(c[co]||c[Zn]||n==="link"&&c.getAttribute("rel")==="stylesheet")&&c.namespaceURI!=="http://www.w3.org/2000/svg"){var x=c.getAttribute(e)||"";x=n+x;var p=o.get(x);p?p.push(c):o.set(x,[c])}}return o}function ms(n,e,t){n=n.ownerDocument||n,n.head.insertBefore(t,e==="title"?n.querySelector("head > title"):null)}function Ry(n,e,t){if(t===1||e.itemProp!=null)return!1;switch(n){case"meta":case"title":return!0;case"style":if(typeof e.precedence!="string"||typeof e.href!="string"||e.href==="")break;return!0;case"link":if(typeof e.rel!="string"||typeof e.href!="string"||e.href===""||e.onLoad||e.onError)break;switch(e.rel){case"stylesheet":return n=e.disabled,typeof e.precedence=="string"&&n==null;default:return!0}case"script":if(e.async&&typeof e.async!="function"&&typeof e.async!="symbol"&&!e.onLoad&&!e.onError&&e.src&&typeof e.src=="string")return!0}return!1}function hs(n){return!(n.type==="stylesheet"&&(n.state.loading&3)===0)}function By(n,e,t,o){if(t.type==="stylesheet"&&(typeof o.media!="string"||matchMedia(o.media).matches!==!1)&&(t.state.loading&4)===0){if(t.instance===null){var a=kr(o.href),c=e.querySelector(Go(a));if(c){e=c._p,e!==null&&typeof e=="object"&&typeof e.then=="function"&&(n.count++,n=ya.bind(n),e.then(n,n)),t.state.loading|=4,t.instance=c,Qn(c);return}c=e.ownerDocument||e,o=fs(o),(a=we.get(a))&&Y2(o,a),c=c.createElement("link"),Qn(c);var x=c;x._p=new Promise(function(p,O){x.onload=p,x.onerror=O}),$n(c,"link",o),t.instance=c}n.stylesheets===null&&(n.stylesheets=new Map),n.stylesheets.set(t,e),(e=t.state.preload)&&(t.state.loading&3)===0&&(n.count++,t=ya.bind(n),e.addEventListener("load",t),e.addEventListener("error",t))}}var G2=0;function Uy(n,e){return n.stylesheets&&n.count===0&&ha(n,n.stylesheets),0<n.count||0<n.imgCount?function(t){var o=setTimeout(function(){if(n.stylesheets&&ha(n,n.stylesheets),n.unsuspend){var c=n.unsuspend;n.unsuspend=null,c()}},6e4+e);0<n.imgBytes&&G2===0&&(G2=62500*dy());var a=setTimeout(function(){if(n.waitingForImages=!1,n.count===0&&(n.stylesheets&&ha(n,n.stylesheets),n.unsuspend)){var c=n.unsuspend;n.unsuspend=null,c()}},(n.imgBytes>G2?50:800)+e);return n.unsuspend=t,function(){n.unsuspend=null,clearTimeout(o),clearTimeout(a)}}:null}function ya(){if(this.count--,this.count===0&&(this.imgCount===0||!this.waitingForImages)){if(this.stylesheets)ha(this,this.stylesheets);else if(this.unsuspend){var n=this.unsuspend;this.unsuspend=null,n()}}}var ma=null;function ha(n,e){n.stylesheets=null,n.unsuspend!==null&&(n.count++,ma=new Map,e.forEach(Hy,n),ma=null,ya.call(n))}function Hy(n,e){if(!(e.state.loading&4)){var t=ma.get(n);if(t)var o=t.get(null);else{t=new Map,ma.set(n,t);for(var a=n.querySelectorAll("link[data-precedence],style[data-precedence]"),c=0;c<a.length;c++){var x=a[c];(x.nodeName==="LINK"||x.getAttribute("media")!=="not all")&&(t.set(x.dataset.precedence,x),o=x)}o&&t.set(null,o)}a=e.instance,x=a.getAttribute("data-precedence"),c=t.get(x)||o,c===o&&t.set(null,a),t.set(x,a),this.count++,o=ya.bind(this),a.addEventListener("load",o),a.addEventListener("error",o),c?c.parentNode.insertBefore(a,c.nextSibling):(n=n.nodeType===9?n.head:n,n.insertBefore(a,n.firstChild)),e.state.loading|=4}}var Vo={$$typeof:tn,Provider:null,Consumer:null,_currentValue:Z,_currentValue2:Z,_threadCount:0};function Ly(n,e,t,o,a,c,x,p,O){this.tag=1,this.containerInfo=n,this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle=-1,this.callbackNode=this.next=this.pendingContext=this.context=this.cancelPendingCommit=null,this.callbackPriority=0,this.expirationTimes=Ha(-1),this.entangledLanes=this.shellSuspendCounter=this.errorRecoveryDisabledLanes=this.expiredLanes=this.warmLanes=this.pingedLanes=this.suspendedLanes=this.pendingLanes=0,this.entanglements=Ha(0),this.hiddenUpdates=Ha(null),this.identifierPrefix=o,this.onUncaughtError=a,this.onCaughtError=c,this.onRecoverableError=x,this.pooledCache=null,this.pooledCacheLanes=0,this.formState=O,this.incompleteTransitions=new Map}function qs(n,e,t,o,a,c,x,p,O,A,z,D){return n=new Ly(n,e,t,x,O,A,z,D,p),e=1,c===!0&&(e|=24),c=Oe(3,null,null,e),n.current=c,c.stateNode=n,e=Sc(),e.refCount++,n.pooledCache=e,e.refCount++,c.memoizedState={element:o,isDehydrated:t,cache:e},Ec(c),n}function ds(n){return n?(n=gr,n):gr}function Os(n,e,t,o,a,c){a=ds(a),o.context===null?o.context=a:o.pendingContext=a,o=Ot(e),o.payload={element:t},c=c===void 0?null:c,c!==null&&(o.callback=c),t=Xt(n,o,e),t!==null&&(fe(t,n,e),bo(t,n,e))}function Xs(n,e){if(n=n.memoizedState,n!==null&&n.dehydrated!==null){var t=n.retryLane;n.retryLane=t!==0&&t<e?t:e}}function Q2(n,e){Xs(n,e),(n=n.alternate)&&Xs(n,e)}function gs(n){if(n.tag===13||n.tag===31){var e=Qt(n,67108864);e!==null&&fe(e,n,67108864),Q2(n,67108864)}}function vs(n){if(n.tag===13||n.tag===31){var e=be();e=La(e);var t=Qt(n,e);t!==null&&fe(t,n,e),Q2(n,e)}}var qa=!0;function Ky(n,e,t,o){var a=C.T;C.T=null;var c=H.p;try{H.p=2,V2(n,e,t,o)}finally{H.p=c,C.T=a}}function Yy(n,e,t,o){var a=C.T;C.T=null;var c=H.p;try{H.p=8,V2(n,e,t,o)}finally{H.p=c,C.T=a}}function V2(n,e,t,o){if(qa){var a=Z2(o);if(a===null)C2(n,e,o,da,t),bs(n,o);else if(Gy(a,n,e,t,o))o.stopPropagation();else if(bs(n,o),e&4&&-1<ky.indexOf(n)){for(;a!==null;){var c=xr(a);if(c!==null)switch(c.tag){case 3:if(c=c.stateNode,c.current.memoizedState.isDehydrated){var x=Lt(c.pendingLanes);if(x!==0){var p=c;for(p.pendingLanes|=2,p.entangledLanes|=2;x;){var O=1<<31-qe(x);p.entanglements[1]|=O,x&=~O}ke(c),(Xn&6)===0&&(na=me()+500,Lo(0))}}break;case 31:case 13:p=Qt(c,2),p!==null&&fe(p,c,2),ta(),Q2(c,2)}if(c=Z2(o),c===null&&C2(n,e,o,da,t),c===a)break;a=c}a!==null&&o.stopPropagation()}else C2(n,e,o,null,t)}}function Z2(n){return n=Ja(n),F2(n)}var da=null;function F2(n){if(da=null,n=ur(n),n!==null){var e=m(n);if(e===null)n=null;else{var t=e.tag;if(t===13){if(n=y(e),n!==null)return n;n=null}else if(t===31){if(n=d(e),n!==null)return n;n=null}else if(t===3){if(e.stateNode.current.memoizedState.isDehydrated)return e.tag===3?e.stateNode.containerInfo:null;n=null}else e!==n&&(n=null)}}return da=n,null}function Ss(n){switch(n){case"beforetoggle":case"cancel":case"click":case"close":case"contextmenu":case"copy":case"cut":case"auxclick":case"dblclick":case"dragend":case"dragstart":case"drop":case"focusin":case"focusout":case"input":case"invalid":case"keydown":case"keypress":case"keyup":case"mousedown":case"mouseup":case"paste":case"pause":case"play":case"pointercancel":case"pointerdown":case"pointerup":case"ratechange":case"reset":case"resize":case"seeked":case"submit":case"toggle":case"touchcancel":case"touchend":case"touchstart":case"volumechange":case"change":case"selectionchange":case"textInput":case"compositionstart":case"compositionend":case"compositionupdate":case"beforeblur":case"afterblur":case"beforeinput":case"blur":case"fullscreenchange":case"focus":case"hashchange":case"popstate":case"select":case"selectstart":return 2;case"drag":case"dragenter":case"dragexit":case"dragleave":case"dragover":case"mousemove":case"mouseout":case"mouseover":case"pointermove":case"pointerout":case"pointerover":case"scroll":case"touchmove":case"wheel":case"mouseenter":case"mouseleave":case"pointerenter":case"pointerleave":return 8;case"message":switch(T1()){case Mi:return 2;case Ci:return 8;case i0:case N1:return 32;case zi:return 268435456;default:return 32}default:return 32}}var J2=!1,Mt=null,Ct=null,zt=null,Zo=new Map,Fo=new Map,wt=[],ky="mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset".split(" ");function bs(n,e){switch(n){case"focusin":case"focusout":Mt=null;break;case"dragenter":case"dragleave":Ct=null;break;case"mouseover":case"mouseout":zt=null;break;case"pointerover":case"pointerout":Zo.delete(e.pointerId);break;case"gotpointercapture":case"lostpointercapture":Fo.delete(e.pointerId)}}function Jo(n,e,t,o,a,c){return n===null||n.nativeEvent!==c?(n={blockedOn:e,domEventName:t,eventSystemFlags:o,nativeEvent:c,targetContainers:[a]},e!==null&&(e=xr(e),e!==null&&gs(e)),n):(n.eventSystemFlags|=o,e=n.targetContainers,a!==null&&e.indexOf(a)===-1&&e.push(a),n)}function Gy(n,e,t,o,a){switch(e){case"focusin":return Mt=Jo(Mt,n,e,t,o,a),!0;case"dragenter":return Ct=Jo(Ct,n,e,t,o,a),!0;case"mouseover":return zt=Jo(zt,n,e,t,o,a),!0;case"pointerover":var c=a.pointerId;return Zo.set(c,Jo(Zo.get(c)||null,n,e,t,o,a)),!0;case"gotpointercapture":return c=a.pointerId,Fo.set(c,Jo(Fo.get(c)||null,n,e,t,o,a)),!0}return!1}function As(n){var e=ur(n.target);if(e!==null){var t=m(e);if(t!==null){if(e=t.tag,e===13){if(e=y(t),e!==null){n.blockedOn=e,Hi(n.priority,function(){vs(t)});return}}else if(e===31){if(e=d(t),e!==null){n.blockedOn=e,Hi(n.priority,function(){vs(t)});return}}else if(e===3&&t.stateNode.current.memoizedState.isDehydrated){n.blockedOn=t.tag===3?t.stateNode.containerInfo:null;return}}}n.blockedOn=null}function Oa(n){if(n.blockedOn!==null)return!1;for(var e=n.targetContainers;0<e.length;){var t=Z2(n.nativeEvent);if(t===null){t=n.nativeEvent;var o=new t.constructor(t.type,t);Fa=o,t.target.dispatchEvent(o),Fa=null}else return e=xr(t),e!==null&&gs(e),n.blockedOn=t,!1;e.shift()}return!0}function _s(n,e,t){Oa(n)&&t.delete(e)}function Qy(){J2=!1,Mt!==null&&Oa(Mt)&&(Mt=null),Ct!==null&&Oa(Ct)&&(Ct=null),zt!==null&&Oa(zt)&&(zt=null),Zo.forEach(_s),Fo.forEach(_s)}function Xa(n,e){n.blockedOn===e&&(n.blockedOn=null,J2||(J2=!0,r.unstable_scheduleCallback(r.unstable_NormalPriority,Qy)))}var ga=null;function Es(n){ga!==n&&(ga=n,r.unstable_scheduleCallback(r.unstable_NormalPriority,function(){ga===n&&(ga=null);for(var e=0;e<n.length;e+=3){var t=n[e],o=n[e+1],a=n[e+2];if(typeof o!="function"){if(F2(o||t)===null)continue;break}var c=xr(t);c!==null&&(n.splice(e,3),e-=3,Zc(c,{pending:!0,data:a,method:t.method,action:o},o,a))}}))}function Qr(n){function e(O){return Xa(O,n)}Mt!==null&&Xa(Mt,n),Ct!==null&&Xa(Ct,n),zt!==null&&Xa(zt,n),Zo.forEach(e),Fo.forEach(e);for(var t=0;t<wt.length;t++){var o=wt[t];o.blockedOn===n&&(o.blockedOn=null)}for(;0<wt.length&&(t=wt[0],t.blockedOn===null);)As(t),t.blockedOn===null&&wt.shift();if(t=(n.ownerDocument||n).$$reactFormReplay,t!=null)for(o=0;o<t.length;o+=3){var a=t[o],c=t[o+1],x=a[ce]||null;if(typeof c=="function")x||Es(t);else if(x){var p=null;if(c&&c.hasAttribute("formAction")){if(a=c,x=c[ce]||null)p=x.formAction;else if(F2(a)!==null)continue}else p=x.action;typeof p=="function"?t[o+1]=p:(t.splice(o,3),o-=3),Es(t)}}}function Ts(){function n(c){c.canIntercept&&c.info==="react-transition"&&c.intercept({handler:function(){return new Promise(function(x){return a=x})},focusReset:"manual",scroll:"manual"})}function e(){a!==null&&(a(),a=null),o||setTimeout(t,20)}function t(){if(!o&&!navigation.transition){var c=navigation.currentEntry;c&&c.url!=null&&navigation.navigate(c.url,{state:c.getState(),info:"react-transition",history:"replace"})}}if(typeof navigation=="object"){var o=!1,a=null;return navigation.addEventListener("navigate",n),navigation.addEventListener("navigatesuccess",e),navigation.addEventListener("navigateerror",e),setTimeout(t,100),function(){o=!0,navigation.removeEventListener("navigate",n),navigation.removeEventListener("navigatesuccess",e),navigation.removeEventListener("navigateerror",e),a!==null&&(a(),a=null)}}}function W2(n){this._internalRoot=n}va.prototype.render=W2.prototype.render=function(n){var e=this._internalRoot;if(e===null)throw Error(l(409));var t=e.current,o=be();Os(t,o,n,e,null,null)},va.prototype.unmount=W2.prototype.unmount=function(){var n=this._internalRoot;if(n!==null){this._internalRoot=null;var e=n.containerInfo;Os(n.current,2,null,n,null,null),ta(),e[lr]=null}};function va(n){this._internalRoot=n}va.prototype.unstable_scheduleHydration=function(n){if(n){var e=Ui();n={blockedOn:null,target:n,priority:e};for(var t=0;t<wt.length&&e!==0&&e<wt[t].priority;t++);wt.splice(t,0,n),t===0&&As(n)}};var Ns=i.version;if(Ns!=="19.2.4")throw Error(l(527,Ns,"19.2.4"));H.findDOMNode=function(n){var e=n._reactInternals;if(e===void 0)throw typeof n.render=="function"?Error(l(188)):(n=Object.keys(n).join(","),Error(l(268,n)));return n=X(e),n=n!==null?E(n):null,n=n===null?null:n.stateNode,n};var Vy={bundleType:0,version:"19.2.4",rendererPackageName:"react-dom",currentDispatcherRef:C,reconcilerVersion:"19.2.4"};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<"u"){var Sa=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(!Sa.isDisabled&&Sa.supportsFiber)try{ro=Sa.inject(Vy),he=Sa}catch{}}return $o.createRoot=function(n,e){if(!s(n))throw Error(l(299));var t=!1,o="",a=Ru,c=Bu,x=Uu;return e!=null&&(e.unstable_strictMode===!0&&(t=!0),e.identifierPrefix!==void 0&&(o=e.identifierPrefix),e.onUncaughtError!==void 0&&(a=e.onUncaughtError),e.onCaughtError!==void 0&&(c=e.onCaughtError),e.onRecoverableError!==void 0&&(x=e.onRecoverableError)),e=qs(n,1,!1,null,null,t,o,null,a,c,x,Ts),n[lr]=e.current,M2(n),new W2(e)},$o.hydrateRoot=function(n,e,t){if(!s(n))throw Error(l(299));var o=!1,a="",c=Ru,x=Bu,p=Uu,O=null;return t!=null&&(t.unstable_strictMode===!0&&(o=!0),t.identifierPrefix!==void 0&&(a=t.identifierPrefix),t.onUncaughtError!==void 0&&(c=t.onUncaughtError),t.onCaughtError!==void 0&&(x=t.onCaughtError),t.onRecoverableError!==void 0&&(p=t.onRecoverableError),t.formState!==void 0&&(O=t.formState)),e=qs(n,1,!0,e,t??null,o,a,O,c,x,p,Ts),e.context=ds(null),t=e.current,o=be(),o=La(o),a=Ot(o),a.callback=null,Xt(t,a,o),t=o,e.current.lanes=t,ao(e,t),ke(e),n[lr]=e.current,M2(n),new va(e)},$o.version="19.2.4",$o}var Hs;function t3(){if(Hs)return P2.exports;Hs=1;function r(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(r)}catch(i){console.error(i)}}return r(),P2.exports=e3(),P2.exports}var r3=t3();function Wr(r=new Date){return[r.getFullYear(),String(r.getMonth()+1).padStart(2,"0"),String(r.getDate()).padStart(2,"0")].join("-")}function xi(r){const[i,u,l]=r.split("-").map(Number);return new Date(i,u-1,l)}function Ls(r,i){const u=xi(r);return u.setDate(u.getDate()+i),Wr(u)}function sf(r,i){return Math.round((xi(i).getTime()-xi(r).getTime())/864e5)}function ff(r){return`${r.split("-").map(Number).join(". ")}.`}function Xi(r){const i=[...r.matchAll(/(?:^|[,\n])\s*([ㄱ-ㅎ])\s*[:：]\s*/g)];return i.length===0?[{label:"",answer:r.trim()}]:i.map((u,l)=>{var s;return{label:u[1],answer:r.slice(u.index+u[0].length,(s=i[l+1])==null?void 0:s.index).trim()}})}function si(r){return r.normalize("NFKC").replace(/[\s'"‘’“”「」]/g,"").replace(/(\d),(?=\d{3}(?!\d))/g,"$1").toLowerCase()}function Ks(r,i){if(r===i)return!0;const u=/^\d+(\.\d+)?$/;return u.test(r)&&u.test(i)&&Number(r)===Number(i)}function o3(r,i){return r.split(new RegExp(`\\(\\s*${i}\\s*\\)`)).slice(1).map(si)}function Aa(r,i,u){const l=si(r),s=si(i.answer);return l?Ks(l,s)?!0:i.label?o3(u,i.label).some(m=>{for(let y=1;y<l.length;y++)if(m.startsWith(l.slice(y))&&Ks(l.slice(0,y),s))return!0;return!1}):!1:!1}function $r(r){return Array.isArray(r)?r.some(i=>i.trim()):r!=null}function a0(r,i){var u;return r.type==="choice"?typeof i=="number"&&((u=r.options[i])==null?void 0:u.correct)===!0:r.type==="ox"?i===r.correct:Array.isArray(i)&&Xi(r.answer).every((l,s)=>Aa(i[s]??"",l,r.question))}function He(r){var l,s;const i=r.includes(" | ")?" | ":" - ",u=r.split(i);return{subject:((l=u[0])==null?void 0:l.trim())??"",unit:((s=u[1])==null?void 0:s.trim())??""}}function _a(r){return[r.year,He(r.reference).subject,r.no].join("|")}function pf(r){return r.year.replace(/^.*OX(\d{2})$/,"20$1")}function fi(r){return`${r.year}|${He(r.reference).subject}`}function yf(r){return`${pf(r)}년 ${r.no.split("-")[0]}번`}function a3(r){return[pf(r),He(r.reference).subject,r.no.split("-")[0]].join("|")}function mf(r){const i=new Map;for(const l of r)l.type==="choice"&&!i.has(_a(l))&&i.set(_a(l),l.id);const u=new Map;for(const l of r){if(l.type!=="ox")continue;const s=i.get(a3(l));s&&u.set(l.id,s)}return u}function c3(r,i){const u=new Map;for(const l of r){const s=i.get(l.id);s&&u.set(s,[...u.get(s)??[],l])}return u}const ri=[1,3,7],hf={last:null,lastDate:null,wrongCount:0,due:null,step:0};function qf(r,i,u,l=!1){const s=r??hf;if(l&&i)return s;const m={...s};return!l&&s.lastDate!==u&&(m.last=i,m.lastDate=u),i?s.due&&s.due<=u&&(m.step+=1,m.due=m.step<ri.length?Ls(u,ri[m.step]):null):(m.wrongCount+=1,m.step=0,m.due=Ls(u,ri[0])),m}function i3(r,i){return Object.fromEntries([...r].map(u=>[u,{...hf,wrongCount:1,due:i}]))}function pi(r){return!!(r!=null&&r.due)}function l3(r){return!!r&&r.wrongCount>0&&r.due===null}function gi(r,i,u){return r.filter(l=>{var s;return(((s=i[l.id])==null?void 0:s.due)??"9999")<=u}).sort((l,s)=>i[l.id].due.localeCompare(i[s.id].due))}const Ir=[{name:"회계원리",short:"회계원리",exam:1},{name:"공동주택시설개론",short:"시설개론",exam:1},{name:"민법",short:"민법",exam:1},{name:"주택관리관계법규",short:"관계법규",exam:2},{name:"공동주택관리실무",short:"관리실무",exam:2}],ut=40,De=60,df=10;function ar(r){return He(r.reference).subject.replace(/\(.*\)$/,"")}function Of(r,i){var l;const u=new Map(Ir.map(s=>[s.name,{answered:0,right:0}]));for(const s of r){const m=((l=i[s.id])==null?void 0:l.last)??null,y=u.get(ar(s));!y||s.type==="ox"||m===null||(y.answered+=1,m&&(y.right+=1))}return Ir.map(s=>{const{answered:m,right:y}=u.get(s.name);return{...s,answered:m,score:m<df?null:Math.round(y/m*100)}})}const Pr={1:[{name:"1교시",subjects:["회계원리","공동주택시설개론"],minutes:100},{name:"2교시",subjects:["민법"],minutes:50}],2:[{name:"1교시",subjects:["주택관리관계법규","공동주택관리실무"],minutes:100}]},n0=r=>`${r.year}년 ${r.exam}차`,Xf=(r,i)=>Number(r.no)-Number(i.no);function vi(r,i,u){return r.filter(l=>l.type!=="ox"&&l.year===i&&ar(l)===u).sort(Xf)}function Ys(r,i,u){return Pr[i.exam][u].subjects.flatMap(l=>vi(r,i.year,l)).sort(Xf)}function u3(r,i){const u=Ir.filter(l=>l.exam===i);return[...new Set(r.filter(l=>l.type!=="ox").map(l=>l.year))].filter(l=>u.every(s=>vi(r,l,s.name).length>0)).sort((l,s)=>s.localeCompare(l))}const no=2.5,x3={2:[0,1,no],3:[0,.5,1.5,no]};function s3(r,i){var u;if(r.type==="short-answer"&&Array.isArray(i)){const l=Xi(r.answer),s=l.filter((m,y)=>Aa(i[y]??"",m,r.question)).length;return((u=x3[l.length])==null?void 0:u[s])??(s===l.length?no:0)}return a0(r,i??null)?no:0}const f3=5;function gf(r,i){const u=[],l=new Map,s=Ir.filter(m=>m.exam===i.exam).map(m=>{const y=vi(r,i.year,m.name);let d=0;for(const q of y){const X=i.answers[q.id];d+=s3(q,X);const{unit:E}=He(q.reference),g=`${m.name}|${E}`,T=l.get(g)??{subject:m.name,unit:E,total:0,wrong:0};T.total+=1,a0(q,X??null)||(T.wrong+=1,u.push(q)),l.set(g,T)}return{...m,score:y.length?Math.round(d/(y.length*no)*1e3)/10:0,unanswered:y.filter(q=>!$r(i.answers[q.id])).length}});return{subjects:s,average:s.reduce((m,y)=>m+y.score,0)/s.length,wrong:u,weakUnits:[...l.values()].filter(m=>m.unit&&m.wrong>=2).sort((m,y)=>y.wrong-m.wrong||y.wrong/y.total-m.wrong/m.total).slice(0,f3)}}const Po=r=>String(Math.floor(r*10+1e-6)/10);function vf(r,{subjects:i,average:u}){const l=i.filter(m=>m.score<ut);if(l.length>0)return{passed:!1,title:`${l.map(m=>m.short).join(", ")} 과락이에요`,detail:`평균 ${Po(u)}점${u>=De?"이지만,":"."} 한 과목이라도 ${ut}점이 안 되면 불합격이에요`};if(u>=De-1e-6)return{passed:!0,title:r===1?"합격이에요":`합격 기준 ${De}점을 넘었어요`,detail:`평균 ${Po(u)}점${r===2?". 2차는 선발 인원 안에 들어야 해서 높을수록 안전해요":`, 합격선은 ${De}점`}`};const s=Math.ceil((De-u)*i.length/no-1e-6);return{passed:!1,title:s>5?`합격선까지 평균 ${Math.ceil(De-u)}점 모자라요`:`${s===1?"한 ":s}문제만 더 맞혔으면 합격${r===1?"이에요":"선이에요"}`,detail:`평균 ${Po(u)}점, 합격선은 ${De}점${r===2?". 기준을 넘은 사람이 선발 인원보다 적으면 40점 이상도 합격할 수 있어요":""}`}}const ks=20,p3=10,y3=20;function Sf(r,i){const u=[...r];for(let l=u.length-1;l>0;l--){const s=Math.floor(Math.random()*(l+1));[u[l],u[s]]=[u[s],u[l]]}return u.slice(0,i)}function m3(r,i,u){const l=s=>{var m;return((m=i[s.id])==null?void 0:m.last)??null};return[null,!1,!0].flatMap(s=>Sf(r.filter(m=>l(m)===s),u)).slice(0,u)}function ba(r,i,u,l){const s=[],m=(R,U,W)=>{W.length>0&&s.push({title:R,description:U,ids:W.map(en=>en.id)})},y=new Set(Ir.filter(R=>R.exam!==l).map(R=>R.name)),d=gi(r,i,u).filter(R=>!y.has(ar(R)));m("오답 다시 풀기",d.length>ks?`복습할 ${d.length}문제 중 먼저 볼 문제`:"오늘 복습할 때가 된 문제",d.slice(0,ks));const q=Of(r,i).filter(R=>R.exam===l).sort((R,U)=>(R.score??-1)-(U.score??-1)||R.answered-U.answered),X=new Set(d.map(R=>R.id)),E=R=>m3(r.filter(U=>U.type!=="ox"&&ar(U)===R&&!X.has(U.id)),i,p3),g=R=>R===null?"아직 덜 푼 과목":`예상 ${R}점, 점수를 올릴 과목`;m(q[0].name,g(q[0].score),E(q[0].name));const T=R=>r.filter(U=>U.type==="ox"&&ar(U)===R),M=q.find(R=>T(R.name).length>0);return M?m(`${M.name} O/X`,"짧게 훑는 문제",Sf(T(M.name),y3)):m(q[1].name,g(q[1].score),E(q[1].name)),{date:u,exam:l,tasks:s,done:[]}}function h3(r,i){const u=new Map(i.map(s=>[s.id,s])),l=new Set(r.done);return r.tasks.flatMap(s=>s.ids).filter(s=>!l.has(s)).flatMap(s=>u.get(s)??[])}function q3(r){return Math.max(1,Math.round(r.reduce((i,u)=>i+(u.type==="ox"?1/3:1.25),0)))}const d3=`# 2023년 제26회 주택관리사보 1차 1교시 A형
 # 회계원리 (1-40) + 공동주택시설개론 (41-80)
 
 - year: "2023"
@@ -3280,7 +3280,7 @@ Error generating stack: `+o.message+`
     최상단부분까지의 측면에 수뢰부를 설치할 것
   reference: 공동주택관리실무(주관식) - 건축물설비기준
   answer: "ㄱ: 60, ㄴ: 120"
-`,v3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2023년 제26회 기출 기반)
+`,g3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2023년 제26회 기출 기반)
 
 - year: "민법OX23"
   no: "1-1"
@@ -5396,7 +5396,7 @@ Error generating stack: `+o.message+`
     乙의 책임 범위(5,000만)는 甲의 변제와 무관하게 유지된다.
     따라서 乙의 잔존채무는 5,000만 원이지 2,000만 원이 아니다.
     (2023년 제26회 40번 ㄹ - 정답: 옳지 않은 것)
-`,g3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2023년 제26회 기출 기반)
+`,v3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2023년 제26회 기출 기반)
 
 - year: "시설OX23"
   no: "41-1"
@@ -8360,12 +8360,12 @@ Error generating stack: `+o.message+`
     ⑤ 도어체크(door check)는 피스톤장치가 있어 개폐속도를 조절할 수 있다. — 틀림. 도어체크는 개폐속도 조절이 가능하다. 즉 ⑤가 옳지 않은 진술.
     ① 풍소란은 마중대와 여밈대가 서로 접하는 부분에 방풍 등의 목적으로 사용한다 — 옳음.
     ② 레버토리 힌지는 문이 저절로 닫히지만 15cm 정도 열려있도록 하는 철물 — 옳음.
-    ③ 주름문은 도난방지 등의 방법목적으로 사용한다 — 옳음.
+    ③ 주름문은 도난방지 등의 방범목적으로 사용한다 — 옳음.
     ④ 피봇힌지는 주로 중량문에 사용한다 — 옳음.
   options:
     - text: 풍소란은 마중대와 여밈대가 서로 접하는 부분에 방풍 등의 목적으로 사용한다.
     - text: 레버토리 힌지는 문이 저절로 닫히지만 15cm 정도 열려있도록 하는 철물이다.
-    - text: 주름문은 도난방지 등의 방법목적으로 사용한다.
+    - text: 주름문은 도난방지 등의 방범목적으로 사용한다.
     - text: 피봇힌지는 주로 중량문에 사용한다.
     - text: 도어체크는 피스톤장치가 있지만 개폐속도는 조절할 수 없다.
       correct: true
@@ -8377,7 +8377,7 @@ Error generating stack: `+o.message+`
     유리의 종류에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 유리공사
   explanation: |
-    ① 강화유리는 판유리를 연화점 이상으로 가열 후 서서히 냉각시켜 얼처리한 유리 — 틀림. 강화유리는 급랭(급속냉각)처리한 유리이다.
+    ① 강화유리는 판유리를 연화점 이상으로 가열 후 서서히 냉각시켜 열처리한 유리 — 틀림. 강화유리는 급랭(급속냉각)처리한 유리이다.
     ② 로이유리는 가시광선 투과율을 높인 에너지 절약형 유리 — 옳음.
     ③ 배강도 유리는 절단이 불가능하다 — 옳음.
     ④ 유리블록은 보온, 채광, 의장 등의 효과 — 옳음.
@@ -8420,7 +8420,7 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 방수공사
   explanation: |
     신축성 시트계 방습자재: 비닐 필름 방습지(ㄱ), 폴리에틸렌 방습층(ㄴ), 방습층 테이프(ㄹ).
-    아스팔트 필름 방습지(ㄷ)는 아스팔트계 방습자재이므로 신축성 시트계가 아님.
+    아스팔트 필름 방습지(ㄷ)는 박판 시트계 방습자재이므로 신축성 시트계가 아님.
   options:
     - text: ㄱ, ㄹ
     - text: ㄴ, ㄷ
@@ -8436,15 +8436,15 @@ Error generating stack: `+o.message+`
     도장공사에 관한 설명으로 옳은 것은?
   reference: 공동주택시설개론 | 도장공사
   explanation: |
-    ③ 도료의 건본품 제출 시 목재 바탕일 경우 100mm × 200mm 크기로 제출한다 — 옳음.
-    ① 바니시(varnish)는 일체무늬 등의 도막이 생기도록 만든 에나멜이다 — 틀림(투명도료).
+    ③ 도료의 견본품 제출 시 목재 바탕일 경우 100mm × 200mm 크기로 제출한다 — 옳음.
+    ① 바니시(varnish)는 입체무늬 등의 도막이 생기도록 만든 에나멜이다 — 틀림(투명도료).
     ② 롤러도장은 붓도장보다 도장 속도가 빠르지만 일정한 도막두께를 유지하기 어렵다 — 틀림.
     ④ 수지는 물이나 용체에 녹지 않는 무채 또는 유채의 분말이다 — 틀림(안료의 설명).
     ⑤ 철재면 바탕 만들기는 일반적으로 가공 장소에서 바탕재 조립 후에 한다 — 틀림(조립 전).
   options:
-    - text: 바니시(varnish)는 일체무늬 등의 도막이 생기도록 만든 에나멜이다.
+    - text: 바니시(varnish)는 입체무늬 등의 도막이 생기도록 만든 에나멜이다.
     - text: 롤러도장은 붓도장보다 도장 속도가 느리지만 일정한 도막두께를 유지할 수 있다.
-    - text: 도료의 건본품 제출 시 목재 바탕일 경우 100mm × 200mm 크기로 제출한다.
+    - text: 도료의 견본품 제출 시 목재 바탕일 경우 100mm × 200mm 크기로 제출한다.
       correct: true
     - text: 수지는 물이나 용체에 녹지 않는 무채 또는 유채의 분말이다.
     - text: 철재면 바탕 만들기는 일반적으로 가공 장소에서 바탕재 조립 후에 한다.
@@ -8453,18 +8453,18 @@ Error generating stack: `+o.message+`
   no: "46"
   type: choice
   question: |
-    건축적산 및 건적에 관한 설명으로 옳지 않은 것은?
+    건축적산 및 견적에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 건축적산
   explanation: |
-    ④ 공사원가는 일반관리비와 이윤을 포함한다 — 틀림. 공사원가(직접공사비+간접공사비)에는 일반관리비와 이윤이 포함되지 않는다. 공사비 총액에는 포함.
+    ④ 공사원가는 일반관리비와 이윤을 포함한다 — 틀림. 공사원가(재료비+노무비+경비)에는 일반관리비와 이윤이 포함되지 않는다. 총공사비에는 포함된다.
     ① 비계, 거푸집 같은 가설재는 간접재료비에 포함 — 옳음.
     ② 직접노무비에는 현장감독자의 기본급이 포함되지 않는다 — 옳음.
-    ③ 개산견적은 과거 유사건물의 건적자료를 참고로 공사비를 개략적으로 산출하는 방법 — 옳음.
+    ③ 개산견적은 과거 유사건물의 견적자료를 참고로 공사비를 개략적으로 산출하는 방법 — 옳음.
     ⑤ 아파트 적산의 경우 단위세대에서 전체로 산출한다 — 옳음.
   options:
     - text: 비계, 거푸집과 같은 가설재는 간접재료비에 포함된다.
     - text: 직접노무비에는 현장감독자의 기본급이 포함되지 않는다.
-    - text: 개산견적은 과거 유사건물의 건적자료를 참고로 공사비를 개략적으로 산출하는 방법이다.
+    - text: 개산견적은 과거 유사건물의 견적자료를 참고로 공사비를 개략적으로 산출하는 방법이다.
     - text: 공사원가는 일반관리비와 이윤을 포함한다.
       correct: true
     - text: 아파트 적산의 경우 단위세대에서 전체로 산출한다.
@@ -8476,13 +8476,9 @@ Error generating stack: `+o.message+`
     길이 6m, 높이 2m의 벽체를 두께 1.0B로 쌓을 때 필요한 표준형 시멘트 벽돌의 정미량은? (단, 줄눈너비는 10mm를 기준으로 하고, 모르타르 배합비는 1:3이다.)
   reference: 공동주택시설개론 | 벽돌공사
   explanation: |
-    표준형 벽돌 크기: 190×90×57mm, 줄눈 10mm
-    1.0B 두께(한 장 쌓기)
-    1㎡당 벽돌 매수(1.0B, 줄눈 10mm): (1000/200) × (1000/67) = 5 × 14.93 ≈ 74.63 → 약 75매/㎡
-    단, 표준 산출: 1.0B는 1㎡당 74.5매 → 약 75매
+    1.0B 벽돌 정미량은 149매/㎡이다(표준형 190×90×57mm, 줄눈 10mm).
+    한쪽 면(0.5B)은 1㎡ ÷ (0.2m × 0.067m) ≒ 74.6매이고, 1.0B는 그 2배인 약 149매이다.
     벽체 면적 = 6 × 2 = 12㎡
-    정미량 = 12 × 149 = 1,788매 (1.0B, 줄눈 10mm: 149매/㎡는 0.5B 기준)
-    실제: 1.0B 두께 기준 = 앞면+뒷면 = 2 × 74.5 = 149매/㎡
     정미량 = 12 × 149 = 1,788매
   options:
     - text: 1,720매
@@ -8500,9 +8496,9 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 지반
   explanation: |
     ② 사운딩(sounding)은 로드의 선단에 설치된 저항체를 지중에 넣고 관입, 회전, 인발 등을 통해 토층의 성상을 탐사하는 시험이다 — 옳음.
-    ① 액상화는 사질지반이 진동 및 지진 등에 의해 압축저항력을 상실하여 액체와 같이 거동하는 현상 — 틀림(점토지반이 아닌 사질지반).
+    ① 액상화는 점토지반이 압축저항력을 상실하는 현상 — 틀림(물에 잠긴 느슨한 사질지반이 전단저항력을 상실하는 현상).
     ③ 샌드벌킹(sand bulking)은 모래에 물이 배출되어 체적이 축소되는 현상 — 틀림(소량의 수분으로 체적 증가).
-    ④ 간극수압은 모래 속에 포함된 물에 의한 하향수압 — 틀림(상향수압 또는 중립응력).
+    ④ 간극수압은 모래 속에 포함된 물에 의한 하향수압 — 틀림(상향수압).
     ⑤ 압밀은 사질지반에서 외력에 의해 공기가 제거되어 체적이 증가 — 틀림(점토지반, 체적감소).
   options:
     - text: 액상화는 점토지반이 진동 및 지진 등에 의해 압축저항력을 상실하여 액체와 같이 거동하는 현상이다.
@@ -8523,7 +8519,7 @@ Error generating stack: `+o.message+`
     기초면적 = 기둥 하중 / 허용지내력
     ⑤ 허용지내력
   options:
-    - text: 허용휩내력
+    - text: 허용휨내력
     - text: 허용전단내력
     - text: 허용인장내력
     - text: 허용부착내력
@@ -8579,7 +8575,7 @@ Error generating stack: `+o.message+`
   explanation: |
     ⑤ 1방향 슬래브의 장변방향으로는 건조수축 및 온도변화에 따른 균열방지용 철근을 배근한다 — 옳음.
     ① 보단부의 사인장균열은 압축응력과 휨응력의 조합에 의한 응력으로 발생 — 틀림(전단+휨).
-    ② 보단부의 사인장균열을 방지하기 위해 주로 수평철근으로 보강 — 틀림(스터럽 등 경사철근).
+    ② 보단부의 사인장균열을 방지하기 위해 주로 수평철근으로 보강 — 틀림(스터럽 등 전단보강철근).
     ③ 연직하중을 받는 단순보의 중앙부 상단에서 휨인장응력에 의한 수직방향의 균열이 발생 — 틀림(하단).
     ④ 압축철근비가 클수록 장기처짐은 증가한다 — 틀림(감소).
   options:
@@ -8599,14 +8595,14 @@ Error generating stack: `+o.message+`
   explanation: |
     ① 강재의 화학적 성질에서 탄소량이 증가하면 강도는 감소하나, 연성과 용접성은 증가한다 — 틀림. 탄소량 증가 시 강도 증가, 연성·용접성 감소.
     ② SN은 건축구조용 압연강재를 의미한다 — 옳음.
-    ③ TMCP강은 극후관의 용접성과 내진성을 개선한 제어열처리강이다 — 옳음.
+    ③ TMCP강은 극후판의 용접성과 내진성을 개선한 제어열처리강이다 — 옳음.
     ④ 판두께 16mm 이하인 경우 SS275의 항복강도는 275 MPa이다 — 옳음.
     ⑤ 판두께 16mm 초과, 40mm 이하인 경우 SM355의 항복강도는 345 MPa이다 — 옳음.
   options:
     - text: 강재의 화학적 성질에서 탄소량이 증가하면 강도는 감소하나, 연성과 용접성은 증가한다.
       correct: true
     - text: SN은 건축구조용 압연강재를 의미한다.
-    - text: TMCP강은 극후관의 용접성과 내진성을 개선한 제어열처리강이다.
+    - text: TMCP강은 극후판의 용접성과 내진성을 개선한 제어열처리강이다.
     - text: 판두께 16mm 이하인 경우 SS275의 항복강도는 275 MPa이다.
     - text: 판두께 16mm 초과, 40mm 이하인 경우 SM355의 항복강도는 345 MPa이다.
 
@@ -8641,14 +8637,14 @@ Error generating stack: `+o.message+`
     ② 막구조는 주로 막이 갖는 인장력으로 저항하는 구조 — 옳음.
     ③ 현수구조는 케이블의 인장력으로 하중을 지지하는 구조 — 옳음.
     ④ 벽식구조는 벽체와 슬래브에 의해 하중이 전달되는 구조 — 옳음.
-    ⑤ 플랫 플레이트 슬래브는 보와 지관이 없는 구조 — 옳음.
+    ⑤ 플랫 플레이트 슬래브는 보와 지판이 없는 구조 — 옳음.
   options:
     - text: 건식구조는 물을 사용하지 않는 구조로 일체식구조, 목구조 등이 있다.
       correct: true
     - text: 막구조는 주로 막이 갖는 인장력으로 저항하는 구조이다.
     - text: 현수구조는 케이블의 인장력으로 하중을 지지하는 구조이다.
     - text: 벽식구조는 벽체와 슬래브에 의해 하중이 전달되는 구조이다.
-    - text: 플랫 플레이트 슬래브는 보와 지관이 없는 구조이다.
+    - text: 플랫 플레이트 슬래브는 보와 지판이 없는 구조이다.
 
 - year: "2024"
   no: "56"
@@ -8676,7 +8672,7 @@ Error generating stack: `+o.message+`
     ③ 시멘트 모르타르 바름 시 초벌바름은 부배합, 재벌 및 정벌바름은 빈배합으로 부착력을 확보한다 — 옳음.
     ① 소석회, 돌로마이트 플라스터 등은 수경성 재료 — 틀림(기경성).
     ② 바탕처리 시 살붙임바름은 한꺼번에 두껍게 바르는 것이 좋다 — 틀림(얇게 여러 번).
-    ④ 석고 플라스터는 기경성으로 경화속도가 느려 작업시간이 자유롭다 — 틀림(경화속도 빠름).
+    ④ 석고 플라스터는 기경성으로 경화속도가 느려 작업시간이 자유롭다 — 틀림(수경성이고 경화속도가 빨라 작업시간이 제한됨).
     ⑤ 셀프레벨링재 사용 시 통풍과 기류를 공급해 건조시간을 단축하여 표면평활도를 높인다 — 틀림(통풍 차단).
   options:
     - text: 소석회, 돌로마이트 플라스터 등은 수경성 재료로서 가수에 의해 경화한다.
@@ -8696,14 +8692,14 @@ Error generating stack: `+o.message+`
     ① 자기질 타일은 물기가 있는 곳과 외부에는 사용할 수 없다 — 틀림. 자기질 타일은 흡수율이 낮아 물기 있는 곳과 외부에 적합하다.
     ② 벽체타일이 시공되는 경우 바닥타일은 벽체타일을 먼저 붙인 후 시공한다 — 옳음.
     ③ 접착모르타르의 물시멘트비를 낮추어 동해를 방지한다 — 옳음.
-    ④ 줄눈누르기를 충분히 하여 빗물침투를 방지한다 — 옳음.
+    ④ 줄눈누름을 충분히 하여 빗물침투를 방지한다 — 옳음.
     ⑤ 접착력 시험은 타일시공 후 4주 이상일 때 실시한다 — 옳음.
   options:
     - text: 자기질 타일은 물기가 있는 곳과 외부에는 사용할 수 없다.
       correct: true
     - text: 벽체타일이 시공되는 경우 바닥타일은 벽체타일을 먼저 붙인 후 시공한다.
     - text: 접착모르타르의 물시멘트비를 낮추어 동해를 방지한다.
-    - text: 줄눈누르기를 충분히 하여 빗물침투를 방지한다.
+    - text: 줄눈누름을 충분히 하여 빗물침투를 방지한다.
     - text: 접착력 시험은 타일시공 후 4주 이상일 때 실시한다.
 
 - year: "2024"
@@ -8715,8 +8711,8 @@ Error generating stack: `+o.message+`
   explanation: |
     ④ 수평 거멀접기는 이음 방향이 배수 방향과 평행한 방향으로 설치한다 — 옳음.
     ① 지붕면적이 클수록 물매는 작게 하는 것이 좋다 — 틀림(크게).
-    ② 되물매란 경사가 30°일 때의 물매 — 틀림(역구배).
-    ③ 지붕 위에 작은 지붕을 설치하는 것은 박공지붕이다 — 틀림(도머).
+    ② 되물매란 경사가 30°일 때의 물매 — 틀림(45°).
+    ③ 지붕 위에 작은 지붕을 설치하는 것은 박공지붕이다 — 틀림(솟을지붕).
     ⑤ 장식홈통은 선홈통 하부에 설치 — 틀림(상부).
   options:
     - text: 지붕면적이 클수록 물매는 작게 하는 것이 좋다.
@@ -8736,9 +8732,9 @@ Error generating stack: `+o.message+`
     주요실별 기본등분포활하중 기준:
     ① 공동주택의 공용실: 5kN/m²
     ② 주거용 건축물의 거실: 2kN/m² ← 가장 작음
-    ③ 판매장의 상점: 5kN/m²
+    ③ 판매장의 상점: 1층 5kN/m², 2층 이상 4kN/m²
     ④ 도서관의 서고: 7.5kN/m²
-    ⑤ 기계실의 공조실: 6kN/m²
+    ⑤ 기계실의 공조실: 5kN/m²
   options:
     - text: 공동주택의 공용실
     - text: 주거용 건축물의 거실
@@ -8837,14 +8833,14 @@ Error generating stack: `+o.message+`
   explanation: |
     ① 팽창관 도중에는 배관의 손상을 방지하기 위해 감압밸브를 설치한다 — 틀림. 팽창관에는 밸브류를 설치하면 안 된다.
     ② 급탕온도를 일정하게 유지하기 위해 자동온도조절장치를 설치한다 — 옳음.
-    ③ 안전밸브는 저장조 등의 내부압력이 증가하면 온수를 배출하여 압력을 낮추는 장치 — 옳음.
+    ③ 안전밸브는 저탕조 등의 내부압력이 증가하면 온수를 배출하여 압력을 낮추는 장치 — 옳음.
     ④ 배관의 신축을 흡수 처리하기 위해 스위블 조인트, 벨로즈형 이음 등을 설치한다 — 옳음.
     ⑤ 팽창탱크의 용량은 급탕 계통 내 전체 수량에 대한 팽창량을 기준으로 산정한다 — 옳음.
   options:
     - text: 팽창관 도중에는 배관의 손상을 방지하기 위해 감압밸브를 설치한다.
       correct: true
     - text: 급탕온도를 일정하게 유지하기 위해 자동온도조절장치를 설치한다.
-    - text: 안전밸브는 저장조 등의 내부압력이 증가하면 온수를 배출하여 압력을 낮추는 장치이다.
+    - text: 안전밸브는 저탕조 등의 내부압력이 증가하면 온수를 배출하여 압력을 낮추는 장치이다.
     - text: 배관의 신축을 흡수 처리하기 위해 스위블 조인트, 벨로즈형 이음 등을 설치한다.
     - text: 팽창탱크의 용량은 급탕 계통 내 전체 수량에 대한 팽창량을 기준으로 산정한다.
 
@@ -8855,18 +8851,18 @@ Error generating stack: `+o.message+`
     배수 배관에서 청소구의 설치 장소로 옳지 않은 것은?
   reference: 공동주택시설개론 | 배수설비
   explanation: |
-    ② 배수수평지관의 최하단부 — 틀림. 청소구는 배수수직관의 최하단부에 설치한다. 수평지관의 최하단부가 아니다.
+    ② 배수수평지관의 최하단부 — 틀림. 배수수평지관은 최하단부가 아니라 최상단부(기점)에 설치한다.
     ① 배수수직관의 최하단부 — 옳음.
     ③ 건물 배수관과 부지 하수관이 접속하는 곳 — 옳음.
     ④ 배관이 45° 이상의 각도로 구부러지는 곳 — 옳음.
-    ⑤ 수평관 관경이 100mm 초과 시 직선길이가 30m 이내마다 — 옳음.
+    ⑤ 수평관 관경이 100mm 초과 시 직선길이 30m 이내마다 — 옳음.
   options:
     - text: 배수수직관의 최하단부
     - text: 배수수평지관의 최하단부
       correct: true
     - text: 건물 배수관과 부지 하수관이 접속하는 곳
     - text: 배관이 45° 이상의 각도로 구부러지는 곳
-    - text: 수평관 관경이 100mm 초과 시 직선길이가 30m 이내마다
+    - text: 수평관 관경이 100mm 초과 시 직선길이 30m 이내마다
 
 - year: "2024"
   no: "67"
@@ -8994,7 +8990,7 @@ Error generating stack: `+o.message+`
   no: "73"
   type: choice
   question: |
-    배수수직관 내·압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은?
+    배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은?
   reference: 공동주택시설개론 | 통기설비
   explanation: |
     결합통기관: 배수수직관과 통기수직관을 연결하여 배수수직관 내의 압력변동을 방지하는 통기관.
@@ -9034,7 +9030,7 @@ Error generating stack: `+o.message+`
     지능형 홈네트워크 설비 설치 및 기술기준에서 명시하고 있는 원격검침시스템의 검침정보가 아닌 것은?
   reference: 공동주택시설개론 | 홈네트워크
   explanation: |
-    원격검침시스템의 검침정보: 전력, 가스, 수도, 난방
+    원격검침시스템의 검침정보: 전력, 가스, 난방, 온수, 수도 등
     출입(⑤)은 원격검침의 대상이 아니다.
   options:
     - text: 전력
@@ -9051,14 +9047,14 @@ Error generating stack: `+o.message+`
     도시가스사업법령상 도시가스설비에 관한 내용으로 옳은 것은?
   reference: 공동주택시설개론 | 가스설비
   explanation: |
-    ② 지하매설배관은 최고사용압력이 지압인 배관은 황색으로, 중압 이상인 배관은 붉은색으로 도색하여야 한다 — 옳음.
-    ① 가스계량기와 전기개폐기 및 전기점멸기와의 거리는 30cm 이상 — 틀림(60cm 이상).
+    ② 지하매설배관은 최고사용압력이 저압인 배관은 황색으로, 중압 이상인 배관은 붉은색으로 도색하여야 한다 — 옳음.
+    ① 가스계량기와 전기개폐기 및 전기점멸기와의 거리는 30cm 이상 — 틀림(전기개폐기는 60cm 이상, 전기점멸기는 30cm 이상).
     ③ 가스계량기와 화기 사이에 유지하여야 하는 거리는 1.5m 이상 — 틀림(2m 이상).
     ④ 가스계량기와 절연조치를 하지 아니한 전선과의 거리는 10cm 이상 — 틀림(15cm 이상).
     ⑤ 가스배관 호칭지름 13mm 미만의 것에는 2m마다 고정 장치 — 틀림(1m마다).
   options:
     - text: 가스계량기와 전기개폐기 및 전기점멸기와의 거리는 30cm 이상의 거리를 유지하여야 한다.
-    - text: 지하매설배관은 최고사용압력이 지압인 배관은 황색으로, 중압 이상인 배관은 붉은색으로 도색하여야 한다.
+    - text: 지하매설배관은 최고사용압력이 저압인 배관은 황색으로, 중압 이상인 배관은 붉은색으로 도색하여야 한다.
       correct: true
     - text: 가스계량기와 화기(그 시설 안에서 사용하는 자체화기는 제외한다) 사이에 유지하여야 하는 거리는 1.5m 이상으로 하여야 한다.
     - text: 가스계량기와 절연조치를 하지 아니한 전선과의 거리는 10cm 이상의 거리를 유지하여야 한다.
@@ -9073,8 +9069,6 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 소방설비
   explanation: |
     연결송수관설비 겸용 옥내소화전설비: 주배관 구경 100mm 이상, 방수구 연결 배관 65mm 이상.
-    답: ④ ㄱ: 100, ㄴ: 45 — 아니면 ⑤ ㄱ: 100, ㄴ: 65
-    정답표에서 Q77 = 5번
     답: ⑤ ㄱ: 100, ㄴ: 65
   options:
     - text: "ㄱ: 60, ㄴ: 40"
@@ -9091,7 +9085,7 @@ Error generating stack: `+o.message+`
     공동주택의 화재안전성능기준에 관한 내용으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 소방설비
   explanation: |
-    ⑤ 아파트등의 세대 내 스프링클러헤드를 설치하는 경우 천장·반자·천장과 반자사이·덕트·선반등의 각 부분으로부터 하나의 스프링클러헤드까지의 수평거리는 3.2미터 이하로 해야 한다 — 틀림. 공동주택 세대 내 스프링클러 수평거리 기준은 2.3m 이하.
+    ⑤ 아파트등의 세대 내 스프링클러헤드를 설치하는 경우 천장·반자·천장과 반자사이·덕트·선반등의 각 부분으로부터 하나의 스프링클러헤드까지의 수평거리는 3.2미터 이하로 해야 한다 — 틀림. 공동주택 세대 내 스프링클러 수평거리 기준은 2.6m 이하.
     ① 소화기는 바닥면적 100제곱미터마다 1단위 이상 — 옳음.
     ② 주거용 주방자동소화장치 설치 기준 — 옳음.
     ③ 비상방송설비 확성기 음성입력 2와트 이상 — 옳음.
@@ -12846,7 +12840,1988 @@ Error generating stack: `+o.message+`
     가해자가 피해자의 부주의를 이용하여 고의로 손해를 가한 경우에는 과실상계를 주장할 수 없다(판례).
     고의 불법행위자가 자신이 악용한 피해자의 과실을 들어 책임을 감경받는 것은 신의칙에 반한다.
     (2024년 제27회 40번 5번 선지 - 오답)
-`,E3=`- year: "2025"
+`,E3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2024년 제27회 기출 기반)
+
+- year: "시설OX24"
+  no: "41-1"
+  type: ox
+  question: 풍소란은 마중대와 여밈대가 서로 접하는 부분에 방풍 등의 목적으로 사용한다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    풍소란은 미서기문 등의 마중대와 여밈대가 맞닿는 부분에 턱솔을 두어 바람을 막는 것이다.
+    (2024년 제27회 41번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "41-2"
+  type: ox
+  question: 레버토리 힌지는 문이 저절로 닫히지만 15cm 정도 열려있도록 하는 철물이다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    레버토리 힌지는 문이 저절로 닫히지만 완전히 닫히지 않고 15 cm 정도 열려 있게 한다. 공중화장실의 문에 쓴다.
+    (2024년 제27회 41번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "41-3"
+  type: ox
+  question: 주름문은 도난방지 등의 방범목적으로 사용한다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    주름문은 세로살과 마름모살로 만들어 접었다 폈다 하는 문이다. 도난방지 등의 방범목적으로 사용한다.
+    (2024년 제27회 41번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "41-4"
+  type: ox
+  question: 피봇힌지는 주로 중량문에 사용한다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    피봇힌지는 위아래의 축으로 문을 지지하므로 무거운 중량문에 사용한다.
+    (2024년 제27회 41번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "41-5"
+  type: ox
+  question: 도어체크는 피스톤장치가 있지만 개폐속도는 조절할 수 없다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: false
+  explanation: |
+    도어체크(도어클로저)는 피스톤장치로 문을 자동으로 닫으며 개폐속도도 조절할 수 있다.
+    (2024년 제27회 41번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "42-1"
+  type: ox
+  question: 강화유리는 판유리를 연화점 이상으로 가열 후 서서히 냉각시켜 열처리한 유리이다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: false
+  explanation: |
+    강화유리는 판유리를 연화점 가까이 가열한 뒤 급랭하여 만든다. 서서히 냉각시키는 것이 아니다.
+    (2024년 제27회 42번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "42-2"
+  type: ox
+  question: 로이유리는 가시광선 투과율을 높인 에너지 절약형 유리이다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    로이유리는 가시광선은 잘 통과시키고 적외선(열선)은 반사하여 냉난방 에너지를 줄인다.
+    (2024년 제27회 42번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "42-3"
+  type: ox
+  question: 배강도 유리는 절단이 불가능하다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    배강도 유리와 강화유리는 열처리한 뒤에는 절단할 수 없다. 필요한 치수로 자른 뒤 열처리한다.
+    (2024년 제27회 42번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "42-4"
+  type: ox
+  question: 유리블록은 보온, 채광, 의장 등의 효과가 있다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    유리블록은 속이 빈 상자 모양이라 보온과 방음 효과가 있고, 빛을 확산시켜 채광과 의장에도 쓴다.
+    (2024년 제27회 42번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "42-5"
+  type: ox
+  question: 접합유리는 파손 시 유리파편의 비산을 방지할 수 있다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    접합유리는 두 장 이상의 판유리 사이에 필름을 넣어 붙인 것이다. 깨져도 파편이 필름에 붙어 있다.
+    (2024년 제27회 42번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "43-1"
+  type: ox
+  question: 아스팔트 프라이머는 바탕면과 방수층을 밀착시킬 목적으로 사용한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    아스팔트 프라이머는 바탕면에 먼저 발라 바탕면과 방수층의 밀착을 좋게 한다.
+    (2024년 제27회 43번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "43-2"
+  type: ox
+  question: 안방수는 바깥방수에 비해 수압이 작고 얕은 지하실 방수공사에 적합하다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    안방수는 시공과 보수가 쉽지만 수압에 약하다. 수압이 작고 얕은 지하실에 적합하다.
+    (2024년 제27회 43번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "43-3"
+  type: ox
+  question: 멤브레인 방수는 불투수성 피막을 형성하는 방수공사이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    멤브레인 방수는 아스팔트, 시트, 도막 등으로 불투수성 피막을 만들어 물을 막는다.
+    (2024년 제27회 43번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "43-4"
+  type: ox
+  question: 시멘트 액체방수 시 치켜올림 부위의 겹침폭은 30mm 이상으로 한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    시멘트 액체방수에서 치켜올림 부위의 겹침폭은 100 mm 이상으로 한다.
+    (2024년 제27회 43번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "43-5"
+  type: ox
+  question: 백업재는 실링재의 줄눈깊이를 소정의 위치로 유지하기 위해 줄눈에 충전하는 성형재료이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    백업재는 줄눈에 채워 실링재의 깊이를 일정하게 유지하고, 실링재가 줄눈 바닥에 붙는 것을 막는다.
+    (2024년 제27회 43번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "44-ㄱ"
+  type: ox
+  question: 비닐 필름 방습지는 신축성 시트계 방습자재에 해당한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    신축성 시트계 방습자재에는 비닐 필름 방습지, 폴리에틸렌 방습층, 방습층 테이프 등이 있다.
+    (2024년 제27회 44번 ㄱ - 정답)
+
+- year: "시설OX24"
+  no: "44-ㄴ"
+  type: ox
+  question: 폴리에틸렌 방습층은 신축성 시트계 방습자재에 해당한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    폴리에틸렌 방습층은 비닐 필름 방습지, 방습층 테이프와 함께 신축성 시트계 방습자재다.
+    (2024년 제27회 44번 ㄴ - 정답)
+
+- year: "시설OX24"
+  no: "44-ㄷ"
+  type: ox
+  question: 아스팔트 필름 방습지는 신축성 시트계 방습자재에 해당한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    아스팔트 필름 방습지는 신축성 시트계가 아니라 박판 시트계 방습자재다.
+    (2024년 제27회 44번 ㄷ - 오답)
+
+- year: "시설OX24"
+  no: "44-ㄹ"
+  type: ox
+  question: 방습층 테이프는 신축성 시트계 방습자재에 해당한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    방습층 테이프는 비닐 필름 방습지, 폴리에틸렌 방습층과 함께 신축성 시트계 방습자재다.
+    (2024년 제27회 44번 ㄹ - 정답)
+
+- year: "시설OX24"
+  no: "45-1"
+  type: ox
+  question: 바니시(varnish)는 입체무늬 등의 도막이 생기도록 만든 에나멜이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    바니시는 안료를 넣지 않아 바탕의 무늬가 보이는 투명한 도료다. 입체무늬가 생기는 에나멜이 아니다.
+    (2024년 제27회 45번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "45-2"
+  type: ox
+  question: 롤러도장은 붓도장보다 도장 속도가 느리지만 일정한 도막두께를 유지할 수 있다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    롤러도장은 붓도장보다 도장 속도가 빠르지만 일정한 도막두께를 유지하기 어렵다. 속도와 두께의 설명이 모두 반대다.
+    (2024년 제27회 45번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "45-3"
+  type: ox
+  question: 도료의 견본품 제출 시 목재 바탕일 경우 100mm × 200mm 크기로 제출한다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: true
+  explanation: |
+    도료의 견본품은 목재 바탕일 경우 100 mm × 200 mm 크기로 제출한다.
+    (2024년 제27회 45번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "45-4"
+  type: ox
+  question: 수지는 물이나 용제에 녹지 않는 무채 또는 유채의 분말이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    물이나 용제에 녹지 않는 무채 또는 유채의 분말은 안료다. 수지는 도막을 만드는 주요 성분이다.
+    (2024년 제27회 45번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "45-5"
+  type: ox
+  question: 철재면 바탕 만들기는 일반적으로 가공 장소에서 바탕재 조립 후에 한다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    철재면 바탕 만들기는 일반적으로 가공 장소에서 바탕재 조립 전에 한다. 조립한 뒤에는 접합부 안쪽을 처리하기 어렵다.
+    (2024년 제27회 45번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "46-1"
+  type: ox
+  question: 비계, 거푸집과 같은 가설재는 간접재료비에 포함된다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    비계, 거푸집 같은 가설재는 완성된 건물에 남지 않으므로 간접재료비에 포함된다.
+    (2024년 제27회 46번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "46-2"
+  type: ox
+  question: 직접노무비에는 현장감독자의 기본급이 포함되지 않는다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    직접노무비는 작업에 직접 종사하는 사람의 임금이다. 현장감독자의 기본급은 간접노무비에 포함된다.
+    (2024년 제27회 46번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "46-3"
+  type: ox
+  question: 개산견적은 과거 유사건물의 견적자료를 참고로 공사비를 개략적으로 산출하는 방법이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    개산견적은 과거 유사건물의 견적자료 등으로 공사비를 개략적으로 산출한다. 도면과 시방서로 정밀하게 산출하는 것은 명세견적이다.
+    (2024년 제27회 46번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "46-4"
+  type: ox
+  question: 공사원가는 일반관리비와 이윤을 포함한다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    공사원가는 재료비, 노무비, 경비를 합한 것이다. 일반관리비와 이윤은 공사원가에 포함되지 않는다.
+    (2024년 제27회 46번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "46-5"
+  type: ox
+  question: 아파트 적산의 경우 단위세대에서 전체로 산출한다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    적산은 작은 곳에서 큰 곳으로 산출한다. 아파트는 단위세대에서 전체로 산출한다.
+    (2024년 제27회 46번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "47-1"
+  type: ox
+  question: 길이 6 m, 높이 2 m의 벽체를 표준형 시멘트 벽돌로 두께 1.0 B, 줄눈너비 10 mm로 쌓을 때, 벽돌의 정미량은 1,720매이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    1.0 B의 정미량은 149매/m²다. 벽 면적이 6 × 2 = 12 m²이므로 149 × 12 = 1,788매다.
+    (2024년 제27회 47번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "47-2"
+  type: ox
+  question: 길이 6 m, 높이 2 m의 벽체를 표준형 시멘트 벽돌로 두께 1.0 B, 줄눈너비 10 mm로 쌓을 때, 벽돌의 정미량은 1,754매이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    1.0 B의 정미량은 149매/m²다. 벽 면적이 6 × 2 = 12 m²이므로 149 × 12 = 1,788매다.
+    (2024년 제27회 47번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "47-3"
+  type: ox
+  question: 길이 6 m, 높이 2 m의 벽체를 표준형 시멘트 벽돌로 두께 1.0 B, 줄눈너비 10 mm로 쌓을 때, 벽돌의 정미량은 1,788매이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: true
+  explanation: |
+    벽 면적은 6 × 2 = 12 m²이고 1.0 B의 정미량은 149매/m²이므로 149 × 12 = 1,788매다. 정미량이므로 할증을 더하지 않는다.
+    (2024년 제27회 47번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "47-4"
+  type: ox
+  question: 길이 6 m, 높이 2 m의 벽체를 표준형 시멘트 벽돌로 두께 1.0 B, 줄눈너비 10 mm로 쌓을 때, 벽돌의 정미량은 1,822매이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    1.0 B의 정미량은 149매/m²다. 벽 면적이 6 × 2 = 12 m²이므로 149 × 12 = 1,788매다.
+    (2024년 제27회 47번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "47-5"
+  type: ox
+  question: 길이 6 m, 높이 2 m의 벽체를 표준형 시멘트 벽돌로 두께 1.0 B, 줄눈너비 10 mm로 쌓을 때, 벽돌의 정미량은 1,856매이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    1.0 B의 정미량은 149매/m²다. 벽 면적이 6 × 2 = 12 m²이므로 149 × 12 = 1,788매다.
+    (2024년 제27회 47번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "48-1"
+  type: ox
+  question: 액상화는 점토지반이 진동 및 지진 등에 의해 압축저항력을 상실하여 액체와 같이 거동하는 현상이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    액상화는 물에 잠긴 느슨한 사질지반에서 일어난다. 진동으로 간극수압이 커져 전단저항력을 잃고 액체처럼 거동하는 현상이다.
+    (2024년 제27회 48번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "48-2"
+  type: ox
+  question: 사운딩(sounding)은 로드의 선단에 설치된 저항체를 지중에 넣고 관입, 회전, 인발 등을 통해 토층의 성상을 탐사하는 시험이다.
+  reference: 공동주택시설개론 | 지반
+  correct: true
+  explanation: |
+    사운딩에는 표준관입시험, 베인테스트, 콘관입시험 등이 있다. 저항체의 관입, 회전, 인발에 대한 저항으로 토층의 성상을 알아낸다.
+    (2024년 제27회 48번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "48-3"
+  type: ox
+  question: 샌드벌킹(sand bulking)은 사질지반의 모래에 물이 배출되어 체적이 축소되는 현상이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    샌드벌킹은 모래가 적은 양의 물을 머금어 체적이 증가하는 현상이다.
+    (2024년 제27회 48번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "48-4"
+  type: ox
+  question: 간극수압은 모래 속에 포함된 물에 의한 하향수압을 의미한다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    간극수압은 흙 입자 사이의 물이 받는 압력으로, 위로 밀어 올리는 상향수압으로 작용한다.
+    (2024년 제27회 48번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "48-5"
+  type: ox
+  question: 압밀은 사질지반에서 외력에 의해 공기가 제거되어 체적이 증가되는 현상이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    압밀은 점토지반이 하중을 받아 간극의 물이 빠져나가면서 체적이 감소하는 현상이다.
+    (2024년 제27회 48번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "49-1"
+  type: ox
+  question: 허용휨내력은 철근콘크리트 독립기초의 기초판 크기(면적) 결정에 큰 영향을 미친다.
+  reference: 공동주택시설개론 | 기초
+  correct: false
+  explanation: |
+    기초판의 면적은 하중 ÷ 허용지내력으로 정한다. 휨에 대한 검토는 주로 기초판의 철근량과 관련된다.
+    (2024년 제27회 49번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "49-2"
+  type: ox
+  question: 허용전단내력은 철근콘크리트 독립기초의 기초판 크기(면적) 결정에 큰 영향을 미친다.
+  reference: 공동주택시설개론 | 기초
+  correct: false
+  explanation: |
+    기초판의 면적은 하중 ÷ 허용지내력으로 정한다. 전단에 대한 검토는 주로 기초판의 두께와 관련된다.
+    (2024년 제27회 49번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "49-3"
+  type: ox
+  question: 허용인장내력은 철근콘크리트 독립기초의 기초판 크기(면적) 결정에 큰 영향을 미친다.
+  reference: 공동주택시설개론 | 기초
+  correct: false
+  explanation: |
+    기초판의 면적은 하중 ÷ 허용지내력으로 정한다. 인장력은 철근이 부담한다.
+    (2024년 제27회 49번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "49-4"
+  type: ox
+  question: 허용부착내력은 철근콘크리트 독립기초의 기초판 크기(면적) 결정에 큰 영향을 미친다.
+  reference: 공동주택시설개론 | 기초
+  correct: false
+  explanation: |
+    기초판의 면적은 하중 ÷ 허용지내력으로 정한다. 부착은 철근의 정착과 관련된다.
+    (2024년 제27회 49번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "49-5"
+  type: ox
+  question: 허용지내력은 철근콘크리트 독립기초의 기초판 크기(면적) 결정에 큰 영향을 미친다.
+  reference: 공동주택시설개론 | 기초
+  correct: true
+  explanation: |
+    기초판은 지반이 하중을 견딜 수 있을 만큼 넓어야 한다. 면적은 하중 ÷ 허용지내력으로 정한다.
+    (2024년 제27회 49번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "50-1"
+  type: ox
+  question: 2방향 슬래브의 경우 단변과 장변의 양 방향으로 하중이 전달된다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    2방향 슬래브는 장변의 길이가 단변의 2배 이하인 슬래브로, 하중이 양 방향으로 전달된다.
+    (2024년 제27회 50번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "50-2"
+  type: ox
+  question: 복근직사각형보의 경우 보 단면의 인장 및 압축 양측에 철근이 배근된다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    복근직사각형보는 인장 측과 압축 측에 모두 철근을 배근한 보다.
+    (2024년 제27회 50번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "50-3"
+  type: ox
+  question: T형보는 보와 슬래브가 일체화되어 슬래브의 일부분이 보의 플랜지를 형성한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    T형보는 보와 일체로 된 슬래브의 일부가 플랜지 역할을 하여 압축력을 함께 부담한다.
+    (2024년 제27회 50번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "50-4"
+  type: ox
+  question: 내력벽은 자중과 더불어 상부층의 연직하중을 지지하는 벽체이다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    내력벽은 자중과 상부층에서 내려오는 연직하중을 지지한다. 자중만 지지하고 칸을 나누는 벽은 비내력벽이다.
+    (2024년 제27회 50번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "50-5"
+  type: ox
+  question: 내력벽의 철근배근 간격은 벽두께의 5배 이하, 500mm 이하로 한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    내력벽의 철근배근 간격은 벽두께의 3배 이하, 450 mm 이하로 한다.
+    (2024년 제27회 50번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "51-1"
+  type: ox
+  question: 보부재의 경우 휨모멘트에 의해 주근을 배근하고, 전단력에 의해 스터럽을 배근한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    보의 주근은 휨모멘트에, 스터럽은 전단력에 저항하도록 배근한다.
+    (2024년 제27회 51번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "51-2"
+  type: ox
+  question: 기둥부재의 경우 띠철근과 나선철근은 콘크리트의 횡방향 벌어짐을 구속하는 효과가 있다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    띠철근과 나선철근은 콘크리트가 옆으로 벌어지는 것을 구속하고 주근의 좌굴도 막는다.
+    (2024년 제27회 51번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "51-3"
+  type: ox
+  question: 주철근에 갈고리를 둘 경우 인장철근보다는 압축철근의 정착길이 확보에 더 큰 효과가 있다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    갈고리는 인장철근의 정착에 효과가 있다. 압축철근의 정착에는 유효하지 않은 것으로 본다.
+    (2024년 제27회 51번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "51-4"
+  type: ox
+  question: 독립기초판의 주근은 주로 휨인장응력을 받는 하단에 배근된다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    독립기초판은 땅에서 올라오는 반력으로 아래쪽이 늘어나므로 주근을 하단에 배근한다.
+    (2024년 제27회 51번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "51-5"
+  type: ox
+  question: 보 주근의 2단 배근에서 상하 철근의 순간격은 25mm 이상으로 한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    보 주근을 2단으로 배근할 때 상하 철근은 같은 연직면에 두고 순간격을 25 mm 이상으로 한다.
+    (2024년 제27회 51번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "52-1"
+  type: ox
+  question: 보단부의 사인장균열은 압축응력과 휨응력의 조합에 의한 응력으로 발생한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    사인장균열은 전단응력과 휨응력의 조합으로 생기는 비스듬한 인장응력 때문에 발생한다.
+    (2024년 제27회 52번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "52-2"
+  type: ox
+  question: 보단부의 사인장균열을 방지하기 위해 주로 수평철근으로 보강한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    사인장균열을 방지하려면 스터럽 등의 전단보강철근을 배근한다.
+    (2024년 제27회 52번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "52-3"
+  type: ox
+  question: 연직하중을 받는 단순보의 중앙부 상단에서 휨인장응력에 의한 수직방향의 균열이 발생한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    연직하중을 받는 단순보의 중앙부는 아래쪽이 늘어나므로 하단에서 휨인장응력에 의한 수직방향의 균열이 생긴다.
+    (2024년 제27회 52번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "52-4"
+  type: ox
+  question: 압축철근비가 클수록 장기처짐은 증가한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    압축철근은 콘크리트의 크리프를 억제한다. 압축철근비가 클수록 장기처짐은 감소한다.
+    (2024년 제27회 52번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "52-5"
+  type: ox
+  question: 1방향 슬래브의 장변방향으로는 건조수축 및 온도변화에 따른 균열방지용 철근을 배근한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    1방향 슬래브의 주근은 단변방향으로 배근하고, 장변방향으로는 수축·온도철근을 배근하여 균열을 막는다.
+    (2024년 제27회 52번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "53-1"
+  type: ox
+  question: 강재의 화학적 성질에서 탄소량이 증가하면 강도는 감소하나, 연성과 용접성은 증가한다.
+  reference: 공동주택시설개론 | 구조재료
+  correct: false
+  explanation: |
+    탄소량이 증가하면 강도는 증가하고 연성과 용접성은 감소한다. 설명이 반대다.
+    (2024년 제27회 53번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "53-2"
+  type: ox
+  question: SN은 건축구조용 압연강재를 의미한다.
+  reference: 공동주택시설개론 | 구조재료
+  correct: true
+  explanation: |
+    SN은 건축구조용 압연강재다. SS는 일반구조용, SM은 용접구조용 압연강재다.
+    (2024년 제27회 53번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "53-3"
+  type: ox
+  question: TMCP강은 극후판의 용접성과 내진성을 개선한 제어열처리강이다.
+  reference: 공동주택시설개론 | 구조재료
+  correct: true
+  explanation: |
+    TMCP강은 압연할 때 온도를 제어하여 만든 강재다. 두꺼운 판에서도 용접성과 내진성이 좋다.
+    (2024년 제27회 53번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "53-4"
+  type: ox
+  question: 판두께 16mm 이하인 경우 SS275의 항복강도는 275 MPa이다.
+  reference: 공동주택시설개론 | 구조재료
+  correct: true
+  explanation: |
+    강재 이름의 숫자는 항복강도를 나타낸다. SS275는 판두께 16 mm 이하에서 항복강도가 275 MPa다.
+    (2024년 제27회 53번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "53-5"
+  type: ox
+  question: 판두께 16mm 초과, 40mm 이하인 경우 SM355의 항복강도는 345 MPa이다.
+  reference: 공동주택시설개론 | 구조재료
+  correct: true
+  explanation: |
+    판이 두꺼워지면 항복강도가 낮아진다. SM355는 16 mm 이하에서 355 MPa, 16 mm 초과 40 mm 이하에서 345 MPa다.
+    (2024년 제27회 53번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "54-1"
+  type: ox
+  question: 고장력볼트 F10T-M24의 표준구멍지름은 26mm이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    M24의 표준구멍지름은 27 mm다. M22까지는 볼트 지름에 2 mm를, M24부터는 3 mm를 더한다.
+    (2024년 제27회 54번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "54-2"
+  type: ox
+  question: 고장력볼트의 경우 표준볼트장력은 설계볼트장력을 10% 할증한 값으로 한다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    표준볼트장력은 시공할 때 조이는 힘으로, 설계볼트장력을 10% 할증한 값이다.
+    (2024년 제27회 54번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "54-3"
+  type: ox
+  question: 플러그용접은 겹침이음에서 전단응력보다는 휨응력을 주로 전달하게 해준다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    플러그용접은 겹침이음에서 전단응력을 전달하고 부재가 들뜨거나 좌굴하는 것을 막는다.
+    (2024년 제27회 54번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "54-4"
+  type: ox
+  question: 필릿용접의 유효단면적은 유효목두께의 2배에 유효길이를 곱한 것이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    필릿용접의 유효단면적은 유효목두께에 유효길이를 곱한 것이다. 유효목두께를 2배로 하지 않는다.
+    (2024년 제27회 54번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "54-5"
+  type: ox
+  question: 용접을 먼저 한 후 고장력볼트를 시공한 경우 접합부의 내력은 양쪽 접합내력의 합으로 본다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    용접을 먼저 한 경우에는 용접이 모든 응력을 부담하는 것으로 본다. 양쪽 접합내력을 합하지 않는다.
+    (2024년 제27회 54번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "55-1"
+  type: ox
+  question: 건식구조는 물을 사용하지 않는 구조로 일체식구조, 목구조 등이 있다.
+  reference: 공동주택시설개론 | 구조형식
+  correct: false
+  explanation: |
+    일체식구조는 콘크리트를 부어 만드는 습식구조다. 건식구조에는 목구조, 철골구조 등이 있다.
+    (2024년 제27회 55번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "55-2"
+  type: ox
+  question: 막구조는 주로 막이 갖는 인장력으로 저항하는 구조이다.
+  reference: 공동주택시설개론 | 구조형식
+  correct: true
+  explanation: |
+    막구조는 얇은 막에 인장력을 주어 하중에 저항한다.
+    (2024년 제27회 55번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "55-3"
+  type: ox
+  question: 현수구조는 케이블의 인장력으로 하중을 지지하는 구조이다.
+  reference: 공동주택시설개론 | 구조형식
+  correct: true
+  explanation: |
+    현수구조는 케이블에 매달아 케이블의 인장력으로 하중을 지지한다.
+    (2024년 제27회 55번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "55-4"
+  type: ox
+  question: 벽식구조는 벽체와 슬래브에 의해 하중이 전달되는 구조이다.
+  reference: 공동주택시설개론 | 구조형식
+  correct: true
+  explanation: |
+    벽식구조는 기둥과 보 없이 벽체와 슬래브로 하중을 전달한다. 아파트에 많이 쓰인다.
+    (2024년 제27회 55번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "55-5"
+  type: ox
+  question: 플랫 플레이트 슬래브는 보와 지판이 없는 구조이다.
+  reference: 공동주택시설개론 | 구조형식
+  correct: true
+  explanation: |
+    플랫 플레이트 슬래브는 보와 지판 없이 슬래브가 기둥에 직접 하중을 전달한다. 지판이나 주두가 있으면 플랫 슬래브다.
+    (2024년 제27회 55번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "56-1"
+  type: ox
+  question: 고열에 견디는 목적으로 불에 직접 면하는 벽난로 등에 사용하는 벽돌은 시멘트벽돌이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    문제의 설명은 내화벽돌이다. 시멘트벽돌은 시멘트와 모래로 만들어 일반 벽체에 쓴다.
+    (2024년 제27회 56번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "56-2"
+  type: ox
+  question: 고열에 견디는 목적으로 불에 직접 면하는 벽난로 등에 사용하는 벽돌은 내화벽돌이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: true
+  explanation: |
+    내화벽돌은 내화점토로 만들어 높은 열에 견딘다. 벽난로나 굴뚝 안쪽 등에 쓴다.
+    (2024년 제27회 56번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "56-3"
+  type: ox
+  question: 고열에 견디는 목적으로 불에 직접 면하는 벽난로 등에 사용하는 벽돌은 오지벽돌이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    문제의 설명은 내화벽돌이다. 오지벽돌은 표면에 유약(오지물)을 입힌 치장용 벽돌이다.
+    (2024년 제27회 56번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "56-4"
+  type: ox
+  question: 고열에 견디는 목적으로 불에 직접 면하는 벽난로 등에 사용하는 벽돌은 아치벽돌이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    문제의 설명은 내화벽돌이다. 아치벽돌은 아치를 쌓기 좋게 쐐기 모양으로 만든 벽돌이다.
+    (2024년 제27회 56번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "56-5"
+  type: ox
+  question: 고열에 견디는 목적으로 불에 직접 면하는 벽난로 등에 사용하는 벽돌은 경량벽돌이다.
+  reference: 공동주택시설개론 | 벽돌공사
+  correct: false
+  explanation: |
+    문제의 설명은 내화벽돌이다. 경량벽돌은 속에 빈틈을 두어 가볍게 하고 단열과 방음 성능을 높인 벽돌이다.
+    (2024년 제27회 56번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "57-1"
+  type: ox
+  question: 소석회, 돌로마이트 플라스터 등은 수경성 재료로서 가수에 의해 경화한다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: false
+  explanation: |
+    소석회와 돌로마이트 플라스터는 공기 중의 탄산가스와 반응하여 굳는 기경성 재료다. 수경성 재료에는 시멘트 모르타르, 석고 플라스터가 있다.
+    (2024년 제27회 57번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "57-2"
+  type: ox
+  question: 바탕처리 시 살붙임바름은 한꺼번에 두껍게 바르는 것이 좋다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: false
+  explanation: |
+    한꺼번에 두껍게 바르면 처지거나 갈라진다. 살붙임바름은 얇게 여러 번 나누어 바른다.
+    (2024년 제27회 57번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "57-3"
+  type: ox
+  question: 시멘트 모르타르 바름 시 초벌바름은 부배합, 재벌 및 정벌바름은 빈배합으로 부착력을 확보한다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: true
+  explanation: |
+    초벌바름은 시멘트가 많은 부배합으로 하여 부착력을 높이고, 재벌과 정벌은 빈배합으로 하여 균열을 줄인다.
+    (2024년 제27회 57번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "57-4"
+  type: ox
+  question: 석고 플라스터는 기경성으로 경화속도가 느려 작업시간이 자유롭다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: false
+  explanation: |
+    석고 플라스터는 수경성이고 경화속도가 빠르다. 작업시간이 제한된다.
+    (2024년 제27회 57번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "57-5"
+  type: ox
+  question: 셀프레벨링재 사용 시 통풍과 기류를 공급해 건조시간을 단축하여 표면평활도를 높인다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: false
+  explanation: |
+    셀프레벨링재를 시공할 때는 통풍과 기류를 막아야 한다. 바람이 닿으면 표면에 물결무늬나 균열이 생긴다.
+    (2024년 제27회 57번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "58-1"
+  type: ox
+  question: 자기질 타일은 물기가 있는 곳과 외부에는 사용할 수 없다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: false
+  explanation: |
+    자기질 타일은 흡수율이 매우 낮고 단단하다. 물기가 있는 곳과 외부에 모두 사용할 수 있다.
+    (2024년 제27회 58번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "58-2"
+  type: ox
+  question: 벽체타일이 시공되는 경우 바닥타일은 벽체타일을 먼저 붙인 후 시공한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    벽체타일을 먼저 붙이고 바닥타일을 시공하면 벽체 작업으로 바닥이 더러워지거나 파손되는 것을 막을 수 있다.
+    (2024년 제27회 58번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "58-3"
+  type: ox
+  question: 접착모르타르의 물시멘트비를 낮추어 동해를 방지한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    물시멘트비를 낮추면 모르타르가 치밀해져 물이 덜 스며들고 얼어 터지는 피해가 줄어든다.
+    (2024년 제27회 58번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "58-4"
+  type: ox
+  question: 줄눈누름을 충분히 하여 빗물침투를 방지한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    줄눈을 충분히 눌러 채우면 틈이 없어져 빗물이 스며들지 않는다.
+    (2024년 제27회 58번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "58-5"
+  type: ox
+  question: 접착력 시험은 타일시공 후 4주 이상일 때 실시한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    접착력 시험은 모르타르가 충분히 굳은 뒤인 타일시공 후 4주 이상일 때 실시한다.
+    (2024년 제27회 58번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "59-1"
+  type: ox
+  question: 지붕면적이 클수록 물매는 작게 하는 것이 좋다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    지붕면적이 클수록 모이는 빗물이 많으므로 물매를 크게 하는 것이 좋다.
+    (2024년 제27회 59번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "59-2"
+  type: ox
+  question: 되물매란 경사가 30°일 때의 물매를 말한다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    되물매는 경사가 45°일 때의 물매다. 45°보다 가파르면 된물매라고 한다.
+    (2024년 제27회 59번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "59-3"
+  type: ox
+  question: 지붕 위에 작은 지붕을 설치하는 것은 박공지붕이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    지붕 위에 작은 지붕을 설치하는 것은 솟을지붕이다. 박공지붕은 지붕면이 양쪽으로 경사진 지붕이다.
+    (2024년 제27회 59번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "59-4"
+  type: ox
+  question: 수평 거멀접기는 이음 방향이 배수 방향과 평행한 방향으로 설치한다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: true
+  explanation: |
+    수평 거멀접기의 이음을 배수 방향과 평행하게 두면 빗물이 이음에 걸리지 않고 흘러내린다.
+    (2024년 제27회 59번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "59-5"
+  type: ox
+  question: 장식홈통은 선홈통 하부에 설치되며, 장식기능 이외에 우수방향을 돌리거나 넘쳐흐름을 방지한다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    장식홈통은 선홈통 상부에 설치하여 우수방향을 돌리거나 넘쳐흐름을 방지한다.
+    (2024년 제27회 59번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "60-1"
+  type: ox
+  question: 공동주택의 공용실, 주거용 건축물의 거실, 판매장의 상점, 도서관의 서고, 기계실의 공조실 중 기본등분포활하중이 가장 작은 것은 공동주택의 공용실이다.
+  reference: 공동주택시설개론 | 구조설계
+  correct: false
+  explanation: |
+    공동주택의 공용실은 5.0 kN/m²다. 가장 작은 것은 2.0 kN/m²인 주거용 건축물의 거실이다.
+    (2024년 제27회 60번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "60-2"
+  type: ox
+  question: 공동주택의 공용실, 주거용 건축물의 거실, 판매장의 상점, 도서관의 서고, 기계실의 공조실 중 기본등분포활하중이 가장 작은 것은 주거용 건축물의 거실이다.
+  reference: 공동주택시설개론 | 구조설계
+  correct: true
+  explanation: |
+    주거용 건축물의 거실은 2.0 kN/m²로 가장 작다. 도서관의 서고는 7.5 kN/m²로 가장 크다.
+    (2024년 제27회 60번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "60-3"
+  type: ox
+  question: 공동주택의 공용실, 주거용 건축물의 거실, 판매장의 상점, 도서관의 서고, 기계실의 공조실 중 기본등분포활하중이 가장 작은 것은 판매장의 상점이다.
+  reference: 공동주택시설개론 | 구조설계
+  correct: false
+  explanation: |
+    판매장의 상점은 1층 5.0 kN/m², 2층 이상 4.0 kN/m²다. 가장 작은 것은 2.0 kN/m²인 주거용 건축물의 거실이다.
+    (2024년 제27회 60번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "60-4"
+  type: ox
+  question: 공동주택의 공용실, 주거용 건축물의 거실, 판매장의 상점, 도서관의 서고, 기계실의 공조실 중 기본등분포활하중이 가장 작은 것은 도서관의 서고이다.
+  reference: 공동주택시설개론 | 구조설계
+  correct: false
+  explanation: |
+    도서관의 서고는 7.5 kN/m²로 다섯 가지 중 가장 크다. 가장 작은 것은 2.0 kN/m²인 주거용 건축물의 거실이다.
+    (2024년 제27회 60번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "60-5"
+  type: ox
+  question: 공동주택의 공용실, 주거용 건축물의 거실, 판매장의 상점, 도서관의 서고, 기계실의 공조실 중 기본등분포활하중이 가장 작은 것은 기계실의 공조실이다.
+  reference: 공동주택시설개론 | 구조설계
+  correct: false
+  explanation: |
+    기계실의 공조실은 5.0 kN/m²다. 가장 작은 것은 2.0 kN/m²인 주거용 건축물의 거실이다.
+    (2024년 제27회 60번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "61-1"
+  type: ox
+  question: 수도법령상 절수설비의 기준에 따르면(공급수압 98 kPa), 소변기는 물을 사용하지 않는 것이거나 사용수량이 2리터 이하인 것이어야 한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: true
+  explanation: |
+    소변기는 물을 사용하지 않는 것이거나 사용수량이 2리터 이하인 것이어야 한다.
+    (2024년 제27회 61번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "61-2"
+  type: ox
+  question: 수도법령상 절수설비의 기준에 따르면(공급수압 98 kPa), 공중용 화장실에 설치하는 수도꼭지는 최대토수유량이 1분당 6리터 이하인 것이어야 한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    공중용 화장실에 설치하는 수도꼭지는 1분당 5리터 이하여야 한다.
+    (2024년 제27회 61번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "61-3"
+  type: ox
+  question: 수도법령상 절수설비의 기준에 따르면(공급수압 98 kPa), 대변기는 사용수량이 9리터 이하인 것이어야 한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    대변기는 사용수량이 6리터 이하여야 한다.
+    (2024년 제27회 61번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "61-4"
+  type: ox
+  question: 수도법령상 절수설비의 기준에 따르면(공급수압 98 kPa), 샤워용 수도꼭지는 샤워호스를 부착한 상태로 측정한 최대토수유량이 1분당 9리터 이하인 것이어야 한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    샤워용 수도꼭지는 1분당 7.5리터 이하여야 한다.
+    (2024년 제27회 61번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "61-5"
+  type: ox
+  question: 수도법령상 절수설비의 기준에 따르면(공급수압 98 kPa), 대·소변 구분형 대변기는 평균사용수량이 9리터 이하인 것이어야 한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    대·소변 구분형 대변기는 평균사용수량이 6리터 이하여야 한다.
+    (2024년 제27회 61번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "62-1"
+  type: ox
+  question: 고가수조방식은 타 급수방식에 비해 수질오염 가능성이 낮다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    고가수조방식은 물을 수조에 저장했다가 공급하므로 다른 급수방식보다 수질오염 가능성이 높다.
+    (2024년 제27회 62번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "62-2"
+  type: ox
+  question: 수도직결방식은 건물 내 정전 시 급수가 불가능하다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    수도직결방식은 상수도의 압력으로 급수하므로 정전이 되어도 급수할 수 있다. 다만 단수가 되면 급수할 수 없다.
+    (2024년 제27회 62번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "62-3"
+  type: ox
+  question: 초고층건물의 급수조닝 방식으로 감압밸브 방식이 있다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: true
+  explanation: |
+    초고층건물의 급수조닝 방식에는 감압밸브 방식, 층별식, 중계식 등이 있다.
+    (2024년 제27회 62번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "62-4"
+  type: ox
+  question: 배관의 크로스커넥션을 통해 수질오염을 방지한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    크로스커넥션은 먹는물 배관에 다른 용도의 배관이 연결되는 것으로 수질오염의 원인이 된다.
+    (2024년 제27회 62번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "62-5"
+  type: ox
+  question: 동시사용률은 위생기기의 개수가 증가할수록 커진다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    위생기기가 많을수록 모두 동시에 쓸 가능성이 작아지므로 동시사용률은 작아진다.
+    (2024년 제27회 62번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "63-1"
+  type: ox
+  question: 부패탱크 방식의 정화조에서 오수는 산화조, 소독조, 부패조의 순서로 처리된다.
+  reference: 공동주택시설개론 | 위생설비
+  correct: false
+  explanation: |
+    오수는 부패조 → 산화조 → 소독조의 순서로 처리된다. 소독조는 마지막이다.
+    (2024년 제27회 63번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "63-2"
+  type: ox
+  question: 부패탱크 방식의 정화조에서 오수는 산화조, 부패조, 소독조의 순서로 처리된다.
+  reference: 공동주택시설개론 | 위생설비
+  correct: false
+  explanation: |
+    오수는 부패조 → 산화조 → 소독조의 순서로 처리된다. 부패조가 산화조보다 먼저다.
+    (2024년 제27회 63번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "63-3"
+  type: ox
+  question: 부패탱크 방식의 정화조에서 오수는 소독조, 부패조, 산화조의 순서로 처리된다.
+  reference: 공동주택시설개론 | 위생설비
+  correct: false
+  explanation: |
+    오수는 부패조 → 산화조 → 소독조의 순서로 처리된다. 소독조는 마지막이다.
+    (2024년 제27회 63번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "63-4"
+  type: ox
+  question: 부패탱크 방식의 정화조에서 오수는 부패조, 산화조, 소독조의 순서로 처리된다.
+  reference: 공동주택시설개론 | 위생설비
+  correct: true
+  explanation: |
+    부패조에서 혐기성균이 분해하고, 산화조에서 호기성균이 산화시킨 뒤, 소독조에서 소독하여 내보낸다.
+    (2024년 제27회 63번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "63-5"
+  type: ox
+  question: 부패탱크 방식의 정화조에서 오수는 부패조, 소독조, 산화조의 순서로 처리된다.
+  reference: 공동주택시설개론 | 위생설비
+  correct: false
+  explanation: |
+    오수는 부패조 → 산화조 → 소독조의 순서로 처리된다. 산화조가 소독조보다 먼저다.
+    (2024년 제27회 63번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "64-1"
+  type: ox
+  question: 급수펌프의 회전수를 증가시켜 양수량을 10% 증가시켰을 때, 양정은 10% 증가하고, 축동력은 21% 증가한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    양정은 회전수의 제곱에 비례하므로 1.1² = 1.21로 21% 증가하고, 축동력은 세제곱에 비례하므로 1.1³ ≒ 1.33으로 약 33% 증가한다.
+    (2024년 제27회 64번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "64-2"
+  type: ox
+  question: 급수펌프의 회전수를 증가시켜 양수량을 10% 증가시켰을 때, 양정은 21% 증가하고, 축동력은 10% 증가한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    양정이 21% 증가하는 것은 맞다. 축동력은 회전수의 세제곱에 비례하므로 1.1³ ≒ 1.33으로 약 33% 증가한다.
+    (2024년 제27회 64번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "64-3"
+  type: ox
+  question: 급수펌프의 회전수를 증가시켜 양수량을 10% 증가시켰을 때, 양정은 21% 증가하고, 축동력은 약 33% 증가한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: true
+  explanation: |
+    양수량은 회전수에, 양정은 회전수의 제곱에, 축동력은 회전수의 세제곱에 비례한다. 1.1² = 1.21, 1.1³ ≒ 1.33이다.
+    (2024년 제27회 64번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "64-4"
+  type: ox
+  question: 급수펌프의 회전수를 증가시켜 양수량을 10% 증가시켰을 때, 양정은 약 33% 증가하고, 축동력은 10% 증가한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    양정은 회전수의 제곱에 비례하므로 21% 증가하고, 축동력은 세제곱에 비례하므로 약 33% 증가한다.
+    (2024년 제27회 64번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "64-5"
+  type: ox
+  question: 급수펌프의 회전수를 증가시켜 양수량을 10% 증가시켰을 때, 양정은 약 33% 증가하고, 축동력은 21% 증가한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    양정과 축동력이 바뀌었다. 양정은 제곱에 비례하여 21%, 축동력은 세제곱에 비례하여 약 33% 증가한다.
+    (2024년 제27회 64번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "65-1"
+  type: ox
+  question: 팽창관 도중에는 배관의 손상을 방지하기 위해 감압밸브를 설치한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: false
+  explanation: |
+    팽창관은 늘어난 물과 증기를 내보내는 안전장치다. 도중에 밸브를 설치하면 막힐 수 있으므로 어떤 밸브도 설치하지 않는다.
+    (2024년 제27회 65번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "65-2"
+  type: ox
+  question: 급탕온도를 일정하게 유지하기 위해 자동온도조절장치를 설치한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    자동온도조절장치는 급탕온도에 따라 증기나 온수의 공급량을 조절하여 온도를 일정하게 유지한다.
+    (2024년 제27회 65번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "65-3"
+  type: ox
+  question: 안전밸브는 저탕조 등의 내부압력이 증가하면 온수를 배출하여 압력을 낮추는 장치이다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    안전밸브는 저탕조 등의 내부압력이 정한 값을 넘으면 온수를 배출하여 압력을 낮춘다.
+    (2024년 제27회 65번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "65-4"
+  type: ox
+  question: 배관의 신축을 흡수 처리하기 위해 스위블 조인트, 벨로즈형 이음 등을 설치한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    급탕배관은 온도변화로 늘어나고 줄어들므로 스위블 조인트, 벨로즈형 이음 등으로 신축을 흡수한다.
+    (2024년 제27회 65번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "65-5"
+  type: ox
+  question: 팽창탱크의 용량은 급탕 계통 내 전체 수량에 대한 팽창량을 기준으로 산정한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    팽창탱크의 용량은 급탕 계통 내 전체 수량이 데워질 때 늘어나는 부피를 기준으로 산정한다.
+    (2024년 제27회 65번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "66-1"
+  type: ox
+  question: 배수수직관의 최하단부는 배수 배관에서 청소구를 설치하는 장소이다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    배수수직관의 최하단부는 흐름의 방향이 바뀌고 찌꺼기가 쌓이기 쉬우므로 청소구를 설치한다.
+    (2024년 제27회 66번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "66-2"
+  type: ox
+  question: 배수수평지관의 최하단부는 배수 배관에서 청소구를 설치하는 장소이다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    배수수평지관은 최하단부가 아니라 최상단부(기점)에 청소구를 설치한다. 위쪽에서 아래쪽으로 청소하기 위한 것이다.
+    (2024년 제27회 66번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "66-3"
+  type: ox
+  question: 건물 배수관과 부지 하수관이 접속하는 곳은 배수 배관에서 청소구를 설치하는 장소이다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    건물 배수관과 부지 하수관이 접속하는 곳은 막히기 쉽고 점검이 필요하므로 청소구를 설치한다.
+    (2024년 제27회 66번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "66-4"
+  type: ox
+  question: 배관이 45° 이상의 각도로 구부러지는 곳은 배수 배관에서 청소구를 설치하는 장소이다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    배관이 크게 구부러지는 곳은 막히기 쉬우므로 청소구를 설치한다.
+    (2024년 제27회 66번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "66-5"
+  type: ox
+  question: 관경이 100 mm를 초과하는 수평관에서는 직선길이 30 m 이내마다 청소구를 설치한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    수평관은 관경 100 mm 이하이면 15 m 이내마다, 100 mm를 초과하면 30 m 이내마다 청소구를 설치한다.
+    (2024년 제27회 66번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "67-ㄱ"
+  type: ox
+  question: 복사난방은 대류난방과 비교하여 실내 상하 온도분포의 편차가 작다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    복사난방은 바닥 등의 넓은 면에서 열을 내보내므로 실내의 온도분포가 고르다.
+    (2024년 제27회 67번 ㄱ - 정답)
+
+- year: "시설OX24"
+  no: "67-ㄴ"
+  type: ox
+  question: 복사난방은 대류난방과 비교하여 배관이 구조체에 매립되는 경우 열매체 누설 시 유지보수가 어렵다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    배관이 구조체 속에 묻혀 있으면 새는 곳을 찾기 어렵고, 고치려면 구조체를 뜯어야 한다.
+    (2024년 제27회 67번 ㄴ - 정답)
+
+- year: "시설OX24"
+  no: "67-ㄷ"
+  type: ox
+  question: 복사난방은 대류난방과 비교하여 저온수를 이용하는 방식의 경우 일시적인 난방에 효과적이다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    구조체를 먼저 데워야 하므로 예열시간이 길다. 일시적인 난방에는 적합하지 않다.
+    (2024년 제27회 67번 ㄷ - 오답)
+
+- year: "시설OX24"
+  no: "67-ㄹ"
+  type: ox
+  question: 복사난방은 대류난방과 비교하여 실(室)이 개방된 상태에서도 난방 효과가 있다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    복사열은 공기를 거치지 않고 사람과 물체에 직접 전달된다. 문이 열려 있어도 난방 효과가 있다.
+    (2024년 제27회 67번 ㄹ - 정답)
+
+- year: "시설OX24"
+  no: "68-1"
+  type: ox
+  question: 온수난방은 증기난방에 비해 방열량을 조절하기 쉽다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    온수난방은 온수의 온도와 유량으로 방열량을 쉽게 조절할 수 있다.
+    (2024년 제27회 68번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "68-2"
+  type: ox
+  question: 온수난방에서 직접환수방식은 역환수방식에 비해 각 방열기에 온수를 균등히 공급할 수 있다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    온수를 균등히 공급하는 데 유리한 것은 역환수방식이다. 각 방열기까지의 배관길이가 비슷해져 유량이 고르다.
+    (2024년 제27회 68번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "68-3"
+  type: ox
+  question: 증기난방은 온수난방에 비해 방열기의 방열면적을 작게 할 수 있다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    증기는 온수보다 온도가 높아 방열량이 크다. 같은 난방부하이면 방열면적을 작게 할 수 있다.
+    (2024년 제27회 68번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "68-4"
+  type: ox
+  question: 온수난방은 증기난방에 비해 예열시간이 길다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    온수난방은 물의 열용량이 커서 예열시간이 길고, 난방을 멈추어도 여열이 오래 간다.
+    (2024년 제27회 68번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "68-5"
+  type: ox
+  question: 지역난방방식에서 고온수를 열매로 할 경우에는 공동주택 단지 내의 기계실 등에서 열교환을 한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    고온수를 세대에 바로 보내지 않고, 단지 내의 기계실 등에서 열교환기로 난방용 온수를 만들어 공급한다.
+    (2024년 제27회 68번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "69-1"
+  type: ox
+  question: 상용출력은 난방부하, 급탕부하 및 축열부하의 합이다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    상용출력은 난방부하, 급탕부하 및 배관부하의 합이다. 여기에 예열부하를 더하면 정격출력이다.
+    (2024년 제27회 69번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "69-2"
+  type: ox
+  question: 환산증발량은 100℃의 물을 102℃의 증기로 증발시키는 것을 기준으로 하여 보일러의 실제증발량을 환산한 것이다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    환산증발량은 100 ℃의 물을 100 ℃의 증기로 증발시키는 것을 기준으로 실제증발량을 환산한 것이다.
+    (2024년 제27회 69번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "69-3"
+  type: ox
+  question: 수관보일러는 노통연관보일러에 비해 대규모 시설에 적합하다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    수관보일러는 여러 개의 관 속으로 물을 흘려 가열한다. 증기 발생이 빠르고 고압·대용량에 적합하여 대규모 시설에 쓴다.
+    (2024년 제27회 69번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "69-4"
+  type: ox
+  question: 이코노마이저(economizer)는 보일러 배기가스에서 회수한 열로 연소용 공기를 예열하는 장치이다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    이코노마이저(절탄기)는 배기가스의 열로 보일러에 넣는 급수를 예열한다. 연소용 공기를 예열하는 것은 공기예열기다.
+    (2024년 제27회 69번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "69-5"
+  type: ox
+  question: 저위발열량은 연료 연소 시 발생하는 수증기의 잠열을 포함한 것이다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    수증기의 잠열을 포함한 것은 고위발열량이다. 저위발열량은 잠열을 뺀 것이다.
+    (2024년 제27회 69번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "70-1"
+  type: ox
+  question: 배관에 흐르는 유체의 마찰손실수두는 배관의 길이에 비례한다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: true
+  explanation: |
+    마찰손실수두 = 마찰계수 × (길이 ÷ 내경) × (유속² ÷ 2g)이다. 길이에 비례한다.
+    (2024년 제27회 70번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "70-2"
+  type: ox
+  question: 배관에 흐르는 유체의 마찰손실수두는 배관의 내경에 반비례한다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: true
+  explanation: |
+    마찰손실수두 = 마찰계수 × (길이 ÷ 내경) × (유속² ÷ 2g)이다. 내경에 반비례한다.
+    (2024년 제27회 70번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "70-3"
+  type: ox
+  question: 배관에 흐르는 유체의 마찰손실수두는 중력가속도에 반비례한다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: true
+  explanation: |
+    마찰손실수두 = 마찰계수 × (길이 ÷ 내경) × (유속² ÷ 2g)이다. 중력가속도에 반비례한다.
+    (2024년 제27회 70번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "70-4"
+  type: ox
+  question: 배관에 흐르는 유체의 마찰손실수두는 배관의 마찰계수에 비례한다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: true
+  explanation: |
+    마찰손실수두 = 마찰계수 × (길이 ÷ 내경) × (유속² ÷ 2g)이다. 마찰계수에 비례한다.
+    (2024년 제27회 70번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "70-5"
+  type: ox
+  question: 배관에 흐르는 유체의 마찰손실수두는 유체의 속도에 비례한다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: false
+  explanation: |
+    마찰손실수두는 유체의 속도의 제곱에 비례한다. 속도가 2배가 되면 마찰손실은 4배가 된다.
+    (2024년 제27회 70번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "71-1"
+  type: ox
+  question: 물의 비열이 4.2 kJ/kg·K, 100 ℃ 온수의 증발잠열이 2,257 kJ/kg일 때, 20 ℃의 물 3 kg을 100 ℃의 증기로 만드는 데 필요한 열량은 3,153 kJ이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: false
+  explanation: |
+    현열 3 × 4.2 × 80 = 1,008 kJ과 잠열 3 × 2,257 = 6,771 kJ을 더하면 7,779 kJ이다.
+    (2024년 제27회 71번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "71-2"
+  type: ox
+  question: 물의 비열이 4.2 kJ/kg·K, 100 ℃ 온수의 증발잠열이 2,257 kJ/kg일 때, 20 ℃의 물 3 kg을 100 ℃의 증기로 만드는 데 필요한 열량은 3,265 kJ이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: false
+  explanation: |
+    3,265 kJ은 잠열을 1 kg분(2,257 kJ)만 더한 값이다. 3 kg이므로 1,008 + 6,771 = 7,779 kJ이다.
+    (2024년 제27회 71번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "71-3"
+  type: ox
+  question: 물의 비열이 4.2 kJ/kg·K, 100 ℃ 온수의 증발잠열이 2,257 kJ/kg일 때, 20 ℃의 물 3 kg을 100 ℃의 증기로 만드는 데 필요한 열량은 6,771 kJ이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: false
+  explanation: |
+    6,771 kJ은 잠열(3 × 2,257)만 계산한 값이다. 100 ℃까지 데우는 현열 1,008 kJ을 더하면 7,779 kJ이다.
+    (2024년 제27회 71번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "71-4"
+  type: ox
+  question: 물의 비열이 4.2 kJ/kg·K, 100 ℃ 온수의 증발잠열이 2,257 kJ/kg일 때, 20 ℃의 물 3 kg을 100 ℃의 증기로 만드는 데 필요한 열량은 7,779 kJ이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: true
+  explanation: |
+    현열 3 × 4.2 × (100 - 20) = 1,008 kJ과 잠열 3 × 2,257 = 6,771 kJ을 더하면 7,779 kJ이다.
+    (2024년 제27회 71번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "71-5"
+  type: ox
+  question: 물의 비열이 4.2 kJ/kg·K, 100 ℃ 온수의 증발잠열이 2,257 kJ/kg일 때, 20 ℃의 물 3 kg을 100 ℃의 증기로 만드는 데 필요한 열량은 8,031 kJ이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: false
+  explanation: |
+    8,031 kJ은 온도차를 100 ℃로 잘못 계산한 값이다. 온도차는 100 - 20 = 80 ℃이므로 7,779 kJ이다.
+    (2024년 제27회 71번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "72-1"
+  type: ox
+  question: 중앙식에서 온수를 빨리 얻기 위해 단관식을 적용한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: false
+  explanation: |
+    온수를 빨리 얻으려면 급탕관과 반탕관을 두어 온수를 순환시키는 복관식을 적용한다. 단관식은 관 속의 식은 물이 먼저 나온다.
+    (2024년 제27회 72번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "72-2"
+  type: ox
+  question: 중앙식은 국소식(개별식)에 비해 배관에서의 열손실이 크다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    중앙식은 한곳에서 데운 온수를 긴 배관으로 보내므로 국소식보다 배관에서의 열손실이 크다.
+    (2024년 제27회 72번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "72-3"
+  type: ox
+  question: 대형 건물에는 간접가열식이 직접가열식보다 적합하다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    간접가열식은 저압의 보일러로도 높은 곳까지 공급할 수 있어 대형 건물에 적합하다.
+    (2024년 제27회 72번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "72-4"
+  type: ox
+  question: 배관의 신축을 고려하여 배관이 벽이나 바닥을 관통하는 경우 슬리브를 사용한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    슬리브를 넣으면 배관이 벽이나 바닥에 고정되지 않아 자유롭게 신축할 수 있고 교체하기도 쉽다.
+    (2024년 제27회 72번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "72-5"
+  type: ox
+  question: 간접가열식은 직접가열식에 비해 저압의 보일러를 적용할 수 있다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    간접가열식은 급탕의 수압이 보일러에 직접 걸리지 않으므로 저압의 보일러를 적용할 수 있다.
+    (2024년 제27회 72번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "73-1"
+  type: ox
+  question: 배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은 결합통기관이다.
+  reference: 공동주택시설개론 | 통기설비
+  correct: true
+  explanation: |
+    결합통기관은 고층건물에서 배수수직관과 통기수직관을 연결하여 배수수직관 내의 압력변동을 방지한다.
+    (2024년 제27회 73번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "73-2"
+  type: ox
+  question: 배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은 공용통기관이다.
+  reference: 공동주택시설개론 | 통기설비
+  correct: false
+  explanation: |
+    문제의 설명은 결합통기관이다. 공용통기관은 나란히 있거나 맞대어 있는 두 기구의 트랩을 하나로 통기하는 관이다.
+    (2024년 제27회 73번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "73-3"
+  type: ox
+  question: 배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은 각개통기관이다.
+  reference: 공동주택시설개론 | 통기설비
+  correct: false
+  explanation: |
+    문제의 설명은 결합통기관이다. 각개통기관은 위생기구마다 하나씩 설치하는 통기관이다.
+    (2024년 제27회 73번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "73-4"
+  type: ox
+  question: 배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은 루프통기관이다.
+  reference: 공동주택시설개론 | 통기설비
+  correct: false
+  explanation: |
+    문제의 설명은 결합통기관이다. 루프통기관은 두 개 이상의 기구를 묶어 하나의 관으로 통기한다.
+    (2024년 제27회 73번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "73-5"
+  type: ox
+  question: 배수수직관 내의 압력변동을 방지하기 위해 배수수직관과 통기수직관을 연결하는 통기관은 신정통기관이다.
+  reference: 공동주택시설개론 | 통기설비
+  correct: false
+  explanation: |
+    문제의 설명은 결합통기관이다. 신정통기관은 배수수직관의 상부를 그대로 연장하여 대기 중에 여는 통기관이다.
+    (2024년 제27회 73번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "74-1"
+  type: ox
+  question: 피난용승강기 전용 예비전원은 초고층 건축물의 경우 30분 이상, 준초고층 건축물의 경우 1시간 이상 작동이 가능한 용량이어야 한다.
+  reference: 공동주택시설개론 | 소방·방재설비
+  correct: false
+  explanation: |
+    초고층 건축물은 2시간 이상, 준초고층 건축물은 1시간 이상이어야 한다.
+    (2024년 제27회 74번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "74-2"
+  type: ox
+  question: 피난용승강기 전용 예비전원은 초고층 건축물의 경우 1시간 이상, 준초고층 건축물의 경우 30분 이상 작동이 가능한 용량이어야 한다.
+  reference: 공동주택시설개론 | 소방·방재설비
+  correct: false
+  explanation: |
+    초고층 건축물은 2시간 이상, 준초고층 건축물은 1시간 이상이어야 한다.
+    (2024년 제27회 74번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "74-3"
+  type: ox
+  question: 피난용승강기 전용 예비전원은 초고층 건축물의 경우 2시간 이상, 준초고층 건축물의 경우 30분 이상 작동이 가능한 용량이어야 한다.
+  reference: 공동주택시설개론 | 소방·방재설비
+  correct: false
+  explanation: |
+    초고층 건축물의 2시간은 맞지만 준초고층 건축물은 1시간 이상이어야 한다.
+    (2024년 제27회 74번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "74-4"
+  type: ox
+  question: 피난용승강기 전용 예비전원은 초고층 건축물의 경우 2시간 이상, 준초고층 건축물의 경우 1시간 이상 작동이 가능한 용량이어야 한다.
+  reference: 공동주택시설개론 | 소방·방재설비
+  correct: true
+  explanation: |
+    건축물의 피난·방화구조 등의 기준에 관한 규칙 제30조의 내용이다.
+    (2024년 제27회 74번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "74-5"
+  type: ox
+  question: 피난용승강기 전용 예비전원은 초고층 건축물의 경우 3시간 이상, 준초고층 건축물의 경우 30분 이상 작동이 가능한 용량이어야 한다.
+  reference: 공동주택시설개론 | 소방·방재설비
+  correct: false
+  explanation: |
+    초고층 건축물은 2시간 이상, 준초고층 건축물은 1시간 이상이어야 한다.
+    (2024년 제27회 74번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "75-1"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준에서 전력은 원격검침시스템의 검침정보로 명시되어 있다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    원격검침시스템은 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 원격으로 검침한다.
+    (2024년 제27회 75번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "75-2"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준에서 가스는 원격검침시스템의 검침정보로 명시되어 있다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    원격검침시스템은 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 원격으로 검침한다.
+    (2024년 제27회 75번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "75-3"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준에서 수도는 원격검침시스템의 검침정보로 명시되어 있다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    원격검침시스템은 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 원격으로 검침한다.
+    (2024년 제27회 75번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "75-4"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준에서 난방은 원격검침시스템의 검침정보로 명시되어 있다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    원격검침시스템은 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 원격으로 검침한다.
+    (2024년 제27회 75번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "75-5"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준에서 출입은 원격검침시스템의 검침정보로 명시되어 있다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: false
+  explanation: |
+    출입은 사용량을 재는 대상이 아니다. 출입의 원격 제어는 원격제어기기, 출입 관리는 전자출입시스템의 기능이다.
+    (2024년 제27회 75번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "76-1"
+  type: ox
+  question: 가스계량기와 전기개폐기 및 전기점멸기와의 거리는 30cm 이상의 거리를 유지하여야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: false
+  explanation: |
+    가스계량기와 전기계량기 및 전기개폐기 사이는 60 cm 이상, 전기점멸기와의 사이는 30 cm 이상이다. 전기개폐기까지 30 cm라고 한 부분이 틀렸다.
+    (2024년 제27회 76번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "76-2"
+  type: ox
+  question: 지하매설배관은 최고사용압력이 저압인 배관은 황색으로, 중압 이상인 배관은 붉은색으로 도색하여야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: true
+  explanation: |
+    지하매설배관은 최고사용압력이 저압이면 황색, 중압 이상이면 붉은색으로 도색한다.
+    (2024년 제27회 76번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "76-3"
+  type: ox
+  question: 가스계량기와 화기(그 시설 안에서 사용하는 자체화기는 제외한다) 사이에 유지하여야 하는 거리는 1.5m 이상으로 하여야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: false
+  explanation: |
+    가스계량기와 화기 사이에는 2 m 이상의 거리를 유지해야 한다.
+    (2024년 제27회 76번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "76-4"
+  type: ox
+  question: 가스계량기와 절연조치를 하지 아니한 전선과의 거리는 10cm 이상의 거리를 유지하여야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: false
+  explanation: |
+    가스계량기와 절연조치를 하지 않은 전선 사이에는 15 cm 이상의 거리를 유지해야 한다.
+    (2024년 제27회 76번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "76-5"
+  type: ox
+  question: 가스배관은 움직이지 않도록 고정 부착하는 조치를 하되 그 호칭지름이 13mm 미만의 것에는 2m마다 고정 장치를 설치하여야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: false
+  explanation: |
+    고정 장치는 호칭지름 13 mm 미만은 1 m마다, 13 mm 이상 33 mm 미만은 2 m마다, 33 mm 이상은 3 m마다 설치한다.
+    (2024년 제27회 76번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "77-1"
+  type: ox
+  question: 옥내소화전설비의 배관을 연결송수관설비와 겸용하는 경우, 주배관은 구경 60 mm 이상, 방수구로 연결되는 배관은 구경 40 mm 이상으로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    주배관은 100 mm 이상, 방수구로 연결되는 배관은 65 mm 이상이어야 한다.
+    (2024년 제27회 77번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "77-2"
+  type: ox
+  question: 옥내소화전설비의 배관을 연결송수관설비와 겸용하는 경우, 주배관은 구경 65 mm 이상, 방수구로 연결되는 배관은 구경 40 mm 이상으로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    주배관은 100 mm 이상, 방수구로 연결되는 배관은 65 mm 이상이어야 한다.
+    (2024년 제27회 77번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "77-3"
+  type: ox
+  question: 옥내소화전설비의 배관을 연결송수관설비와 겸용하는 경우, 주배관은 구경 65 mm 이상, 방수구로 연결되는 배관은 구경 45 mm 이상으로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    주배관은 100 mm 이상, 방수구로 연결되는 배관은 65 mm 이상이어야 한다.
+    (2024년 제27회 77번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "77-4"
+  type: ox
+  question: 옥내소화전설비의 배관을 연결송수관설비와 겸용하는 경우, 주배관은 구경 100 mm 이상, 방수구로 연결되는 배관은 구경 45 mm 이상으로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    주배관의 100 mm는 맞지만 방수구로 연결되는 배관은 65 mm 이상이어야 한다.
+    (2024년 제27회 77번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "77-5"
+  type: ox
+  question: 옥내소화전설비의 배관을 연결송수관설비와 겸용하는 경우, 주배관은 구경 100 mm 이상, 방수구로 연결되는 배관은 구경 65 mm 이상으로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    연결송수관은 소방차가 보내는 물을 쓰므로 겸용할 때는 주배관 100 mm 이상, 방수구 연결 배관 65 mm 이상으로 한다.
+    (2024년 제27회 77번 5번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "78-1"
+  type: ox
+  question: 공동주택의 화재안전성능기준상 소화기는 바닥면적 100제곱미터 마다 1단위 이상의 능력단위를 기준으로 설치해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    소화기는 바닥면적 100제곱미터마다 1단위 이상의 능력단위를 기준으로 설치해야 한다.
+    (2024년 제27회 78번 1번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "78-2"
+  type: ox
+  question: 공동주택의 화재안전성능기준상 주거용 주방자동소화장치는 아파트등의 주방에 열원(가스 또는 전기)의 종류에 적합한 것으로 설치하고, 열원을 차단할 수 있는 차단장치를 설치해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    주거용 주방자동소화장치는 열원의 종류에 맞는 것으로 설치하고, 불이 나면 열원을 끊을 수 있는 차단장치를 설치해야 한다.
+    (2024년 제27회 78번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "78-3"
+  type: ox
+  question: 공동주택의 화재안전성능기준상 아파트등의 경우 실내에 설치하는 비상방송설비의 확성기 음성입력은 2와트 이상이어야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    아파트등의 실내에 설치하는 비상방송설비의 확성기 음성입력은 2와트 이상이어야 한다.
+    (2024년 제27회 78번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "78-4"
+  type: ox
+  question: 공동주택의 화재안전성능기준상 세대 내 거실(취침용도로 사용될 수 있는 통상적인 방 및 거실을 말한다)에는 연기감지기를 설치해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    연기는 불꽃이나 열보다 먼저 퍼진다. 잠을 자는 방과 거실에는 연기감지기를 설치하여 화재를 빨리 알 수 있게 한다.
+    (2024년 제27회 78번 4번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "78-5"
+  type: ox
+  question: 공동주택의 화재안전성능기준상 아파트등의 세대 내 스프링클러헤드를 설치하는 경우 천장·반자·천장과 반자사이·덕트·선반등의 각 부분으로부터 하나의 스프링클러헤드까지의 수평거리는 3.2미터 이하로 해야 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    아파트등의 세대 내 스프링클러헤드까지의 수평거리는 2.6미터 이하로 해야 한다.
+    (2024년 제27회 78번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "79-1"
+  type: ox
+  question: 열관류저항이 3.5 m²·K/W인 벽체에 열전도율 0.04 W/m·K, 두께 60 mm의 단열재를 보강하면, 벽체의 열관류율은 0.15 W/m²·K가 된다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    단열재의 열저항은 0.06 ÷ 0.04 = 1.5이고, 전체 열저항은 3.5 + 1.5 = 5.0이다. 열관류율은 1 ÷ 5.0 = 0.20 W/m²·K다.
+    (2024년 제27회 79번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "79-2"
+  type: ox
+  question: 열관류저항이 3.5 m²·K/W인 벽체에 열전도율 0.04 W/m·K, 두께 60 mm의 단열재를 보강하면, 벽체의 열관류율은 0.20 W/m²·K가 된다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: true
+  explanation: |
+    단열재의 열저항은 0.06 ÷ 0.04 = 1.5이고, 전체 열저항은 3.5 + 1.5 = 5.0이다. 열관류율은 그 역수인 0.20 W/m²·K다.
+    (2024년 제27회 79번 2번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "79-3"
+  type: ox
+  question: 열관류저항이 3.5 m²·K/W인 벽체에 열전도율 0.04 W/m·K, 두께 60 mm의 단열재를 보강하면, 벽체의 열관류율은 0.25 W/m²·K가 된다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    단열재의 열저항은 0.06 ÷ 0.04 = 1.5이고, 전체 열저항은 3.5 + 1.5 = 5.0이다. 열관류율은 1 ÷ 5.0 = 0.20 W/m²·K다.
+    (2024년 제27회 79번 3번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "79-4"
+  type: ox
+  question: 열관류저항이 3.5 m²·K/W인 벽체에 열전도율 0.04 W/m·K, 두께 60 mm의 단열재를 보강하면, 벽체의 열관류율은 0.30 W/m²·K가 된다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    단열재의 열저항은 0.06 ÷ 0.04 = 1.5이고, 전체 열저항은 3.5 + 1.5 = 5.0이다. 열관류율은 1 ÷ 5.0 = 0.20 W/m²·K다.
+    (2024년 제27회 79번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "79-5"
+  type: ox
+  question: 열관류저항이 3.5 m²·K/W인 벽체에 열전도율 0.04 W/m·K, 두께 60 mm의 단열재를 보강하면, 벽체의 열관류율은 0.35 W/m²·K가 된다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    단열재의 열저항은 0.06 ÷ 0.04 = 1.5이고, 전체 열저항은 3.5 + 1.5 = 5.0이다. 열관류율은 1 ÷ 5.0 = 0.20 W/m²·K다.
+    (2024년 제27회 79번 5번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "80-1"
+  type: ox
+  question: 광도는 광원에서 발산하는 빛의 양을 의미하며, 단위는 루멘(lm)을 사용한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    광원에서 발산하는 빛의 양은 광속이고 단위는 루멘(lm)이다. 광도는 빛의 세기이고 단위는 칸델라(cd)다.
+    (2024년 제27회 80번 1번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "80-2"
+  type: ox
+  question: 어떤 물체의 색깔이 태양광 아래에서 보이는 색과 동일한 색으로 인식될 경우, 그 광원의 연색지수를 Ra50으로 한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    태양광 아래에서 보이는 색과 같게 보이는 광원의 연색지수는 Ra 100이다.
+    (2024년 제27회 80번 2번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "80-3"
+  type: ox
+  question: 밝은 곳에서 어두운 곳으로 들어갈 때 동공이 확대되어 감광도가 높아지는 현상을 암순응이라고 한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    어두운 곳에 눈이 적응하는 것이 암순응, 밝은 곳에 적응하는 것이 명순응이다. 암순응이 더 오래 걸린다.
+    (2024년 제27회 80번 3번 선지 - 정답)
+
+- year: "시설OX24"
+  no: "80-4"
+  type: ox
+  question: 수은등은 메탈할라이드등보다 효율과 연색성이 좋다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    메탈할라이드등은 수은등에 금속 할로겐화물을 넣어 개선한 것으로, 수은등보다 효율과 연색성이 좋다.
+    (2024년 제27회 80번 4번 선지 - 오답)
+
+- year: "시설OX24"
+  no: "80-5"
+  type: ox
+  question: 코브조명은 천장을 비추어 현휘를 방지할 수 있는 직접조명 방식이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    코브조명은 광원을 숨기고 천장이나 벽에 반사된 빛을 이용하는 간접조명 방식이다.
+    (2024년 제27회 80번 5번 선지 - 오답)
+`,T3=`- year: "2025"
   no: "1"
   type: choice
   question: |
@@ -13756,10 +15731,10 @@ Error generating stack: `+o.message+`
     건축물에 작용하는 하중에 관한 설명으로 옳은 것은?
   reference: 공동주택시설개론 | 구조역학
   explanation: |
-    ① 기본지상설하중은 재현기간 100년에 대한 수직 최적설깊이를 기준으로 한다. (옳음)
+    ① 기본지상설하중은 재현기간 100년에 대한 수직 최심적설깊이를 기준으로 한다. (옳음)
     ② 점유 사용 하중은 활하중. ③ 크기·위치 변화는 활하중. ④ 유효건물중량에 포함됨. ⑤ 반대.
   options:
-    - text: 기본지상설하중은 재현기간 100년에 대한 수직 최적설깊이를 기준으로 한다.
+    - text: 기본지상설하중은 재현기간 100년에 대한 수직 최심적설깊이를 기준으로 한다.
       correct: true
     - text: 건축물을 점유 사용함으로써 발생하는 하중은 고정하중이다.
     - text: 고정하중은 활하중에 비해 하중의 크기와 위치가 수시로 변화한다.
@@ -13790,11 +15765,11 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 철근콘크리트
   explanation: |
     ③ 슬래브 주근은 배력철근보다 바깥쪽(표면 가까이)에 배치하여 유효깊이를 최대화해야 한다.
-    "배력철근 안쪽의 슬래브 중심 가까이"라는 설명이 틀림.
+    "배력철근 안쪽인 슬래브 중심 가까이"라는 설명이 틀림.
   options:
     - text: 기둥 띠철근은 주근의 좌굴방지와 전단보강의 역할을 한다.
     - text: 보의 축방향 철근은 휨모멘트에 저항한다.
-    - text: 슬래브 주근은 배력철근 안쪽의 슬래브 중심 가까이 배근한다.
+    - text: 슬래브 주근은 배력철근 안쪽인 슬래브 중심 가까이 배근한다.
       correct: true
     - text: 1방향 슬래브 주근은 단변방향 철근으로 휨모멘트에 저항한다.
     - text: 기둥 주근은 압축력에 주로 저항한다.
@@ -13806,7 +15781,7 @@ Error generating stack: `+o.message+`
     철근콘크리트구조의 특징에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 철근콘크리트
   explanation: |
-    ⑤ 피복두께 = 주근의 외면(표면)에서 콘크리트 표면까지의 거리.
+    ⑤ 피복두께 = 가장 바깥쪽 철근의 표면에서 콘크리트 표면까지의 최단 거리.
     "주근 중심에서"라고 한 것이 틀림.
   options:
     - text: 철근과 콘크리트의 선팽창계수는 거의 같다.
@@ -13826,8 +15801,8 @@ Error generating stack: `+o.message+`
                  (가)
   reference: 공동주택시설개론 | 철근콘크리트
   explanation: |
-    철근 표면 기호: K(한국), HS(고강도), 35(호칭지름), 4(강도등급 = SD400급).
-    '4'는 철근강도 등급을 나타낸다.
+    철근 표면 기호: K(원산지, 한국), HS(제조사), 35(호칭지름 D35), 4(강도 SD400).
+    '4'는 철근강도를 나타낸다.
   options:
     - text: 이형철근
     - text: 일반철근
@@ -13861,8 +15836,9 @@ Error generating stack: `+o.message+`
     [그림: T형 부재 용접, 기호 12/50-200 표시]
   reference: 공동주택시설개론 | 철골구조
   explanation: |
-    모살(fillet)용접에서 '12'는 각장(다리길이)이지 유효목두께가 아님.
-    유효목두께 = 각장 × 1/√2 ≈ 8.5 mm. → ①이 틀린 설명.
+    모살(fillet)용접에서 '12'는 용접치수(다리길이)이지 유효목두께가 아님.
+    유효목두께 = 0.7 × 12 = 8.4mm. → ①이 틀린 설명.
+    '50-200'은 용접길이 50mm, 용접피치 200mm를 나타낸다.
   options:
     - text: 유효목두께는 12mm이다.
       correct: true
@@ -13878,8 +15854,8 @@ Error generating stack: `+o.message+`
     강판 두께가 20mm인 SM275 구조용 강재의 항복강도는?
   reference: 공동주택시설개론 | 철골구조
   explanation: |
-    SM275: 두께 40mm 이하의 경우 항복강도 기준.
-    두께 16~40mm 범위에서는 265 MPa.
+    SM275의 항복강도: 두께 16mm 이하 275 MPa, 16mm 초과 40mm 이하 265 MPa.
+    두께가 20mm이므로 265 MPa.
   options:
     - text: 235 MPa
     - text: 245 MPa
@@ -13895,13 +15871,13 @@ Error generating stack: `+o.message+`
     미장공사에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 미장공사
   explanation: |
-    ② 압송뿜칠기계로 두께 20mm 초과 시: 초벌·중벌·재벌 3회로 나누어야 한다.
+    ② 압송뿜칠기계로 바름하는 두께가 20mm를 넘으면 초벌·재벌·정벌 3회로 나누어 뿜칠바름한다.
     "초벌, 정벌 2회"라고 한 것이 틀림.
   options:
-    - text: 바름면의 훑손작업은 갈라지거나 들뜨는 것을 방지하기 위해 바름층이 굳기 전에 끝낸다.
+    - text: 바름면의 흙손작업은 갈라지거나 들뜨는 것을 방지하기 위해 바름층이 굳기 전에 끝낸다.
     - text: 압송뿜칠기계로 바름하는 두께가 20mm를 넘는 경우에 초벌, 정벌 2회로 나누어 뿜칠바름을 한다.
       correct: true
-    - text: 콘크리트바탕의 표면 경화 불량은 두께가 2mm 이하의 경우에 와이어 브리시 등으로 불량부분을 제거한다.
+    - text: 콘크리트바탕의 표면 경화 불량은 두께가 2mm 이하의 경우에 와이어 브러시 등으로 불량부분을 제거한다.
     - text: 미장바름 주변의 온도가 5℃ 이하일 때는 공사를 중단하거나 난방하여 5℃ 이상으로 유지한다.
     - text: 경석고 플라스터는 무수석고, 모래, 여물 등을 물에 혼합한 것으로 경화속도가 빠르고 수축이 거의 없다.
 
@@ -13912,11 +15888,11 @@ Error generating stack: `+o.message+`
     벽돌 쌓기에 관한 설명으로 옳지 않은 것은? (단, 설계도서에 정한바가 없는 경우)
   reference: 공동주택시설개론 | 조적공사
   explanation: |
-    ② 기초 쌓기는 1/4B로 1커 또는 2커씩 내어 쌓으며 기초 벽돌 맨 밑면의 너비는 벽두께로 한다고 했으나,
-    실제 기준은 2/4B(=1/2B)로 내어 쌓음. "1/4 B로 1커"라는 기준이 틀림.
+    ② 1/4 B로 1켜 또는 2켜씩 내어 쌓는 것은 맞지만, 기초 벽돌 맨 밑면의 너비는 벽두께의 2배로 한다.
+    "벽두께로 한다"고 한 것이 틀림.
   options:
-    - text: "내쌓기는 1커씩 1/8 B 또는 2커씩 1/4 B 내쌓는다."
-    - text: "기초 쌓기는 1/4 B로 1커 또는 2커씩 내어 쌓으며 기초 벽돌 맨 밑면의 너비는 벽두께로 한다."
+    - text: "내쌓기는 1켜씩 1/8 B 또는 2켜씩 1/4 B 내쌓는다."
+    - text: "기초 쌓기는 1/4 B로 1켜 또는 2켜씩 내어 쌓으며 기초 벽돌 맨 밑면의 너비는 벽두께로 한다."
       correct: true
     - text: 공간 쌓기는 바깥쪽을 주벽체로 하고 안쪽을 0.5B 쌓기로 한다.
     - text: 내화벽돌의 줄눈너비는 6mm를 표준으로 한다.
@@ -13929,13 +15905,13 @@ Error generating stack: `+o.message+`
     타일공사의 보양 및 검사에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 타일공사
   explanation: |
-    ① 접착력 시험은 타일 시공 후 2주(14일) 이상이 지난 후 실시. "3주 이상"이라고 한 것이 틀림.
+    ① 접착력 시험은 타일 시공 후 4주 이상일 때 실시한다. "3주 이상"이라고 한 것이 틀림.
   options:
     - text: 접착력 시험은 타일 시공 후 3주 이상일 때 실시한다.
       correct: true
     - text: 접착력 시험 결과의 판정은 인장부착강도가 0.39 N/mm² 이상이어야 한다.
     - text: 일반건축물인 경우에 접착력 시험은 타일면적 200m² 당 1장씩 시험한다.
-    - text: 줄눈을 넣은 후 24시간 이내에 비가 올 우려가 있는 경우, 폴리에틸렌 필름 등으로 치단·보양한다.
+    - text: 줄눈을 넣은 후 24시간 이내에 비가 올 우려가 있는 경우, 폴리에틸렌 필름 등으로 차단·보양한다.
     - text: 접착력 시험할 타일의 크기가 40mm 미만인 경우, 타일 4매를 1개조로 하여 부속장치에 붙여 시험한다.
 
 - year: "2025"
@@ -13951,7 +15927,7 @@ Error generating stack: `+o.message+`
     - text: 복층유리는 20매 이상 겹쳐서 적치하여서는 안 된다.
     - text: 배수구멍(weep hole)은 일반적으로 직경 5mm 이상, 2개 이상으로 한다.
     - text: 실란트 작업은 상대습도가 90% 이상이면 작업을 하여서는 안 된다.
-    - text: "세팅블록은 유리 폭의 1/3지점에 각 1개씩 설치하여 유리의 하단부가 하부 프레임에 닿지 않도록 한다."
+    - text: "세팅블록은 유리 폭의 1/3 지점에 각각 1개씩 설치하여 유리의 하단부가 하부 프레임에 닿지 않도록 한다."
       correct: true
 
 - year: "2025"
@@ -13961,14 +15937,13 @@ Error generating stack: `+o.message+`
     목재 창호공사에 관한 설명으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 창호공사
   explanation: |
-    ① 수장용 집성재의 치수 허용차는 ±2.0mm 이하가 맞음. 옳은 설명.
-    ④ 합판, 집성재가 아닌 목재의 건조 정도에 따른 함수율 설계도서 정한 바 없는 경우 18% 이하 → 맞음.
-    실제로 ①이 틀린 설명인지 확인이 필요하나 official answer = 1 = ①.
+    ① 수장용 집성재의 두께 및 너비에 대한 치수의 허용치는 ±1.0mm 이하이다. "±2.0mm 이하"라고 한 것이 틀림.
+    ④ 목재의 함수율은 설계도서에 정한 바가 없으면 18% 이하로 한다. (옳음)
   options:
-    - text: 수장용 집성재의 두께 및 너비에 대한 치수의 허용차는 ±2.0mm 이하이다.
+    - text: 수장용 집성재의 두께 및 너비에 대한 치수의 허용치는 ±2.0mm 이하이다.
       correct: true
     - text: 창호철물류의 설치에서 모서리의 앵커간격은 150mm 내외, 중앙의 앵커간격은 500mm 내외로 한다.
-    - text: 문틀은 위틀, 선틀, 밑틀 등으로 구성되며 고창 및 열문 등이 있을 때에는 중간틀, 중간선틀이 추가로 구성된다.
+    - text: 문틀은 위틀, 선틀, 밑틀 등으로 구성되며 고창 및 옆문 등이 있을 때에는 중간틀, 중간선틀이 추가로 구성된다.
     - text: 합판, 집성재가 아닌 목재의 건조 정도에 따른 함수율은 설계도서에 정한 바가 없는 경우에 18% 이하로 한다.
     - text: 풍소란은 방풍을 목적으로 미서기 창호의 마중대에 턱솔 등을 두어 서로 접하는 부분에 틈새가 발생하지 않도록 하는 것이다.
 
@@ -13980,7 +15955,7 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 방수공사
   explanation: |
     ③ 구배는 방수층보다 구조체에 두어 하중증가를 막고 배수를 원활하게 한다. (옳음)
-    ① 바탕면 함수상태 8% 이하. ② 요철은 부착에 불리. ④ 고압물세척 실시. ⑤ 강도 부족 시 보강.
+    ① 건조한 바탕의 함수상태는 시방서에 따라 8~10% 이하. ② 요철은 평탄하게 정리. ④ 필요하면 고압 물세척 실시. ⑤ 강도 부족 시 보강.
   options:
     - text: 건조한 바탕을 전제로 할 때, 바탕면 함수상태는 12% 이하로 관리하여야 한다.
     - text: 바탕표면에 발생한 요철은 방수재료와의 부착에 유리하므로 존치해도 된다.
@@ -14029,8 +16004,8 @@ Error generating stack: `+o.message+`
     지붕경사에 관한 설명으로 옳은 것은?
   reference: 공동주택시설개론 | 지붕공사
   explanation: |
-    ④ 일반경사지붕이란 경사가 1/4 ~ 3/4 미만인 지붕이다.
-    ①경사=수평/수직(역). ②평지붕=1/10 이하. ③완경사=1/10~1/4. ⑤급경사=3/4 이상.
+    ④ 일반경사지붕이란 경사가 1/4 ~ 3/4 미만인 지붕이다. (옳음)
+    ① 지붕경사는 수평방향의 길이에 대한 수직방향 높이의 비. ② 평지붕은 1/6 이하. ③ 완경사지붕은 1/6 ~ 1/4 미만. ⑤ 급경사지붕은 3/4 이상.
   options:
     - text: 지붕경사란 수직방향의 높이에 대한 수평방향 길이의 비이다.
     - text: "평지붕이란 지붕의 경사가 1/5 이하인 지붕이다."
@@ -14049,8 +16024,8 @@ Error generating stack: `+o.message+`
     ㄹ. 비닐타일   ㅁ. 봉강   ㅂ. 고장력볼트
   reference: 공동주택시설개론 | 건축적산
   explanation: |
-    할증률 3~5%: 이형철근(ㄱ)·봉강(ㅁ)·고장력볼트(ㅂ) 동일 할증.
-    합판, 기와, 비닐타일 등은 다른 할증률.
+    할증률 5%: 기와(ㄷ), 비닐타일(ㄹ), 봉강(ㅁ)
+    할증률 3%: 이형철근(ㄱ), 일반합판(ㄴ), 고장력볼트(ㅂ)
   options:
     - text: ㄱ, ㄴ, ㄷ
     - text: ㄱ, ㅁ, ㅂ
@@ -14069,9 +16044,8 @@ Error generating stack: `+o.message+`
     ○ 줄눈너비: 10mm                 ○ 벽체 수: 3개소
   reference: 공동주택시설개론 | 건축적산
   explanation: |
-    타일 단위면적(줄눈 포함) = 310mm × 210mm
-    1개소 타일 수 = (6,300/310) × (3,100/210) ≈ 20.3 × 14.8
-    실제: 벽면적/(타일+줄눈) = (6,300×3,100)/((300+10)×(200+10)) = 19,530,000/65,100 ≈ 300매/개소
+    줄눈을 포함한 타일 1매의 크기 = (300+10) × (200+10) = 310mm × 210mm
+    1개소 = (6,300 × 3,100) ÷ (310 × 210) = 19,530,000 ÷ 65,100 = 300매
     3개소 × 300 = 900매
   options:
     - text: 60매
@@ -14108,7 +16082,7 @@ Error generating stack: `+o.message+`
     2. 2회 이후의 일반검사: 최근 일반검사를 받은 날부터 2년이 되는 날까지 매 (ㄴ)년마다 실시
   reference: 공동주택시설개론 | 급수설비
   explanation: |
-    ㄱ: 5년, ㄴ: 2년 (수도법 제23조). 최초 일반검사는 준공검사일로부터 5년이 경과한 날을 기준으로 6개월 이내, 이후는 매 2년마다 실시한다.
+    ㄱ: 5년, ㄴ: 2년 (수도법 시행규칙 제23조). 최초 일반검사는 준공검사를 실시한 날부터 5년이 경과한 날을 기준으로 6개월 이내, 이후는 매 2년마다 실시한다.
   options:
     - text: "ㄱ: 3, ㄴ: 1"
     - text: "ㄱ: 3, ㄴ: 2"
@@ -14145,16 +16119,16 @@ Error generating stack: `+o.message+`
   question: |
     다음 트랩의 단면에서 (ㄱ), (ㄴ)의 명칭으로 옳은 것은?
 
-    [그림: U자형 트랩 단면, (ㄱ)=하부 만곡부, (ㄴ)=위어 상부]
+    [그림: U자형 트랩 단면, (ㄱ)=유입 쪽과 유출 쪽 사이 칸막이의 아래 끝, (ㄴ)=물이 넘어가는 유출 쪽의 턱]
   reference: 공동주택시설개론 | 배수설비
   explanation: |
-    트랩 구조: ㄱ=디프(dip, 봉수 하단부), ㄴ=웨이(weir, 봉수 상단부).
+    ㄱ=디프(dip, 칸막이의 아래 끝), ㄴ=웨어(weir, 물이 넘어가는 턱). 둘 사이의 높이가 봉수깊이이다.
   options:
     - text: "ㄱ: 벤트(vent), ㄴ: 디프(dip)"
-    - text: "ㄱ: 디프(dip), ㄴ: 웨이(weir)"
+    - text: "ㄱ: 디프(dip), ㄴ: 웨어(weir)"
       correct: true
-    - text: "ㄱ: 웨이(weir), ㄴ: 벤트(vent)"
-    - text: "ㄱ: 웨이(weir), ㄴ: 디프(dip)"
+    - text: "ㄱ: 웨어(weir), ㄴ: 벤트(vent)"
+    - text: "ㄱ: 웨어(weir), ㄴ: 디프(dip)"
     - text: "ㄱ: 디프(dip), ㄴ: 벤트(vent)"
 
 - year: "2025"
@@ -14184,15 +16158,15 @@ Error generating stack: `+o.message+`
     급탕설비에 관한 내용으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 급탕설비
   explanation: |
-    ① 기수혼합식은 증기에서 발생하는 소음을 줄이기 위해 스트레이너(strainer)가 아닌 소음기를 사용함.
-    스트레이너는 이물질 제거용. → ①이 틀린 설명.
+    ① 기수혼합식에서 증기의 소음을 줄이는 데 쓰는 것은 스팀 사일렌서(steam silencer)이다.
+    스트레이너는 배관 속 이물질 제거용. → ①이 틀린 설명.
   options:
     - text: 기수혼합식은 증기에서 발생하는 소음을 줄이기 위해 스트레이너를 사용한다.
       correct: true
     - text: 급탕온도를 일정하게 유지하기 위해 자동온도조절장치를 설치한다.
-    - text: 중앙식 급탕방식 중 간접 가열식은 지탕조 내에 가열코일을 설치하고, 이 코일에 증기 등을 공급하여 지탕조 내의 물을 가열하는 방식이다.
+    - text: 중앙식 급탕방식 중 간접 가열식은 저탕조 내에 가열코일을 설치하고, 이 코일에 증기 등을 공급하여 저탕조 내의 물을 가열하는 방식이다.
     - text: 스위블 조인트는 엘보를 사용하여 배관의 신축을 흡수하는 방식이다.
-    - text: 순간온수기는 벤튜리(Venturi)의 입력차에 의한 다이어프램의 구동으로 작동된다.
+    - text: 순간온수기는 벤튜리(Venturi)의 압력차에 의한 다이어프램의 구동으로 작동된다.
 
 - year: "2025"
   no: "67"
@@ -14276,10 +16250,8 @@ Error generating stack: `+o.message+`
     옳게 짝지어진 것은?
   reference: 공동주택시설개론 | 건축환경
   explanation: |
-    100세대 이상 신축 공동주택 측정항목: 미세먼지(PM10), 이산화탄소, 포름알데히드, 총부유세균,
-    일산화탄소, 라돈, 휘발성유기화합물(벤젠 등).
-    "미세먼지, 벤젠"이 해당 항목. ②라돈·자일렌도 일부 포함되나, 주요 짝은 ②.
-    실제로 미세먼지+벤젠이 아니라 다른 조합이 정답일 수 있음. official answer = 2 = ②라돈, 자일렌.
+    100세대 이상 신축 공동주택 측정항목: 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈.
+    미세먼지, 오존, 이산화질소, 이산화탄소는 해당하지 않으므로 둘 다 해당하는 것은 ② 라돈, 자일렌.
   options:
     - text: 미세먼지, 벤젠
     - text: 라돈, 자일렌
@@ -14295,7 +16267,7 @@ Error generating stack: `+o.message+`
     공동주택의 화재안전성능기준상 스프링클러설비 설치기준의 일부이다. ( )에 들어갈 내용으로 옳은 것은?
 
     제7조(스프링클러설비) 스프링클러설비는 다음 각 호의 기준에 따라 설치해야 한다.
-    1. 폐쇄형스프링클러헤드를 사용하는 아파트등은 기준개수 (ㄱ)개 × (ㄴ)세곱미터를 곱한 양 이상의
+    1. 폐쇄형스프링클러헤드를 사용하는 아파트등은 기준개수 (ㄱ)개 × (ㄴ)세제곱미터를 곱한 양 이상의
        수원이 확보되도록 할 것. 다만, 아파트등의 각 동이 주차장으로 서로 연결된 구조인 경우 해당
        주차장 부분의 기준개수는 (ㄷ)개로 할 것
   reference: 공동주택시설개론 | 소방설비
@@ -14314,14 +16286,14 @@ Error generating stack: `+o.message+`
   type: choice
   question: |
     건축물의 설비기준 등에 관한 규칙상 온수온돌에 관한 내용으로 옳지 않은 것은?
-    (단, 한국산업규격에 따른 조립식 온수온돌관을 사용하여 온수온돌을 시공하는 경우는 제외함)
+    (단, 한국산업규격에 따른 조립식 온수온돌판을 사용하여 온수온돌을 시공하는 경우는 제외함)
   reference: 공동주택시설개론 | 난방설비
   explanation: |
-    ⑤ 바탕층이 지면에 접하는 경우 바탕층 아래와 주변 벽면에 높이 5cm(센티미터) 이상 방수처리.
-    "단열재의 윗부분에 방습처리"는 잘못된 설명. 단열재 위가 아닌 바탕층 아래에 방수처리.
+    ⑤ 바탕층이 지면에 접하는 경우에는 바탕층 아래와 주변 벽면에 높이 10센티미터 이상의 방수처리를 하여야 한다.
+    "5센티미터 이상"이라고 한 것이 틀림. 단열재의 윗부분에 방습처리를 하는 것은 옳다.
   options:
     - text: 온수온돌은 바탕층, 단열층, 채움층, 배관층(방열관을 포함한다) 및 마감층 등으로 구성된다.
-    - text: 채움층이란 온돌구조의 높이 조정, 치음성능 향상, 보조적인 단열기능 등을 위하여 배관층과 단열층 사이에 완충재 등을 설치하는 층을 말한다.
+    - text: 채움층이란 온돌구조의 높이 조정, 차음성능 향상, 보조적인 단열기능 등을 위하여 배관층과 단열층 사이에 완충재 등을 설치하는 층을 말한다.
     - text: 배관층이란 단열층 또는 채움층 위에 방열관을 설치하는 층을 말한다.
     - text: 방열관이란 열을 발산하는 온수를 순환시키기 위하여 배관층에 설치하는 온수배관을 말한다.
     - text: 바탕층이 지면에 접하는 경우에는 바탕층 아래와 주변 벽면에 높이 5센티미터 이상의 방수처리를 하여야 하며, 단열재의 윗부분에 방습처리를 하여야 한다.
@@ -14351,14 +16323,12 @@ Error generating stack: `+o.message+`
     도시가스사업법령상 가스사용시설의 시설·기술·검사기준에 관한 내용으로 옳지 않은 것은?
   reference: 공동주택시설개론 | 가스설비
   explanation: |
-    ② 정압기와 필터의 분해점검: 설치 후 3년까지 1회 이상, 그 이후에는 4년에 1회 이상.
-    → 옳은 설명이며, 정답은 ⑤.
-    ⑤ 정압기 입구에는 도시가스 압력을 측정·기록할 수 있는 장치 설치 (맞음).
-    실제 틀린 것: ②의 "4년에 1회"가 아닌 3년이라는 등 세부 사항. official answer = 5 = ⑤.
+    ⑤ 도시가스의 압력을 측정·기록할 수 있는 장치는 정압기의 출구에 설치한다. "입구"라고 한 것이 틀림.
+    ② 정압기와 필터의 분해점검: 설치 후 3년까지 1회 이상, 그 이후에는 4년에 1회 이상. (옳음)
   options:
     - text: 정압기는 도시가스를 안전하고 원활하게 수송할 수 있도록 하기 위하여 적절한 기밀성능을 가지도록 해야 한다.
     - text: 정압기와 필터의 경우에는 설치 후 3년까지는 1회 이상, 그 이후에는 4년에 1회 이상 분해점검을 실시해야 한다.
-    - text: 도시가스 중 수분의 동결로 정압기능을 지해할 우려가 있는 정압기에는 동결방지조치를 해야 한다.
+    - text: 도시가스 중 수분의 동결로 정압기능을 저해할 우려가 있는 정압기에는 동결방지조치를 해야 한다.
     - text: 정압기의 입구와 출구에는 가스차단장치를 설치해야 한다.
     - text: 도시가스의 안정공급을 위하여 정압기의 입구에는 도시가스의 압력을 측정·기록할 수 있는 장치를 설치해야 한다.
       correct: true
@@ -14371,10 +16341,10 @@ Error generating stack: `+o.message+`
   reference: 공동주택시설개론 | 전기설비
   explanation: |
     ⑤ 눈부심(glare)은 높은 휘도의 광원에 의해 시각적 불쾌감 등이 유발되는 현상이다. (옳음)
-    ① PSALI: 전반조명+국부조명 조합. ② 빨간색은 파란색보다 색온도 낮음. ③ 연색성 높을수록 자연광 가까움. ④ 조명률 = 도달광속/광원광속.
+    ① PSALI는 실내 안쪽의 부족한 주광을 낮에도 인공조명으로 보충하는 방식. ② 빨간색은 파란색보다 색온도가 낮음. ③ 연색성이 높을수록 태양광선에 가까움. ④ 조명률 = 작업면에 도달하는 광속 ÷ 광원의 총광속.
   options:
     - text: 상시인공보조조명(PSALI)은 전반조명과 국부조명을 조합하여 조명 효율성을 높인 방식이다.
-    - text: 광원이 발하는 빛의 색을 온도로 나타낸 것이 색온도이며, 빨간색은 파란색에 비해 색온도가 높다.
+    - text: 광원이 발광하는 빛의 색을 온도로 나타낸 것이 색온도이며, 빨간색은 파란색에 비해 색온도가 높다.
     - text: 광원의 연색성이 낮을수록 태양광선에 더욱 가까운 분광분포를 갖는다.
     - text: 조명률은 광원의 총광속을 조명 작업면에 도달하는 광속으로 나눈 것이다.
     - text: 눈부심(glare)은 높은 휘도의 광원에 의해 시각적 불쾌감 등이 유발되는 현상이다.
@@ -14387,11 +16357,10 @@ Error generating stack: `+o.message+`
     옥내 배선 설비의 명칭과 도시 기호의 연결로 옳은 것은?
   reference: 공동주택시설개론 | 전기설비
   explanation: |
-    ⑤ 배선용 차단기: B 기호 (옳음)
-    ① 전일기 기호는 다름. ② 전력량계: M원형. ③ 분전반: 사각형. ④ 축전지: E.
-    official answer = 5 = ⑤배선용 차단기: B.
+    ⑤ 사각형 안에 B를 쓴 기호는 배선용 차단기. (옳음)
+    ① 전열기는 원 안에 H. ② 원 안에 M은 전동기이고 전력량계는 Wh. ③ X자 사각형은 배전반. ④ 사각형 안에 E는 누전차단기.
   options:
-    - text: "전일기: ─"
+    - text: "전열기: 가로선 사각형"
     - text: "전력량계: M(원)"
     - text: "분전반: X자 사각형"
     - text: "축전지: E"
@@ -14445,8 +16414,8 @@ Error generating stack: `+o.message+`
     (단, 심사 또는 시험의 결과가 단순 조립 불량 등 즉시 개선 조치될 수 있다고 판단되는 경우는 제외함)
   reference: 공동주택시설개론 | 승강기설비
   explanation: |
-    ① 자동 작동 승강장 문의 닫힘 → 경미한 결함 (작동 상태 확인)
-    ②③④⑤ 등 잠금장치, 비상 잠금해제, 카문 안전장치 등은 중결함 또는 중대한 결함.
+    ① 자동 작동 승강장 문의 닫힘 → 경미한 결함
+    ②③④⑤는 모두 매우 중대한 결함에 해당한다.
   options:
     - text: 자동 작동 승강장 문의 닫힘
       correct: true
@@ -14454,7 +16423,7 @@ Error generating stack: `+o.message+`
     - text: 승강장문 및 카문 잠금 및 비상 잠금해제 확인
     - text: 여러 문짝이 기계적으로 연결된 개폐식 승강장문
     - text: 카 문의 닫힘 확인을 입증하는 전기안전장치
-`,T3=`- year: "2025"
+`,N3=`- year: "2025"
   no: "1"
   type: choice
   question: |
@@ -16365,7 +18334,7 @@ Error generating stack: `+o.message+`
     대피실의 면적은 ( ㄱ )m²(2세대 이상일 경우에는 3m²) 이상으로 하고, 「건축법 시행령」 제46조제4항 각 호의 규정에 적합하여야 하며 하강구(개구부) 규격은 직경 60cm 이상일 것. 다만, 외기와 개방된 장소에는 그렇지 않다.
   reference: 공동주택관리실무(주관식) - 피난기구 화재안전기술기준
   answer: "ㄱ: 2"
-`,N3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2025년 제28회 기출 기반)
+`,M3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2025년 제28회 기출 기반)
 
 - year: "민법OX25"
   no: "1-1"
@@ -18266,7 +20235,2008 @@ Error generating stack: `+o.message+`
   explanation: |
     불법행위로 인한 손해배상에서 피해자에게 과실이 있으면 민법 제763조(제396조 준용)에 따라 과실상계를 할 수 있다.
     (2025년 제28회 40번 5번 선지 - 정답)
-`,C3=`- year: "2026"
+`,C3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2025년 제28회 기출 기반)
+
+- year: "시설OX25"
+  no: "41-1"
+  type: ox
+  question: 독립기초는 기초판의 형식에 따른 분류에 해당한다.
+  reference: 공동주택시설개론 | 기초
+  correct: true
+  explanation: |
+    독립기초는 하나의 기초판이 하나의 기둥을 받치는 기초다.
+    (2025년 제28회 41번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "41-2"
+  type: ox
+  question: 잠함기초는 기초판의 형식에 따른 분류에 해당한다.
+  reference: 공동주택시설개론 | 기초
+  correct: false
+  explanation: |
+    잠함(케이슨)기초는 지상에서 만든 구조체를 땅속으로 가라앉혀 만드는 깊은 기초다. 기초판의 형식에 따른 분류가 아니다.
+    (2025년 제28회 41번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "41-3"
+  type: ox
+  question: 연속기초는 기초판의 형식에 따른 분류에 해당한다.
+  reference: 공동주택시설개론 | 기초
+  correct: true
+  explanation: |
+    연속기초(줄기초)는 벽이나 한 줄로 늘어선 기둥을 띠 모양의 기초판으로 받치는 기초다.
+    (2025년 제28회 41번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "41-4"
+  type: ox
+  question: 온통기초는 기초판의 형식에 따른 분류에 해당한다.
+  reference: 공동주택시설개론 | 기초
+  correct: true
+  explanation: |
+    온통기초(매트기초)는 건물 바닥 전체를 하나의 기초판으로 만든 기초다.
+    (2025년 제28회 41번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "41-5"
+  type: ox
+  question: 복합기초는 기초판의 형식에 따른 분류에 해당한다.
+  reference: 공동주택시설개론 | 기초
+  correct: true
+  explanation: |
+    복합기초는 하나의 기초판이 두 개 이상의 기둥을 받치는 기초다.
+    (2025년 제28회 41번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "42-1"
+  type: ox
+  question: 기본지상설하중은 재현기간 100년에 대한 수직 최심적설깊이를 기준으로 한다.
+  reference: 공동주택시설개론 | 구조역학
+  correct: true
+  explanation: |
+    기본지상설하중은 재현기간 100년에 대한 수직 최심적설깊이를 기준으로 정한다.
+    (2025년 제28회 42번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "42-2"
+  type: ox
+  question: 건축물을 점유 사용함으로써 발생하는 하중은 고정하중이다.
+  reference: 공동주택시설개론 | 구조역학
+  correct: false
+  explanation: |
+    사람이나 가구처럼 건축물을 점유 사용함으로써 발생하는 하중은 활하중이다.
+    (2025년 제28회 42번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "42-3"
+  type: ox
+  question: 고정하중은 활하중에 비해 하중의 크기와 위치가 수시로 변화한다.
+  reference: 공동주택시설개론 | 구조역학
+  correct: false
+  explanation: |
+    크기와 위치가 수시로 변화하는 것은 활하중이다. 고정하중은 구조물의 존치기간 중 계속 일정하게 작용한다.
+    (2025년 제28회 42번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "42-4"
+  type: ox
+  question: 골조에 고정된 영구설비하중은 밑면전단력 계산에서 유효건물중량에 포함되지 않는다.
+  reference: 공동주택시설개론 | 구조역학
+  correct: false
+  explanation: |
+    골조에 고정된 영구설비하중은 지진 때 건물과 함께 흔들리므로 유효건물중량에 포함된다.
+    (2025년 제28회 42번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "42-5"
+  type: ox
+  question: 고정하중과 활하중은 단기하중이며, 지진하중과 풍하중은 장기하중이다.
+  reference: 공동주택시설개론 | 구조역학
+  correct: false
+  explanation: |
+    반대로 설명했다. 고정하중과 활하중은 장기하중이고, 지진하중과 풍하중은 단기하중이다.
+    (2025년 제28회 42번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "43-1"
+  type: ox
+  question: 지반의 허용지내력 단위는 kN이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    kN은 힘의 단위다. 허용지내력은 단위면적당 지지할 수 있는 힘이므로 kN/m²다.
+    (2025년 제28회 43번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "43-2"
+  type: ox
+  question: 지반의 허용지내력 단위는 kN·m이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    kN·m는 모멘트의 단위다. 허용지내력은 단위면적당 지지할 수 있는 힘이므로 kN/m²다.
+    (2025년 제28회 43번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "43-3"
+  type: ox
+  question: 지반의 허용지내력 단위는 kN/m이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    kN/m는 길이당 힘, 즉 선하중의 단위다. 허용지내력은 단위면적당 지지할 수 있는 힘이므로 kN/m²다.
+    (2025년 제28회 43번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "43-4"
+  type: ox
+  question: 지반의 허용지내력 단위는 kN/m²이다.
+  reference: 공동주택시설개론 | 지반
+  correct: true
+  explanation: |
+    허용지내력은 지반이 단위면적당 안전하게 지지할 수 있는 힘이다. kN/m²는 kPa와 같다.
+    (2025년 제28회 43번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "43-5"
+  type: ox
+  question: 지반의 허용지내력 단위는 kN/m³이다.
+  reference: 공동주택시설개론 | 지반
+  correct: false
+  explanation: |
+    kN/m³는 단위체적중량의 단위다. 허용지내력은 단위면적당 지지할 수 있는 힘이므로 kN/m²다.
+    (2025년 제28회 43번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "44-1"
+  type: ox
+  question: 기둥 띠철근은 주근의 좌굴방지와 전단보강의 역할을 한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    띠철근은 주근의 위치를 고정하여 좌굴을 막고 전단력에도 저항한다.
+    (2025년 제28회 44번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "44-2"
+  type: ox
+  question: 보의 축방향 철근은 휨모멘트에 저항한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    보의 축방향 철근(주근)은 휨모멘트로 생기는 인장력에 저항한다.
+    (2025년 제28회 44번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "44-3"
+  type: ox
+  question: 슬래브 주근은 배력철근 안쪽인 슬래브 중심 가까이 배근한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    슬래브 주근은 배력철근보다 바깥쪽, 즉 콘크리트 표면 가까이에 배근한다. 그래야 유효깊이가 커져 휨에 잘 저항한다.
+    (2025년 제28회 44번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "44-4"
+  type: ox
+  question: 1방향 슬래브 주근은 단변방향 철근으로 휨모멘트에 저항한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    1방향 슬래브는 하중이 주로 단변방향으로 전달되므로 단변방향 철근이 주근이다.
+    (2025년 제28회 44번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "44-5"
+  type: ox
+  question: 기둥 주근은 압축력에 주로 저항한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    기둥은 위에서 내려오는 압축력을 주로 받으며, 주근이 콘크리트와 함께 이에 저항한다.
+    (2025년 제28회 44번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "45-1"
+  type: ox
+  question: 철근과 콘크리트의 선팽창계수는 거의 같다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    철근과 콘크리트는 온도변화에 따라 늘고 주는 정도가 거의 같아 일체로 거동할 수 있다.
+    (2025년 제28회 45번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "45-2"
+  type: ox
+  question: 부착강도는 원형철근보다 이형철근이 우수하다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    이형철근은 표면의 마디와 리브가 콘크리트와 맞물려 원형철근보다 부착강도가 크다.
+    (2025년 제28회 45번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "45-3"
+  type: ox
+  question: 콘크리트는 압축력에 강하고 알칼리성이다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    콘크리트는 압축력에 강하고 인장력에 약하다. 알칼리성이어서 철근이 녹스는 것을 막아 준다.
+    (2025년 제28회 45번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "45-4"
+  type: ox
+  question: 철근을 적절히 배치하면 건조수축 균열을 줄일 수 있다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    철근을 적절히 나누어 배치하면 건조수축에 의한 균열이 분산되고 폭이 작아진다.
+    (2025년 제28회 45번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "45-5"
+  type: ox
+  question: 피복두께는 주근 중심에서 콘크리트 표면까지의 최단 거리를 말한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    피복두께는 철근의 중심이 아니라 가장 바깥쪽 철근의 표면에서 콘크리트 표면까지의 최단 거리다.
+    (2025년 제28회 45번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "46-1"
+  type: ox
+  question: 철근 표면에 'K, HS, 35, 4'가 차례로 새겨져 있을 때, 마지막의 '4'는 이형철근임을 의미한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    '4'는 철근의 강도를 나타내며 SD400을 뜻한다.
+    (2025년 제28회 46번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "46-2"
+  type: ox
+  question: 철근 표면에 'K, HS, 35, 4'가 차례로 새겨져 있을 때, 마지막의 '4'는 일반철근임을 의미한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    '4'는 철근의 강도를 나타내며 SD400을 뜻한다.
+    (2025년 제28회 46번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "46-3"
+  type: ox
+  question: 철근 표면에 'K, HS, 35, 4'가 차례로 새겨져 있을 때, 마지막의 '4'는 철근강도를 의미한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    K는 원산지(한국), HS는 제조사, 35는 호칭지름(D35), 4는 강도(SD400)를 나타낸다.
+    (2025년 제28회 46번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "46-4"
+  type: ox
+  question: 철근 표면에 'K, HS, 35, 4'가 차례로 새겨져 있을 때, 마지막의 '4'는 철근리브를 의미한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    리브는 철근의 길이 방향으로 난 돌기다. '4'는 철근의 강도(SD400)를 나타낸다.
+    (2025년 제28회 46번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "46-5"
+  type: ox
+  question: 철근 표면에 'K, HS, 35, 4'가 차례로 새겨져 있을 때, 마지막의 '4'는 철근지름을 의미한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    지름을 나타내는 것은 35(D35)다. '4'는 철근의 강도(SD400)를 나타낸다.
+    (2025년 제28회 46번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "47-1"
+  type: ox
+  question: 기둥의 주근을 기초에 정착한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    기둥의 주근은 아래쪽 부재인 기초에 정착한다.
+    (2025년 제28회 47번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "47-2"
+  type: ox
+  question: 작은 보(beam)의 주근을 기둥에 정착한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: false
+  explanation: |
+    작은 보의 주근은 큰 보(girder)에 정착한다. 기둥에 정착하는 것은 큰 보의 주근이다.
+    (2025년 제28회 47번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "47-3"
+  type: ox
+  question: 직교하는 보 밑에 기둥이 없을 때 보의 주근을 보 상호 간에 정착한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    직교하는 보 밑에 기둥이 없으면 보의 주근은 보 상호 간에 정착한다.
+    (2025년 제28회 47번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "47-4"
+  type: ox
+  question: 지중보의 주근을 기초 또는 기둥에 정착한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    지중보의 주근은 기초 또는 기둥에 정착한다.
+    (2025년 제28회 47번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "47-5"
+  type: ox
+  question: 슬래브의 철근을 보 또는 벽체에 정착한다.
+  reference: 공동주택시설개론 | 철근콘크리트
+  correct: true
+  explanation: |
+    슬래브의 철근은 슬래브를 받치는 보 또는 벽체에 정착한다.
+    (2025년 제28회 47번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "48-1"
+  type: ox
+  question: T형 이음의 용접기호에서 삼각형이 기준선 양쪽에 있고 그 앞에 '12', 뒤에 '50-200'이 적혀 있을 때, 유효목두께는 12 mm이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    12는 용접치수(다리길이)다. 유효목두께는 용접치수의 0.7배인 약 8.4 mm다.
+    (2025년 제28회 48번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "48-2"
+  type: ox
+  question: T형 이음의 용접기호에서 삼각형이 기준선 양쪽에 있고 그 앞에 '12', 뒤에 '50-200'이 적혀 있을 때, 용접길이는 50 mm이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    '50-200'에서 앞의 50이 용접길이다.
+    (2025년 제28회 48번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "48-3"
+  type: ox
+  question: T형 이음의 용접기호에서 삼각형이 기준선 양쪽에 있고 그 앞에 '12', 뒤에 '50-200'이 적혀 있을 때, 용접피치는 200 mm이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    '50-200'에서 뒤의 200이 용접피치, 즉 용접 중심 사이의 간격이다.
+    (2025년 제28회 48번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "48-4"
+  type: ox
+  question: T형 이음의 용접기호에서 삼각형이 기준선 양쪽에 있고 그 앞에 '12', 뒤에 '50-200'이 적혀 있을 때, 모살(fillet)용접이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    삼각형은 모살(필릿)용접을 나타내는 기호다.
+    (2025년 제28회 48번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "48-5"
+  type: ox
+  question: T형 이음의 용접기호에서 삼각형이 기준선 양쪽에 있고 그 앞에 '12', 뒤에 '50-200'이 적혀 있을 때, 병렬용접이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    기준선 양쪽의 삼각형이 같은 위치에 마주 있으면 병렬용접, 서로 어긋나 있으면 지그재그용접이다.
+    (2025년 제28회 48번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "49-1"
+  type: ox
+  question: 강판 두께가 20 mm인 SM275 구조용 강재의 항복강도는 235 MPa이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    SM275의 항복강도는 두께 16 mm 이하 275 MPa, 16 mm 초과 40 mm 이하 265 MPa다. 20 mm이면 265 MPa다.
+    (2025년 제28회 49번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "49-2"
+  type: ox
+  question: 강판 두께가 20 mm인 SM275 구조용 강재의 항복강도는 245 MPa이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    SM275의 항복강도는 두께 16 mm 이하 275 MPa, 16 mm 초과 40 mm 이하 265 MPa다. 20 mm이면 265 MPa다.
+    (2025년 제28회 49번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "49-3"
+  type: ox
+  question: 강판 두께가 20 mm인 SM275 구조용 강재의 항복강도는 255 MPa이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    255 MPa는 두께 40 mm 초과 75 mm 이하일 때의 값이다. 20 mm이면 265 MPa다.
+    (2025년 제28회 49번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "49-4"
+  type: ox
+  question: 강판 두께가 20 mm인 SM275 구조용 강재의 항복강도는 265 MPa이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: true
+  explanation: |
+    판이 두꺼워지면 항복강도가 낮아진다. 두께 16 mm 초과 40 mm 이하인 SM275는 265 MPa다.
+    (2025년 제28회 49번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "49-5"
+  type: ox
+  question: 강판 두께가 20 mm인 SM275 구조용 강재의 항복강도는 275 MPa이다.
+  reference: 공동주택시설개론 | 철골구조
+  correct: false
+  explanation: |
+    275 MPa는 두께 16 mm 이하일 때의 값이다. 20 mm이면 265 MPa다.
+    (2025년 제28회 49번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "50-1"
+  type: ox
+  question: 바름면의 흙손작업은 갈라지거나 들뜨는 것을 방지하기 위해 바름층이 굳기 전에 끝낸다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: true
+  explanation: |
+    바름층이 굳은 뒤에 흙손으로 문지르면 바름층이 갈라지거나 들뜬다. 굳기 전에 작업을 끝낸다.
+    (2025년 제28회 50번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "50-2"
+  type: ox
+  question: 압송뿜칠기계로 바름하는 두께가 20mm를 넘는 경우에 초벌, 정벌 2회로 나누어 뿜칠바름을 한다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: false
+  explanation: |
+    압송뿜칠기계로 바르는 두께가 20 mm를 넘으면 초벌, 재벌, 정벌 3회로 나누어 뿜칠바름을 한다.
+    (2025년 제28회 50번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "50-3"
+  type: ox
+  question: 콘크리트바탕의 표면 경화 불량은 두께가 2mm 이하의 경우에 와이어 브러시 등으로 불량부분을 제거한다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: true
+  explanation: |
+    표면의 경화 불량이 두께 2 mm 이하로 얇으면 와이어 브러시 등으로 불량부분을 제거한다.
+    (2025년 제28회 50번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "50-4"
+  type: ox
+  question: 미장바름 주변의 온도가 5℃ 이하일 때는 공사를 중단하거나 난방하여 5℃ 이상으로 유지한다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: true
+  explanation: |
+    온도가 낮으면 모르타르가 얼거나 굳지 않는다. 5 ℃ 이하이면 공사를 중단하거나 난방하여 5 ℃ 이상으로 유지한다.
+    (2025년 제28회 50번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "50-5"
+  type: ox
+  question: 경석고 플라스터는 무수석고, 모래, 여물 등을 물에 혼합한 것으로 경화속도가 빠르고 수축이 거의 없다.
+  reference: 공동주택시설개론 | 미장공사
+  correct: true
+  explanation: |
+    경석고 플라스터는 무수석고를 주재료로 하며 경화속도가 빠르고 단단하다. 수축이 거의 없어 균열이 적다.
+    (2025년 제28회 50번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "51-1"
+  type: ox
+  question: 내쌓기는 1켜씩 1/8 B 또는 2켜씩 1/4 B 내쌓는다.
+  reference: 공동주택시설개론 | 조적공사
+  correct: true
+  explanation: |
+    내쌓기는 1켜씩이면 1/8 B, 2켜씩이면 1/4 B 내쌓고, 내미는 정도는 2.0 B를 한도로 한다.
+    (2025년 제28회 51번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "51-2"
+  type: ox
+  question: 기초 쌓기는 1/4 B로 1켜 또는 2켜씩 내어 쌓으며 기초 벽돌 맨 밑면의 너비는 벽두께로 한다.
+  reference: 공동주택시설개론 | 조적공사
+  correct: false
+  explanation: |
+    1/4 B씩 1켜 또는 2켜 내어 쌓는 것은 맞다. 기초 벽돌 맨 밑면의 너비는 벽두께의 2배로 한다.
+    (2025년 제28회 51번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "51-3"
+  type: ox
+  question: 공간 쌓기는 바깥쪽을 주벽체로 하고 안쪽을 0.5B 쌓기로 한다.
+  reference: 공동주택시설개론 | 조적공사
+  correct: true
+  explanation: |
+    공간 쌓기는 도면에 정한 바가 없으면 바깥쪽을 주벽체로 하고 안쪽을 0.5 B로 쌓는다.
+    (2025년 제28회 51번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "51-4"
+  type: ox
+  question: 내화벽돌의 줄눈너비는 6mm를 표준으로 한다.
+  reference: 공동주택시설개론 | 조적공사
+  correct: true
+  explanation: |
+    내화벽돌의 줄눈너비는 6 mm를 표준으로 한다. 일반 벽돌의 줄눈은 10 mm다.
+    (2025년 제28회 51번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "51-5"
+  type: ox
+  question: 창대벽돌 윗면은 15° 정도의 경사로 옆세워 쌓는다.
+  reference: 공동주택시설개론 | 조적공사
+  correct: true
+  explanation: |
+    창대벽돌은 윗면을 15° 정도 기울여 옆세워 쌓아 빗물이 바깥으로 흐르게 한다.
+    (2025년 제28회 51번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "52-1"
+  type: ox
+  question: 접착력 시험은 타일 시공 후 3주 이상일 때 실시한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: false
+  explanation: |
+    접착력 시험은 모르타르가 충분히 굳은 뒤인 타일 시공 후 4주 이상일 때 실시한다.
+    (2025년 제28회 52번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "52-2"
+  type: ox
+  question: 접착력 시험 결과의 판정은 인장부착강도가 0.39 N/mm² 이상이어야 한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    접착력 시험은 인장부착강도가 0.39 N/mm² 이상이면 합격으로 판정한다.
+    (2025년 제28회 52번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "52-3"
+  type: ox
+  question: 일반건축물인 경우에 접착력 시험은 타일면적 200m² 당 1장씩 시험한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    일반건축물은 타일면적 200 m²당 1장씩 접착력을 시험한다.
+    (2025년 제28회 52번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "52-4"
+  type: ox
+  question: 줄눈을 넣은 후 24시간 이내에 비가 올 우려가 있는 경우, 폴리에틸렌 필름 등으로 차단·보양한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    줄눈이 굳기 전에 비를 맞으면 씻겨 나간다. 24시간 이내에 비가 올 우려가 있으면 폴리에틸렌 필름 등으로 차단·보양한다.
+    (2025년 제28회 52번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "52-5"
+  type: ox
+  question: 접착력 시험할 타일의 크기가 40mm 미만인 경우, 타일 4매를 1개조로 하여 부속장치에 붙여 시험한다.
+  reference: 공동주택시설개론 | 타일공사
+  correct: true
+  explanation: |
+    40 mm 미만의 작은 타일은 한 장씩 시험하기 어려우므로 4매를 1개조로 하여 시험한다.
+    (2025년 제28회 52번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "53-1"
+  type: ox
+  question: 4℃ 미만에서 실란트 시공 시, 피접착 표면은 반드시 용제로 닦은 후 마른 걸레로 닦아내고 담당원의 승인을 받은 후 시공해야 한다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    기온이 낮으면 표면에 이슬이나 서리가 맺혀 실란트가 잘 붙지 않는다. 용제와 마른 걸레로 닦고 담당원의 승인을 받은 후 시공한다.
+    (2025년 제28회 53번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "53-2"
+  type: ox
+  question: 복층유리는 20매 이상 겹쳐서 적치하여서는 안 된다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    복층유리는 무겁고 가장자리의 밀봉이 상하기 쉬우므로 20매 이상 겹쳐서 쌓지 않는다.
+    (2025년 제28회 53번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "53-3"
+  type: ox
+  question: 배수구멍(weep hole)은 일반적으로 직경 5mm 이상, 2개 이상으로 한다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    배수구멍은 창틀에 들어온 물을 내보내기 위한 것으로, 일반적으로 직경 5 mm 이상, 2개 이상으로 한다.
+    (2025년 제28회 53번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "53-4"
+  type: ox
+  question: 실란트 작업은 상대습도가 90% 이상이면 작업을 하여서는 안 된다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: true
+  explanation: |
+    상대습도가 90% 이상이면 표면에 물기가 생겨 접착이 나빠지므로 실란트 작업을 하지 않는다.
+    (2025년 제28회 53번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "53-5"
+  type: ox
+  question: 세팅블록은 유리 폭의 1/3 지점에 각각 1개씩 설치하여 유리의 하단부가 하부 프레임에 닿지 않도록 한다.
+  reference: 공동주택시설개론 | 유리공사
+  correct: false
+  explanation: |
+    세팅블록은 유리의 양단부에서 유리 폭의 1/4 지점에 각각 1개씩 설치한다.
+    (2025년 제28회 53번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "54-1"
+  type: ox
+  question: 수장용 집성재의 두께 및 너비에 대한 치수의 허용치는 ±2.0mm 이하이다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: false
+  explanation: |
+    수장용 집성재의 두께 및 너비에 대한 치수의 허용치는 ±1.0 mm 이하다.
+    (2025년 제28회 54번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "54-2"
+  type: ox
+  question: 창호철물류의 설치에서 모서리의 앵커간격은 150mm 내외, 중앙의 앵커간격은 500mm 내외로 한다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    창호철물류를 설치할 때 앵커간격은 모서리 150 mm 내외, 중앙 500 mm 내외로 한다.
+    (2025년 제28회 54번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "54-3"
+  type: ox
+  question: 문틀은 위틀, 선틀, 밑틀 등으로 구성되며 고창 및 옆문 등이 있을 때에는 중간틀, 중간선틀이 추가로 구성된다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    문틀은 위틀, 선틀, 밑틀로 구성하고, 고창이나 옆문이 있으면 이를 나누는 중간틀과 중간선틀을 추가한다.
+    (2025년 제28회 54번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "54-4"
+  type: ox
+  question: 합판, 집성재가 아닌 목재의 건조 정도에 따른 함수율은 설계도서에 정한 바가 없는 경우에 18% 이하로 한다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    목재의 함수율은 설계도서에 정한 바가 없으면 18% 이하로 한다. 함수율이 높으면 마르면서 뒤틀린다.
+    (2025년 제28회 54번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "54-5"
+  type: ox
+  question: 풍소란은 방풍을 목적으로 미서기 창호의 마중대에 턱솔 등을 두어 서로 접하는 부분에 틈새가 발생하지 않도록 하는 것이다.
+  reference: 공동주택시설개론 | 창호공사
+  correct: true
+  explanation: |
+    풍소란은 미서기 창호의 마중대에 턱솔 등을 두어 맞닿는 부분의 틈새로 바람이 들어오는 것을 막는다.
+    (2025년 제28회 54번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "55-1"
+  type: ox
+  question: 건조한 바탕을 전제로 할 때, 바탕면 함수상태는 12% 이하로 관리하여야 한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    건조한 바탕을 전제로 하는 방수공법에서 12%는 너무 높다. 시방서에 따라 8~10% 이하로 충분히 건조시킨다.
+    (2025년 제28회 55번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "55-2"
+  type: ox
+  question: 바탕표면에 발생한 요철은 방수재료와의 부착에 유리하므로 존치해도 된다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    요철이 있으면 방수층이 뜨거나 찢어지기 쉽다. 갈아내거나 메워 평탄하게 한다.
+    (2025년 제28회 55번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "55-3"
+  type: ox
+  question: 구배는 방수층보다는 구조체에 두어 하중증가를 막고 배수를 원활하게 한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    방수층으로 구배를 만들면 그만큼 두꺼워져 하중이 늘어난다. 구배는 구조체에 두는 것이 좋다.
+    (2025년 제28회 55번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "55-4"
+  type: ox
+  question: 바탕청소를 위한 고압 물세척은 방수에 불리하므로 실시하지 않는다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    바탕의 먼지나 이물질은 방수층의 부착을 나쁘게 한다. 필요하면 고압 물세척으로 청소하고 건조시킨다.
+    (2025년 제28회 55번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "55-5"
+  type: ox
+  question: 바탕표면 강도가 부족하더라도 방수층으로 덮이므로 청소 후 방수공사를 진행한다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    바탕표면의 강도가 부족하면 방수층이 바탕과 함께 떨어진다. 약한 부분을 제거하고 보강한 뒤 방수공사를 한다.
+    (2025년 제28회 55번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "56-1"
+  type: ox
+  question: 합성고무계 폴리머 겔은 콘크리트 구조체의 누수균열 보수용 주입재이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    합성고무계 폴리머 겔은 점착성과 유연성이 있어 움직이는 균열에도 쓰는 주입재다.
+    (2025년 제28회 56번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "56-2"
+  type: ox
+  question: 벤토나이트 겔은 콘크리트 구조체의 누수균열 보수용 주입재이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: false
+  explanation: |
+    벤토나이트는 물을 만나면 팽창하는 점토로, 지하 외벽의 방수재나 지수재로 쓴다. 누수균열 보수용 주입재로 분류하지 않는다.
+    (2025년 제28회 56번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "56-3"
+  type: ox
+  question: 수계 아크릴 겔은 콘크리트 구조체의 누수균열 보수용 주입재이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    수계 아크릴 겔은 점도가 낮아 가는 균열까지 들어간 뒤 겔로 굳는 주입재다.
+    (2025년 제28회 56번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "56-4"
+  type: ox
+  question: 친수성 에폭시 수지계는 콘크리트 구조체의 누수균열 보수용 주입재이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    친수성 에폭시 수지는 젖은 균열면에도 부착되는 주입재다.
+    (2025년 제28회 56번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "56-5"
+  type: ox
+  question: 폴리(발포) 우레탄계는 콘크리트 구조체의 누수균열 보수용 주입재이다.
+  reference: 공동주택시설개론 | 방수공사
+  correct: true
+  explanation: |
+    발포 우레탄은 물과 반응하여 부풀면서 균열을 막는 주입재다.
+    (2025년 제28회 56번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "57-1"
+  type: ox
+  question: 천장판의 이음이 밀착되어 우수한 방음효과를 얻을 수 있는 매립형 경량천장 공법은 A-Bar공법이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    문제의 설명은 M-Bar공법이다.
+    (2025년 제28회 57번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "57-2"
+  type: ox
+  question: 천장판의 이음이 밀착되어 우수한 방음효과를 얻을 수 있는 매립형 경량천장 공법은 I-Bar공법이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    문제의 설명은 M-Bar공법이다.
+    (2025년 제28회 57번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "57-3"
+  type: ox
+  question: 천장판의 이음이 밀착되어 우수한 방음효과를 얻을 수 있는 매립형 경량천장 공법은 L-Bar공법이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    문제의 설명은 M-Bar공법이다.
+    (2025년 제28회 57번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "57-4"
+  type: ox
+  question: 천장판의 이음이 밀착되어 우수한 방음효과를 얻을 수 있는 매립형 경량천장 공법은 M-Bar공법이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: true
+  explanation: |
+    M-Bar공법은 천장판을 M-Bar에 나사로 고정하여 바가 드러나지 않는 매립형이다. 이음이 밀착되어 방음효과가 좋다.
+    (2025년 제28회 57번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "57-5"
+  type: ox
+  question: 천장판의 이음이 밀착되어 우수한 방음효과를 얻을 수 있는 매립형 경량천장 공법은 T-Bar공법이다.
+  reference: 공동주택시설개론 | 도장공사
+  correct: false
+  explanation: |
+    문제의 설명은 M-Bar공법이다. T-Bar공법은 T자 모양의 바에 천장판을 얹는 방식으로, 바가 드러나고 천장판을 떼어 점검하기 쉽다.
+    (2025년 제28회 57번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "58-1"
+  type: ox
+  question: 지붕경사란 수직방향의 높이에 대한 수평방향 길이의 비이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    반대로 설명했다. 지붕경사는 수평방향의 길이에 대한 수직방향 높이의 비다.
+    (2025년 제28회 58번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "58-2"
+  type: ox
+  question: 평지붕이란 지붕의 경사가 1/5 이하인 지붕이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    평지붕은 경사가 1/6 이하인 지붕이다.
+    (2025년 제28회 58번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "58-3"
+  type: ox
+  question: 완경사지붕이란 경사가 1/7 ~ 1/4 미만인 지붕이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    완경사지붕은 경사가 1/6 ~ 1/4 미만인 지붕이다.
+    (2025년 제28회 58번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "58-4"
+  type: ox
+  question: 일반경사지붕이란 경사가 1/4 ~ 3/4 미만인 지붕이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: true
+  explanation: |
+    지붕은 경사에 따라 평지붕 1/6 이하, 완경사 1/6 ~ 1/4 미만, 일반경사 1/4 ~ 3/4 미만, 급경사 3/4 이상으로 나눈다.
+    (2025년 제28회 58번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "58-5"
+  type: ox
+  question: 급경사지붕이란 경사가 3/5 이상인 지붕이다.
+  reference: 공동주택시설개론 | 지붕공사
+  correct: false
+  explanation: |
+    급경사지붕은 경사가 3/4 이상인 지붕이다.
+    (2025년 제28회 58번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "59-1"
+  type: ox
+  question: 소요수량 산출 시 이형철근, 일반합판, 기와는 할증률이 모두 같다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    이형철근과 일반합판은 3%지만 기와는 5%다.
+    (2025년 제28회 59번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "59-2"
+  type: ox
+  question: 소요수량 산출 시 이형철근, 봉강, 고장력볼트는 할증률이 모두 같다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    이형철근과 고장력볼트는 3%지만 봉강은 5%다.
+    (2025년 제28회 59번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "59-3"
+  type: ox
+  question: 소요수량 산출 시 일반합판, 기와, 비닐타일은 할증률이 모두 같다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    기와와 비닐타일은 5%지만 일반합판은 3%다.
+    (2025년 제28회 59번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "59-4"
+  type: ox
+  question: 소요수량 산출 시 기와, 비닐타일, 봉강은 할증률이 모두 같다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    기와, 비닐타일, 봉강은 모두 5%다. 이형철근, 일반합판, 고장력볼트는 3%다.
+    (2025년 제28회 59번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "59-5"
+  type: ox
+  question: 소요수량 산출 시 비닐타일, 봉강, 고장력볼트는 할증률이 모두 같다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    비닐타일과 봉강은 5%지만 고장력볼트는 3%다.
+    (2025년 제28회 59번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "60-1"
+  type: ox
+  question: 6,300 mm × 3,100 mm인 벽체 3개소에 300 mm × 200 mm 타일을 줄눈너비 10 mm로 붙일 때, 타일의 정미량은 60매이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    1개소는 (6,300 × 3,100) ÷ (310 × 210) = 300매이고, 3개소이므로 900매다.
+    (2025년 제28회 60번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "60-2"
+  type: ox
+  question: 6,300 mm × 3,100 mm인 벽체 3개소에 300 mm × 200 mm 타일을 줄눈너비 10 mm로 붙일 때, 타일의 정미량은 90매이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    1개소는 (6,300 × 3,100) ÷ (310 × 210) = 300매이고, 3개소이므로 900매다.
+    (2025년 제28회 60번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "60-3"
+  type: ox
+  question: 6,300 mm × 3,100 mm인 벽체 3개소에 300 mm × 200 mm 타일을 줄눈너비 10 mm로 붙일 때, 타일의 정미량은 300매이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    300매는 벽체 1개소의 정미량이다. 3개소이므로 900매다.
+    (2025년 제28회 60번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "60-4"
+  type: ox
+  question: 6,300 mm × 3,100 mm인 벽체 3개소에 300 mm × 200 mm 타일을 줄눈너비 10 mm로 붙일 때, 타일의 정미량은 600매이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: false
+  explanation: |
+    600매는 벽체 2개소의 정미량이다. 3개소이므로 900매다.
+    (2025년 제28회 60번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "60-5"
+  type: ox
+  question: 6,300 mm × 3,100 mm인 벽체 3개소에 300 mm × 200 mm 타일을 줄눈너비 10 mm로 붙일 때, 타일의 정미량은 900매이다.
+  reference: 공동주택시설개론 | 건축적산
+  correct: true
+  explanation: |
+    타일 크기에 줄눈을 더해 1개소를 계산하면 (6,300 × 3,100) ÷ (310 × 210) = 300매다. 3개소이므로 900매다.
+    (2025년 제28회 60번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "61-1"
+  type: ox
+  question: 1기압 하에서 순수한 물의 온도를 4℃에서 100℃로 높이면 체적은 약 4.3% 팽창한다.
+  reference: 공동주택시설개론 | 열역학
+  correct: true
+  explanation: |
+    물은 4 ℃에서 부피가 가장 작다. 4 ℃에서 100 ℃로 높이면 체적이 약 4.3% 늘어난다.
+    (2025년 제28회 61번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "61-2"
+  type: ox
+  question: 물질을 가열이나 냉각했을 때 상변화없이 온도변화에만 사용되는 열량을 현열이라고 한다.
+  reference: 공동주택시설개론 | 열역학
+  correct: true
+  explanation: |
+    현열은 상태의 변화 없이 온도를 바꾸는 데 쓰이는 열이다. 상태를 바꾸는 데 쓰이는 열은 잠열이다.
+    (2025년 제28회 61번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "61-3"
+  type: ox
+  question: 농도를 나타내는 단위인 ppm은 천만분의 일의 양을 의미한다.
+  reference: 공동주택시설개론 | 열역학
+  correct: false
+  explanation: |
+    ppm(parts per million)은 백만분의 일을 의미한다.
+    (2025년 제28회 61번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "61-4"
+  type: ox
+  question: 비열은 단위 질량의 물체 온도를 1℃ 높이는데 필요한 열량이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: true
+  explanation: |
+    비열은 물질 1 kg의 온도를 1 ℃ 높이는 데 필요한 열량이다. 물의 비열은 약 4.2 kJ/kg·K다.
+    (2025년 제28회 61번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "61-5"
+  type: ox
+  question: 비체적이란 체적을 질량으로 나눈 것이다.
+  reference: 공동주택시설개론 | 열역학
+  correct: true
+  explanation: |
+    비체적은 단위 질량당 체적으로, 밀도의 역수다.
+    (2025년 제28회 61번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "62-1"
+  type: ox
+  question: 수도법령상 급수관의 일반검사는 준공검사를 실시한 날부터 3년이 경과한 날을 기준으로 6개월 이내에 최초로 실시하고, 그 이후에는 매 1년마다 실시한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    최초 검사는 준공검사일부터 5년이 경과한 날을 기준으로 6개월 이내에, 그 이후에는 매 2년마다 실시한다.
+    (2025년 제28회 62번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "62-2"
+  type: ox
+  question: 수도법령상 급수관의 일반검사는 준공검사를 실시한 날부터 3년이 경과한 날을 기준으로 6개월 이내에 최초로 실시하고, 그 이후에는 매 2년마다 실시한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    2년마다 실시하는 것은 맞지만, 최초 검사는 준공검사일부터 5년이 경과한 날을 기준으로 한다.
+    (2025년 제28회 62번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "62-3"
+  type: ox
+  question: 수도법령상 급수관의 일반검사는 준공검사를 실시한 날부터 3년이 경과한 날을 기준으로 6개월 이내에 최초로 실시하고, 그 이후에는 매 3년마다 실시한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    최초 검사는 준공검사일부터 5년이 경과한 날을 기준으로 6개월 이내에, 그 이후에는 매 2년마다 실시한다.
+    (2025년 제28회 62번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "62-4"
+  type: ox
+  question: 수도법령상 급수관의 일반검사는 준공검사를 실시한 날부터 5년이 경과한 날을 기준으로 6개월 이내에 최초로 실시하고, 그 이후에는 매 2년마다 실시한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: true
+  explanation: |
+    수도법 시행규칙 제23조 제1항의 내용이다.
+    (2025년 제28회 62번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "62-5"
+  type: ox
+  question: 수도법령상 급수관의 일반검사는 준공검사를 실시한 날부터 5년이 경과한 날을 기준으로 6개월 이내에 최초로 실시하고, 그 이후에는 매 3년마다 실시한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    최초 검사의 5년은 맞지만, 그 이후에는 매 2년마다 실시한다.
+    (2025년 제28회 62번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "63-1"
+  type: ox
+  question: 유속 1.4 m/s, 배관길이 100 m, 관경 50 mm, 마찰계수 0.04, 중력가속도 9.8 m/s²일 때, 배관의 마찰손실수두는 7.2 mAq이다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: false
+  explanation: |
+    0.04 × (100 ÷ 0.05) × (1.4² ÷ (2 × 9.8)) = 80 × 0.1 = 8.0 mAq다.
+    (2025년 제28회 63번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "63-2"
+  type: ox
+  question: 유속 1.4 m/s, 배관길이 100 m, 관경 50 mm, 마찰계수 0.04, 중력가속도 9.8 m/s²일 때, 배관의 마찰손실수두는 7.6 mAq이다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: false
+  explanation: |
+    0.04 × (100 ÷ 0.05) × (1.4² ÷ (2 × 9.8)) = 80 × 0.1 = 8.0 mAq다.
+    (2025년 제28회 63번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "63-3"
+  type: ox
+  question: 유속 1.4 m/s, 배관길이 100 m, 관경 50 mm, 마찰계수 0.04, 중력가속도 9.8 m/s²일 때, 배관의 마찰손실수두는 8.0 mAq이다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: true
+  explanation: |
+    마찰계수 × (길이 ÷ 관경) × (유속² ÷ 2g) = 0.04 × (100 ÷ 0.05) × (1.4² ÷ 19.6) = 80 × 0.1 = 8.0 mAq다.
+    (2025년 제28회 63번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "63-4"
+  type: ox
+  question: 유속 1.4 m/s, 배관길이 100 m, 관경 50 mm, 마찰계수 0.04, 중력가속도 9.8 m/s²일 때, 배관의 마찰손실수두는 8.5 mAq이다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: false
+  explanation: |
+    0.04 × (100 ÷ 0.05) × (1.4² ÷ (2 × 9.8)) = 80 × 0.1 = 8.0 mAq다.
+    (2025년 제28회 63번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "63-5"
+  type: ox
+  question: 유속 1.4 m/s, 배관길이 100 m, 관경 50 mm, 마찰계수 0.04, 중력가속도 9.8 m/s²일 때, 배관의 마찰손실수두는 9.2 mAq이다.
+  reference: 공동주택시설개론 | 배관설비
+  correct: false
+  explanation: |
+    0.04 × (100 ÷ 0.05) × (1.4² ÷ (2 × 9.8)) = 80 × 0.1 = 8.0 mAq다.
+    (2025년 제28회 63번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "64-1"
+  type: ox
+  question: U자형 트랩에서 유입 쪽과 유출 쪽 사이 칸막이의 아래 끝을 벤트(vent), 물이 넘어가는 유출 쪽의 턱을 디프(dip)라고 한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    칸막이의 아래 끝이 디프(dip), 물이 넘어가는 턱이 웨어(weir)다. 벤트(vent)는 통기관을 말한다.
+    (2025년 제28회 64번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "64-2"
+  type: ox
+  question: U자형 트랩에서 유입 쪽과 유출 쪽 사이 칸막이의 아래 끝을 디프(dip), 물이 넘어가는 유출 쪽의 턱을 웨어(weir)라고 한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    디프와 웨어 사이의 높이가 트랩의 봉수깊이다.
+    (2025년 제28회 64번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "64-3"
+  type: ox
+  question: U자형 트랩에서 유입 쪽과 유출 쪽 사이 칸막이의 아래 끝을 웨어(weir), 물이 넘어가는 유출 쪽의 턱을 벤트(vent)라고 한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    칸막이의 아래 끝이 디프(dip), 물이 넘어가는 턱이 웨어(weir)다. 벤트(vent)는 통기관을 말한다.
+    (2025년 제28회 64번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "64-4"
+  type: ox
+  question: U자형 트랩에서 유입 쪽과 유출 쪽 사이 칸막이의 아래 끝을 웨어(weir), 물이 넘어가는 유출 쪽의 턱을 디프(dip)라고 한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    두 이름이 바뀌었다. 칸막이의 아래 끝이 디프(dip), 물이 넘어가는 턱이 웨어(weir)다.
+    (2025년 제28회 64번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "64-5"
+  type: ox
+  question: U자형 트랩에서 유입 쪽과 유출 쪽 사이 칸막이의 아래 끝을 디프(dip), 물이 넘어가는 유출 쪽의 턱을 벤트(vent)라고 한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    디프는 맞지만, 물이 넘어가는 턱은 웨어(weir)다. 벤트(vent)는 통기관을 말한다.
+    (2025년 제28회 64번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "65-1"
+  type: ox
+  question: 실내온도 23 ℃, 외기온도 -5 ℃, 실내측 표면 열전달율 8.0 W/m²·K, 벽체 열관류율 0.5 W/m²·K일 때, 벽체의 실내측 표면온도는 약 19.8 ℃이다.
+  reference: 공동주택시설개론 | 단열설비
+  correct: false
+  explanation: |
+    벽체를 통과하는 열량은 0.5 × 28 = 14 W/m²이고, 표면온도는 23 - 14 ÷ 8.0 = 21.25이므로 약 21.3 ℃다.
+    (2025년 제28회 65번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "65-2"
+  type: ox
+  question: 실내온도 23 ℃, 외기온도 -5 ℃, 실내측 표면 열전달율 8.0 W/m²·K, 벽체 열관류율 0.5 W/m²·K일 때, 벽체의 실내측 표면온도는 약 20.3 ℃이다.
+  reference: 공동주택시설개론 | 단열설비
+  correct: false
+  explanation: |
+    벽체를 통과하는 열량은 0.5 × 28 = 14 W/m²이고, 표면온도는 23 - 14 ÷ 8.0 = 21.25이므로 약 21.3 ℃다.
+    (2025년 제28회 65번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "65-3"
+  type: ox
+  question: 실내온도 23 ℃, 외기온도 -5 ℃, 실내측 표면 열전달율 8.0 W/m²·K, 벽체 열관류율 0.5 W/m²·K일 때, 벽체의 실내측 표면온도는 약 20.8 ℃이다.
+  reference: 공동주택시설개론 | 단열설비
+  correct: false
+  explanation: |
+    벽체를 통과하는 열량은 0.5 × 28 = 14 W/m²이고, 표면온도는 23 - 14 ÷ 8.0 = 21.25이므로 약 21.3 ℃다.
+    (2025년 제28회 65번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "65-4"
+  type: ox
+  question: 실내온도 23 ℃, 외기온도 -5 ℃, 실내측 표면 열전달율 8.0 W/m²·K, 벽체 열관류율 0.5 W/m²·K일 때, 벽체의 실내측 표면온도는 약 21.3 ℃이다.
+  reference: 공동주택시설개론 | 단열설비
+  correct: true
+  explanation: |
+    벽체를 통과하는 열량 0.5 × (23 + 5) = 14 W/m²가 실내측 표면을 지나는 열량과 같다. 23 - 14 ÷ 8.0 = 21.25이므로 약 21.3 ℃다.
+    (2025년 제28회 65번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "65-5"
+  type: ox
+  question: 실내온도 23 ℃, 외기온도 -5 ℃, 실내측 표면 열전달율 8.0 W/m²·K, 벽체 열관류율 0.5 W/m²·K일 때, 벽체의 실내측 표면온도는 약 21.8 ℃이다.
+  reference: 공동주택시설개론 | 단열설비
+  correct: false
+  explanation: |
+    벽체를 통과하는 열량은 0.5 × 28 = 14 W/m²이고, 표면온도는 23 - 14 ÷ 8.0 = 21.25이므로 약 21.3 ℃다.
+    (2025년 제28회 65번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "66-1"
+  type: ox
+  question: 기수혼합식은 증기에서 발생하는 소음을 줄이기 위해 스트레이너를 사용한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: false
+  explanation: |
+    증기의 소음을 줄이는 데 쓰는 것은 스팀 사일렌서다. 스트레이너는 배관 속의 이물질을 걸러 내는 기구다.
+    (2025년 제28회 66번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "66-2"
+  type: ox
+  question: 급탕온도를 일정하게 유지하기 위해 자동온도조절장치를 설치한다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    자동온도조절장치는 급탕온도에 따라 증기나 온수의 공급량을 조절하여 온도를 일정하게 유지한다.
+    (2025년 제28회 66번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "66-3"
+  type: ox
+  question: 중앙식 급탕방식 중 간접 가열식은 저탕조 내에 가열코일을 설치하고, 이 코일에 증기 등을 공급하여 저탕조 내의 물을 가열하는 방식이다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    간접 가열식은 보일러의 증기나 온수를 저탕조 안의 가열코일로 보내 물을 데우는 방식이다.
+    (2025년 제28회 66번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "66-4"
+  type: ox
+  question: 스위블 조인트는 엘보를 사용하여 배관의 신축을 흡수하는 방식이다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    스위블 조인트는 2개 이상의 엘보를 사용하여 나사 부분의 회전으로 배관의 신축을 흡수한다.
+    (2025년 제28회 66번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "66-5"
+  type: ox
+  question: 순간온수기는 벤튜리(Venturi)의 압력차에 의한 다이어프램의 구동으로 작동된다.
+  reference: 공동주택시설개론 | 급탕설비
+  correct: true
+  explanation: |
+    순간온수기는 물이 흐를 때 벤튜리에서 생기는 압력차로 다이어프램이 움직여 가스밸브를 연다.
+    (2025년 제28회 66번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "67-1"
+  type: ox
+  question: 피스톤 펌프는 구조상 터보형 펌프에 해당한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    피스톤 펌프는 피스톤의 왕복으로 물을 보내는 왕복동식 펌프로, 용적형에 해당한다.
+    (2025년 제28회 67번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "67-2"
+  type: ox
+  question: 기어 펌프는 구조상 터보형 펌프에 해당한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    기어 펌프는 맞물린 기어의 회전으로 유체를 밀어내는 회전식 펌프로, 용적형에 해당한다.
+    (2025년 제28회 67번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "67-3"
+  type: ox
+  question: 볼류트 펌프는 구조상 터보형 펌프에 해당한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: true
+  explanation: |
+    볼류트 펌프는 회전하는 날개(임펠러)의 원심력으로 물을 보내는 원심식 펌프로, 터보형에 해당한다.
+    (2025년 제28회 67번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "67-4"
+  type: ox
+  question: 다이어프램 펌프는 구조상 터보형 펌프에 해당한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    다이어프램 펌프는 막의 왕복 움직임으로 유체를 보내는 왕복동식 펌프로, 용적형에 해당한다.
+    (2025년 제28회 67번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "67-5"
+  type: ox
+  question: 플런저 펌프는 구조상 터보형 펌프에 해당한다.
+  reference: 공동주택시설개론 | 급수설비
+  correct: false
+  explanation: |
+    플런저 펌프는 플런저의 왕복으로 물을 보내는 왕복동식 펌프로, 용적형에 해당한다.
+    (2025년 제28회 67번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "68-1"
+  type: ox
+  question: SS는 오수 중의 용존산소량을 나타낸다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: false
+  explanation: |
+    SS는 물에 녹지 않고 떠 있는 부유물질의 양이다. 용존산소량은 DO다.
+    (2025년 제28회 68번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "68-2"
+  type: ox
+  question: 합류식 하수관로는 오수와 하수도로 유입되는 빗물·지하수가 함께 흐르도록 하기 위한 하수관로를 말한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    합류식은 오수와 빗물·지하수를 하나의 관로로 보낸다. 오수와 우수를 따로 보내는 것은 분류식이다.
+    (2025년 제28회 68번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "68-3"
+  type: ox
+  question: 부패탱크방식 정화조의 산화조는 호기성균을 이용한다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    산화조에서는 공기를 공급하여 호기성균이 유기물을 산화시킨다. 부패조에서는 혐기성균을 이용한다.
+    (2025년 제28회 68번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "68-4"
+  type: ox
+  question: BOD는 오수 중의 유기물이 미생물에 의해 분해될 때 소비되는 산소량을 나타낸다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    BOD는 생물화학적 산소요구량이다. 값이 클수록 유기물이 많아 오염이 심하다.
+    (2025년 제28회 68번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "68-5"
+  type: ox
+  question: 오수처리시설에 사용되는 스크린은 오수의 여과과정에서 고형물 또는 이형물을 제거하기 위함이다.
+  reference: 공동주택시설개론 | 배수설비
+  correct: true
+  explanation: |
+    스크린은 오수가 처리시설로 들어가기 전에 큰 고형물이나 이물질을 걸러 낸다.
+    (2025년 제28회 68번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "69-1"
+  type: ox
+  question: 압축식 냉동기의 냉매는 압축기, 응축기, 팽창밸브, 증발기의 순서로 순환한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    압축기에서 고온·고압이 된 냉매가 응축기에서 열을 내보내고, 팽창밸브에서 압력이 낮아진 뒤 증발기에서 주위의 열을 빼앗는다.
+    (2025년 제28회 69번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "69-2"
+  type: ox
+  question: 압축식 냉동기의 냉매는 압축기, 응축기, 증발기, 팽창밸브의 순서로 순환한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    응축기를 나온 냉매는 팽창밸브를 먼저 거쳐 압력이 낮아진 뒤 증발기로 간다.
+    (2025년 제28회 69번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "69-3"
+  type: ox
+  question: 압축식 냉동기의 냉매는 압축기, 증발기, 팽창밸브, 응축기의 순서로 순환한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    응축기와 증발기의 위치가 바뀌었다. 압축기 → 응축기 → 팽창밸브 → 증발기의 순서다.
+    (2025년 제28회 69번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "69-4"
+  type: ox
+  question: 압축식 냉동기의 냉매는 압축기, 증발기, 응축기, 팽창밸브의 순서로 순환한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    압축기 → 응축기 → 팽창밸브 → 증발기의 순서다. 증발기는 압축기로 돌아가기 직전에 있다.
+    (2025년 제28회 69번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "69-5"
+  type: ox
+  question: 압축식 냉동기의 냉매는 압축기, 팽창밸브, 증발기, 응축기의 순서로 순환한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    압축기 → 응축기 → 팽창밸브 → 증발기의 순서다. 압축기 다음은 응축기다.
+    (2025년 제28회 69번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "70-1"
+  type: ox
+  question: 30세대 이상의 신축공동주택은 시간당 0.3회 이상의 환기가 이루어질 수 있도록 환기설비를 설치해야 한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    시간당 0.5회 이상의 환기가 이루어져야 한다.
+    (2025년 제28회 70번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "70-2"
+  type: ox
+  question: 30세대 이상의 신축공동주택은 시간당 0.5회 이상의 환기가 이루어질 수 있도록 환기설비를 설치해야 한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: true
+  explanation: |
+    건축물의 설비기준 등에 관한 규칙 제11조의 내용이다. 자연환기설비 또는 기계환기설비를 설치한다.
+    (2025년 제28회 70번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "70-3"
+  type: ox
+  question: 30세대 이상의 신축공동주택은 시간당 0.7회 이상의 환기가 이루어질 수 있도록 환기설비를 설치해야 한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    법령의 기준은 시간당 0.5회 이상이다.
+    (2025년 제28회 70번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "70-4"
+  type: ox
+  question: 30세대 이상의 신축공동주택은 시간당 1.0회 이상의 환기가 이루어질 수 있도록 환기설비를 설치해야 한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    법령의 기준은 시간당 0.5회 이상이다.
+    (2025년 제28회 70번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "70-5"
+  type: ox
+  question: 30세대 이상의 신축공동주택은 시간당 1.5회 이상의 환기가 이루어질 수 있도록 환기설비를 설치해야 한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    법령의 기준은 시간당 0.5회 이상이다.
+    (2025년 제28회 70번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "71-1"
+  type: ox
+  question: 100세대 이상 신축 공동주택에서 미세먼지와 벤젠은 모두 실내공기질 측정항목에 해당한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    벤젠은 해당하지만 미세먼지는 해당하지 않는다. 측정항목은 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈이다.
+    (2025년 제28회 71번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "71-2"
+  type: ox
+  question: 100세대 이상 신축 공동주택에서 라돈과 자일렌은 모두 실내공기질 측정항목에 해당한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: true
+  explanation: |
+    측정항목은 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈의 7가지다.
+    (2025년 제28회 71번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "71-3"
+  type: ox
+  question: 100세대 이상 신축 공동주택에서 에틸벤젠과 오존은 모두 실내공기질 측정항목에 해당한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    에틸벤젠은 해당하지만 오존은 해당하지 않는다. 측정항목은 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈이다.
+    (2025년 제28회 71번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "71-4"
+  type: ox
+  question: 100세대 이상 신축 공동주택에서 스티렌과 이산화질소는 모두 실내공기질 측정항목에 해당한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    스티렌은 해당하지만 이산화질소는 해당하지 않는다. 측정항목은 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈이다.
+    (2025년 제28회 71번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "71-5"
+  type: ox
+  question: 100세대 이상 신축 공동주택에서 폼알데하이드와 이산화탄소는 모두 실내공기질 측정항목에 해당한다.
+  reference: 공동주택시설개론 | 건축환경
+  correct: false
+  explanation: |
+    폼알데하이드는 해당하지만 이산화탄소는 해당하지 않는다. 측정항목은 폼알데하이드, 벤젠, 톨루엔, 에틸벤젠, 자일렌, 스티렌, 라돈이다.
+    (2025년 제28회 71번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "72-1"
+  type: ox
+  question: 폐쇄형스프링클러헤드를 사용하는 아파트등의 수원은 기준개수 5개에 1.3 m³를 곱한 양 이상으로 하고, 각 동이 주차장으로 서로 연결된 구조이면 그 주차장 부분의 기준개수는 40개로 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    기준개수 10개에 1.6 m³를 곱하고, 연결된 주차장 부분의 기준개수는 30개로 한다.
+    (2025년 제28회 72번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "72-2"
+  type: ox
+  question: 폐쇄형스프링클러헤드를 사용하는 아파트등의 수원은 기준개수 7개에 1.6 m³를 곱한 양 이상으로 하고, 각 동이 주차장으로 서로 연결된 구조이면 그 주차장 부분의 기준개수는 40개로 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    1.6 m³는 맞지만, 기준개수는 10개이고 연결된 주차장 부분은 30개다.
+    (2025년 제28회 72번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "72-3"
+  type: ox
+  question: 폐쇄형스프링클러헤드를 사용하는 아파트등의 수원은 기준개수 9개에 1.3 m³를 곱한 양 이상으로 하고, 각 동이 주차장으로 서로 연결된 구조이면 그 주차장 부분의 기준개수는 30개로 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    주차장 부분의 30개는 맞지만, 기준개수 10개에 1.6 m³를 곱해야 한다.
+    (2025년 제28회 72번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "72-4"
+  type: ox
+  question: 폐쇄형스프링클러헤드를 사용하는 아파트등의 수원은 기준개수 10개에 1.6 m³를 곱한 양 이상으로 하고, 각 동이 주차장으로 서로 연결된 구조이면 그 주차장 부분의 기준개수는 30개로 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: true
+  explanation: |
+    1.6 m³는 헤드 하나가 1분에 80 L씩 20분 동안 내보내는 양이다.
+    (2025년 제28회 72번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "72-5"
+  type: ox
+  question: 폐쇄형스프링클러헤드를 사용하는 아파트등의 수원은 기준개수 15개에 1.0 m³를 곱한 양 이상으로 하고, 각 동이 주차장으로 서로 연결된 구조이면 그 주차장 부분의 기준개수는 40개로 한다.
+  reference: 공동주택시설개론 | 소방설비
+  correct: false
+  explanation: |
+    기준개수 10개에 1.6 m³를 곱하고, 연결된 주차장 부분의 기준개수는 30개로 한다.
+    (2025년 제28회 72번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "73-1"
+  type: ox
+  question: 온수온돌은 바탕층, 단열층, 채움층, 배관층(방열관을 포함한다) 및 마감층 등으로 구성된다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    온수온돌은 아래에서부터 바탕층, 단열층, 채움층, 배관층(방열관 포함), 마감층의 순서로 구성된다.
+    (2025년 제28회 73번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "73-2"
+  type: ox
+  question: 채움층이란 온돌구조의 높이 조정, 차음성능 향상, 보조적인 단열기능 등을 위하여 배관층과 단열층 사이에 완충재 등을 설치하는 층을 말한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    채움층은 배관층과 단열층 사이에 완충재 등을 설치하여 높이를 조정하고 차음성능과 단열을 보완하는 층이다.
+    (2025년 제28회 73번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "73-3"
+  type: ox
+  question: 배관층이란 단열층 또는 채움층 위에 방열관을 설치하는 층을 말한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    배관층은 단열층 또는 채움층 위에 방열관을 설치하는 층이다.
+    (2025년 제28회 73번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "73-4"
+  type: ox
+  question: 방열관이란 열을 발산하는 온수를 순환시키기 위하여 배관층에 설치하는 온수배관을 말한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: true
+  explanation: |
+    방열관은 온수를 순환시켜 열을 발산하도록 배관층에 설치하는 온수배관이다.
+    (2025년 제28회 73번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "73-5"
+  type: ox
+  question: 바탕층이 지면에 접하는 경우에는 바탕층 아래와 주변 벽면에 높이 5센티미터 이상의 방수처리를 하여야 하며, 단열재의 윗부분에 방습처리를 하여야 한다.
+  reference: 공동주택시설개론 | 난방설비
+  correct: false
+  explanation: |
+    방수처리의 높이는 10센티미터 이상이어야 한다. 단열재의 윗부분에 방습처리를 하는 것은 맞다(건축물의 설비기준 등에 관한 규칙 별표 1의7).
+    (2025년 제28회 73번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "74-1"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준상 단지서버는 상온·상습인 곳에 설치하여야 한다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    단지서버는 고온·다습하면 고장 나기 쉬우므로 상온·상습인 곳에 설치해야 한다.
+    (2025년 제28회 74번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "74-2"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준상 홈네트워크 설비는 타 설비와 간섭이 없도록 설치하여야 하며, 유지보수가 용이하도록 설치하여야 한다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    홈네트워크 설비는 다른 설비와 간섭이 없고 유지보수가 쉽도록 설치해야 한다.
+    (2025년 제28회 74번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "74-3"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준상 통신배관실의 출입문은 폭 0.7미터, 높이 1.8미터 이상(문틀의 내측치수)이어야 하며, 잠금장치를 설치하고, 관계자외 출입통제 표시를 부착하여야 한다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    통신배관실의 출입문은 폭 0.7미터, 높이 1.8미터 이상으로 하고, 잠금장치와 관계자외 출입통제 표시를 해야 한다.
+    (2025년 제28회 74번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "74-4"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준상 가스감지기는 LNG인 경우에는 바닥 쪽에, LPG인 경우에는 천장 쪽에 설치하여야 한다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: false
+  explanation: |
+    반대로 설명했다. LNG는 공기보다 가벼우므로 천장 쪽에, LPG는 공기보다 무거우므로 바닥 쪽에 설치해야 한다.
+    (2025년 제28회 74번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "74-5"
+  type: ox
+  question: 지능형 홈네트워크 설비 설치 및 기술기준상 전자출입시스템은 화재발생 등 비상시, 소방시스템과 연동되어 주동현관과 지하주차장의 출입문을 수동으로 여닫을 수 있게 하여야 한다.
+  reference: 공동주택시설개론 | 홈네트워크
+  correct: true
+  explanation: |
+    화재 때 빨리 대피할 수 있도록 전자출입시스템은 소방시스템과 연동되고 출입문을 수동으로도 여닫을 수 있어야 한다.
+    (2025년 제28회 74번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "75-1"
+  type: ox
+  question: 도시가스사업법령상 가스사용시설에서 정압기는 도시가스를 안전하고 원활하게 수송할 수 있도록 하기 위하여 적절한 기밀성능을 가지도록 해야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: true
+  explanation: |
+    정압기는 높은 압력의 도시가스를 사용에 알맞은 압력으로 낮추는 장치다. 가스가 새지 않도록 적절한 기밀성능을 가져야 한다.
+    (2025년 제28회 75번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "75-2"
+  type: ox
+  question: 도시가스사업법령상 가스사용시설에서 정압기와 필터의 경우에는 설치 후 3년까지는 1회 이상, 그 이후에는 4년에 1회 이상 분해점검을 실시해야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: true
+  explanation: |
+    정압기와 필터는 설치 후 3년까지는 1회 이상, 그 이후에는 4년에 1회 이상 분해점검을 실시한다.
+    (2025년 제28회 75번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "75-3"
+  type: ox
+  question: 도시가스사업법령상 가스사용시설에서 도시가스 중 수분의 동결로 정압기능을 저해할 우려가 있는 정압기에는 동결방지조치를 해야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: true
+  explanation: |
+    가스 속의 수분이 얼면 정압기가 제대로 작동하지 않을 수 있으므로 동결방지조치를 한다.
+    (2025년 제28회 75번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "75-4"
+  type: ox
+  question: 도시가스사업법령상 가스사용시설에서 정압기의 입구와 출구에는 가스차단장치를 설치해야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: true
+  explanation: |
+    정압기를 점검하거나 사고가 났을 때 가스를 끊을 수 있도록 입구와 출구에 가스차단장치를 설치한다.
+    (2025년 제28회 75번 4번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "75-5"
+  type: ox
+  question: 도시가스사업법령상 가스사용시설에서 도시가스의 안정공급을 위하여 정압기의 입구에는 도시가스의 압력을 측정·기록할 수 있는 장치를 설치해야 한다.
+  reference: 공동주택시설개론 | 가스설비
+  correct: false
+  explanation: |
+    압력을 측정·기록하는 장치는 정압기의 출구에 설치한다. 사용자에게 공급되는 압력을 확인해야 하기 때문이다.
+    (2025년 제28회 75번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "76-1"
+  type: ox
+  question: 상시인공보조조명(PSALI)은 전반조명과 국부조명을 조합하여 조명 효율성을 높인 방식이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    PSALI는 창에서 먼 실내 안쪽의 부족한 주광을 낮에도 인공조명으로 보충하는 방식이다. 전반조명과 국부조명을 조합한 것은 전반국부병용조명이다.
+    (2025년 제28회 76번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "76-2"
+  type: ox
+  question: 광원이 발광하는 빛의 색을 온도로 나타낸 것이 색온도이며, 빨간색은 파란색에 비해 색온도가 높다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    색온도는 빨간색이 낮고 파란색으로 갈수록 높다.
+    (2025년 제28회 76번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "76-3"
+  type: ox
+  question: 광원의 연색성이 낮을수록 태양광선에 더욱 가까운 분광분포를 갖는다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    연색성이 높을수록 태양광선에 가까운 분광분포를 갖고 물체의 색이 자연스럽게 보인다.
+    (2025년 제28회 76번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "76-4"
+  type: ox
+  question: 조명률은 광원의 총광속을 조명 작업면에 도달하는 광속으로 나눈 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    분자와 분모가 바뀌었다. 조명률은 작업면에 도달하는 광속을 광원의 총광속으로 나눈 것이다.
+    (2025년 제28회 76번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "76-5"
+  type: ox
+  question: 눈부심(glare)은 높은 휘도의 광원에 의해 시각적 불쾌감 등이 유발되는 현상이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    눈부심은 시야 안에 휘도가 높은 광원이 있을 때 생기며, 불쾌감을 주거나 잘 보이지 않게 한다.
+    (2025년 제28회 76번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "77-1"
+  type: ox
+  question: 옥내 배선 도시 기호에서 사각형 안에 짧은 가로선을 그은 기호는 전열기를 나타낸다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    전열기는 원 안에 H를 쓴 기호로 나타낸다.
+    (2025년 제28회 77번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "77-2"
+  type: ox
+  question: 옥내 배선 도시 기호에서 원 안에 M을 쓴 기호는 전력량계를 나타낸다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    원 안에 M을 쓴 기호는 전동기다. 전력량계는 Wh로 나타낸다.
+    (2025년 제28회 77번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "77-3"
+  type: ox
+  question: 옥내 배선 도시 기호에서 사각형 안에 X자를 그은 기호는 분전반을 나타낸다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    사각형 안에 X자를 그은 기호는 배전반이다. 분전반은 사각형을 대각선으로 나누어 한쪽을 칠한 기호다.
+    (2025년 제28회 77번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "77-4"
+  type: ox
+  question: 옥내 배선 도시 기호에서 사각형 안에 E를 쓴 기호는 축전지를 나타낸다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    사각형 안에 E를 쓴 기호는 누전차단기다. 축전지는 길이가 다른 두 평행선으로 나타낸다.
+    (2025년 제28회 77번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "77-5"
+  type: ox
+  question: 옥내 배선 도시 기호에서 사각형 안에 B를 쓴 기호는 배선용 차단기를 나타낸다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    배선용 차단기는 B(Breaker), 누전차단기는 E로 나타낸다.
+    (2025년 제28회 77번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "78-1"
+  type: ox
+  question: 전기설비기술기준에서 고압은 직류 1 kV, 교류 1.5 kV를 초과하고 5 kV 이하인 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    고압은 직류 1.5 kV, 교류 1 kV를 초과하고 7 kV 이하인 것이다.
+    (2025년 제28회 78번 1번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "78-2"
+  type: ox
+  question: 전기설비기술기준에서 고압은 직류 1 kV, 교류 1.5 kV를 초과하고 7 kV 이하인 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    직류와 교류가 바뀌었다. 고압은 직류 1.5 kV, 교류 1 kV를 초과하고 7 kV 이하인 것이다.
+    (2025년 제28회 78번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "78-3"
+  type: ox
+  question: 전기설비기술기준에서 고압은 직류 1.5 kV, 교류 1 kV를 초과하고 7 kV 이하인 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    직류 1.5 kV 이하, 교류 1 kV 이하는 저압이고, 7 kV를 초과하면 특고압이다.
+    (2025년 제28회 78번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "78-4"
+  type: ox
+  question: 전기설비기술기준에서 고압은 직류 1.5 kV, 교류 1.5 kV를 초과하고 10 kV 이하인 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    고압은 직류 1.5 kV, 교류 1 kV를 초과하고 7 kV 이하인 것이다.
+    (2025년 제28회 78번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "78-5"
+  type: ox
+  question: 전기설비기술기준에서 고압은 직류 1.5 kV, 교류 1.5 kV를 초과하고 15 kV 이하인 것이다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    고압은 직류 1.5 kV, 교류 1 kV를 초과하고 7 kV 이하인 것이다.
+    (2025년 제28회 78번 5번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "79-1"
+  type: ox
+  question: 건축물의 에너지절약설계기준상 "최대수요전력"이라 함은 수용가에서 일정 기간 중 사용한 전력의 최대치를 말한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    최대수요전력은 수용가에서 일정 기간 중 사용한 전력의 최대치다. 기본요금을 정하는 데에도 쓰인다.
+    (2025년 제28회 79번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "79-2"
+  type: ox
+  question: 건축물의 에너지절약설계기준상 "가변속제어기(인버터)"라 함은 정지형 전력변환기로서 전동기의 가변속운전을 위하여 설치하는 설비를 말한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    가변속제어기(인버터)는 전원의 주파수를 바꾸어 전동기의 속도를 조절하는 정지형 전력변환기다.
+    (2025년 제28회 79번 2번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "79-3"
+  type: ox
+  question: 건축물의 에너지절약설계기준상 "변압기 대수제어"라 함은 변압기를 여러 대 설치하여 부하상태에 따라 필요한 운전 대수를 자동 또는 수동으로 제어하는 방식을 말한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    변압기 대수제어는 부하가 적을 때 일부 변압기를 멈추어 변압기의 손실을 줄인다.
+    (2025년 제28회 79번 3번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "79-4"
+  type: ox
+  question: 건축물의 에너지절약설계기준상 "부하율"이라 함은 부하설비 용량 합계에 대한 최대 수용전력의 백분율을 말한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: false
+  explanation: |
+    부하설비 용량 합계에 대한 최대 수용전력의 백분율은 수용률이다. 부하율은 최대 수용전력에 대한 평균 수용전력의 백분율이다.
+    (2025년 제28회 79번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "79-5"
+  type: ox
+  question: 건축물의 에너지절약설계기준상 "일괄소등스위치"라 함은 층 또는 구역 단위(세대 단위)로 설치되어 조명등(센서등 및 비상등 제외 가능)을 일괄적으로 끌 수 있는 스위치를 말한다.
+  reference: 공동주택시설개론 | 전기설비
+  correct: true
+  explanation: |
+    일괄소등스위치는 층이나 세대 단위로 조명등을 한꺼번에 끌 수 있는 스위치다.
+    (2025년 제28회 79번 5번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "80-1"
+  type: ox
+  question: 승강기 안전기준 결함의 구분기준에서 '자동 작동 승강장 문의 닫힘'은 경미한 결함에 해당한다.
+  reference: 공동주택시설개론 | 승강기설비
+  correct: true
+  explanation: |
+    승강장문 및 카문의 심사항목 중 일반사항과 자동 작동 승강장 문의 닫힘이 경미한 결함이다.
+    (2025년 제28회 80번 1번 선지 - 정답)
+
+- year: "시설OX25"
+  no: "80-2"
+  type: ox
+  question: 승강기 안전기준 결함의 구분기준에서 '문턱, 가이드 및 문의 현수장치'는 경미한 결함에 해당한다.
+  reference: 공동주택시설개론 | 승강기설비
+  correct: false
+  explanation: |
+    문턱, 가이드 및 문의 현수장치는 매우 중대한 결함에 해당한다.
+    (2025년 제28회 80번 2번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "80-3"
+  type: ox
+  question: 승강기 안전기준 결함의 구분기준에서 '승강장문 및 카문 잠금 및 비상 잠금해제 확인'은 경미한 결함에 해당한다.
+  reference: 공동주택시설개론 | 승강기설비
+  correct: false
+  explanation: |
+    승강장문 및 카문 잠금 및 비상 잠금해제 확인은 매우 중대한 결함에 해당한다.
+    (2025년 제28회 80번 3번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "80-4"
+  type: ox
+  question: 승강기 안전기준 결함의 구분기준에서 '여러 문짝이 기계적으로 연결된 개폐식 승강장문'은 경미한 결함에 해당한다.
+  reference: 공동주택시설개론 | 승강기설비
+  correct: false
+  explanation: |
+    여러 문짝이 기계적으로 연결된 개폐식 승강장문은 매우 중대한 결함에 해당한다.
+    (2025년 제28회 80번 4번 선지 - 오답)
+
+- year: "시설OX25"
+  no: "80-5"
+  type: ox
+  question: 승강기 안전기준 결함의 구분기준에서 '카 문의 닫힘 확인을 입증하는 전기안전장치'는 경미한 결함에 해당한다.
+  reference: 공동주택시설개론 | 승강기설비
+  correct: false
+  explanation: |
+    카 문의 닫힘 확인을 입증하는 전기안전장치는 매우 중대한 결함에 해당한다.
+    (2025년 제28회 80번 5번 선지 - 오답)
+`,z3=`- year: "2026"
   no: "1"
   type: choice
   question: |
@@ -19826,7 +23796,7 @@ Error generating stack: `+o.message+`
     - text: 세대단말기는 세대 및 공용부의 다양한 설비의 기능 및 성능을 제어하고 확인할 수 있는 기기로 사용자인터페이스를 제공하는 장치이다.
     - text: 원격제어기기는 주택내부 및 외부에서 가스, 조명, 전기 및 난방, 출입 등을 원격으로 제어할 수 있는 기기이다.
     - text: 원격검침시스템은 주택내부 및 외부에서 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 원격으로 검침하는 시스템이다.
-`,M3=`- year: "2026"
+`,w3=`- year: "2026"
   no: "1"
   type: choice
   question: |
@@ -20566,7 +24536,7 @@ Error generating stack: `+o.message+`
       correct: true
     - text: ㄴ, ㄷ
     - text: ㄱ, ㄴ, ㄷ
-`,z3=`- year: "2026"
+`,D3=`- year: "2026"
   no: "1"
   type: choice
   question: |
@@ -21826,7 +25796,7 @@ Error generating stack: `+o.message+`
     ③ <생략>
   reference: 공동주택관리실무(주관식) - 어린이놀이시설 안전관리법
   answer: "ㄱ: 10, ㄴ: 20"
-`,w3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2026년 제29회 기출 기반)
+`,R3=`# 민법 OX 문제집 (주택관리사 시험 대비 - 2026년 제29회 기출 기반)
 
 - year: "민법OX26"
   no: "1-1"
@@ -23747,7 +27717,7 @@ Error generating stack: `+o.message+`
   explanation: |
     공동불법행위자의 구상권은 피해자에게 현실로 손해배상금을 지급한 때 생기고, 그때부터 소멸시효가 진행한다.
     (2026년 제29회 40번 ㄷ - 정답)
-`,R3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2026년 제29회 기출 기반)
+`,B3=`# 공동주택시설개론 OX 문제집 (주택관리사 시험 대비 - 2026년 제29회 기출 기반)
 
 - year: "시설OX26"
   no: "41-1"
@@ -25708,45 +29678,45 @@ Error generating stack: `+o.message+`
   explanation: |
     원격검침시스템은 전력, 가스, 난방, 온수, 수도 등의 사용량 정보를 주택 내부 및 외부에서 원격으로 검침하는 시스템이다.
     (2026년 제29회 80번 5번 선지 - 정답)
-`;/*! js-yaml 4.1.1 https://github.com/nodeca/js-yaml @license MIT */function bs(r){return typeof r>"u"||r===null}function D3(r){return typeof r=="object"&&r!==null}function U3(r){return Array.isArray(r)?r:bs(r)?[]:[r]}function B3(r,i){var u,l,f,h;if(i)for(h=Object.keys(i),u=0,l=h.length;u<l;u+=1)f=h[u],r[f]=i[f];return r}function H3(r,i){var u="",l;for(l=0;l<i;l+=1)u+=r;return u}function L3(r){return r===0&&Number.NEGATIVE_INFINITY===1/r}var Y3=bs,K3=D3,G3=U3,Q3=H3,V3=L3,Z3=B3,Qn={isNothing:Y3,isObject:K3,toArray:G3,repeat:Q3,isNegativeZero:V3,extend:Z3};function As(r,i){var u="",l=r.reason||"(unknown reason)";return r.mark?(r.mark.name&&(u+='in "'+r.mark.name+'" '),u+="("+(r.mark.line+1)+":"+(r.mark.column+1)+")",!i&&r.mark.snippet&&(u+=`
+`;/*! js-yaml 4.1.1 https://github.com/nodeca/js-yaml @license MIT */function bf(r){return typeof r>"u"||r===null}function U3(r){return typeof r=="object"&&r!==null}function H3(r){return Array.isArray(r)?r:bf(r)?[]:[r]}function L3(r,i){var u,l,s,m;if(i)for(m=Object.keys(i),u=0,l=m.length;u<l;u+=1)s=m[u],r[s]=i[s];return r}function K3(r,i){var u="",l;for(l=0;l<i;l+=1)u+=r;return u}function Y3(r){return r===0&&Number.NEGATIVE_INFINITY===1/r}var k3=bf,G3=U3,Q3=H3,V3=K3,Z3=Y3,F3=L3,Gn={isNothing:k3,isObject:G3,toArray:Q3,repeat:V3,isNegativeZero:Z3,extend:F3};function Af(r,i){var u="",l=r.reason||"(unknown reason)";return r.mark?(r.mark.name&&(u+='in "'+r.mark.name+'" '),u+="("+(r.mark.line+1)+":"+(r.mark.column+1)+")",!i&&r.mark.snippet&&(u+=`
 
-`+r.mark.snippet),l+" "+u):l}function e0(r,i){Error.call(this),this.name="YAMLException",this.reason=r,this.mark=i,this.message=As(this,!1),Error.captureStackTrace?Error.captureStackTrace(this,this.constructor):this.stack=new Error().stack||""}e0.prototype=Object.create(Error.prototype);e0.prototype.constructor=e0;e0.prototype.toString=function(i){return this.name+": "+As(this,i)};var re=e0;function oi(r,i,u,l,f){var h="",y="",d=Math.floor(f/2)-1;return l-i>d&&(h=" ... ",i=l-d+h.length),u-l>d&&(y=" ...",u=l+d-y.length),{str:h+r.slice(i,u).replace(/\t/g,"→")+y,pos:l-i+h.length}}function ai(r,i){return Qn.repeat(" ",i-r.length)+r}function F3(r,i){if(i=Object.create(i||null),!r.buffer)return null;i.maxLength||(i.maxLength=79),typeof i.indent!="number"&&(i.indent=1),typeof i.linesBefore!="number"&&(i.linesBefore=3),typeof i.linesAfter!="number"&&(i.linesAfter=2);for(var u=/\r?\n|\r|\0/g,l=[0],f=[],h,y=-1;h=u.exec(r.buffer);)f.push(h.index),l.push(h.index+h[0].length),r.position<=h.index&&y<0&&(y=l.length-2);y<0&&(y=l.length-1);var d="",q,X,E=Math.min(r.line+i.linesAfter,f.length).toString().length,v=i.maxLength-(i.indent+E+3);for(q=1;q<=i.linesBefore&&!(y-q<0);q++)X=oi(r.buffer,l[y-q],f[y-q],r.position-(l[y]-l[y-q]),v),d=Qn.repeat(" ",i.indent)+ai((r.line-q+1).toString(),E)+" | "+X.str+`
-`+d;for(X=oi(r.buffer,l[y],f[y],r.position,v),d+=Qn.repeat(" ",i.indent)+ai((r.line+1).toString(),E)+" | "+X.str+`
-`,d+=Qn.repeat("-",i.indent+E+3+X.pos)+`^
-`,q=1;q<=i.linesAfter&&!(y+q>=f.length);q++)X=oi(r.buffer,l[y+q],f[y+q],r.position-(l[y]-l[y+q]),v),d+=Qn.repeat(" ",i.indent)+ai((r.line+q+1).toString(),E)+" | "+X.str+`
-`;return d.replace(/\n$/,"")}var k3=F3,J3=["kind","multi","resolve","construct","instanceOf","predicate","represent","representName","defaultStyle","styleAliases"],$3=["scalar","sequence","mapping"];function W3(r){var i={};return r!==null&&Object.keys(r).forEach(function(u){r[u].forEach(function(l){i[String(l)]=u})}),i}function I3(r,i){if(i=i||{},Object.keys(i).forEach(function(u){if(J3.indexOf(u)===-1)throw new re('Unknown option "'+u+'" is met in definition of "'+r+'" YAML type.')}),this.options=i,this.tag=r,this.kind=i.kind||null,this.resolve=i.resolve||function(){return!0},this.construct=i.construct||function(u){return u},this.instanceOf=i.instanceOf||null,this.predicate=i.predicate||null,this.represent=i.represent||null,this.representName=i.representName||null,this.defaultStyle=i.defaultStyle||null,this.multi=i.multi||!1,this.styleAliases=W3(i.styleAliases||null),$3.indexOf(this.kind)===-1)throw new re('Unknown kind "'+this.kind+'" is specified for "'+r+'" YAML type.')}var In=I3;function Vf(r,i){var u=[];return r[i].forEach(function(l){var f=u.length;u.forEach(function(h,y){h.tag===l.tag&&h.kind===l.kind&&h.multi===l.multi&&(f=y)}),u[f]=l}),u}function P3(){var r={scalar:{},sequence:{},mapping:{},fallback:{},multi:{scalar:[],sequence:[],mapping:[],fallback:[]}},i,u;function l(f){f.multi?(r.multi[f.kind].push(f),r.multi.fallback.push(f)):r[f.kind][f.tag]=r.fallback[f.tag]=f}for(i=0,u=arguments.length;i<u;i+=1)arguments[i].forEach(l);return r}function yi(r){return this.extend(r)}yi.prototype.extend=function(i){var u=[],l=[];if(i instanceof In)l.push(i);else if(Array.isArray(i))l=l.concat(i);else if(i&&(Array.isArray(i.implicit)||Array.isArray(i.explicit)))i.implicit&&(u=u.concat(i.implicit)),i.explicit&&(l=l.concat(i.explicit));else throw new re("Schema.extend argument should be a Type, [ Type ], or a schema definition ({ implicit: [...], explicit: [...] })");u.forEach(function(h){if(!(h instanceof In))throw new re("Specified list of YAML types (or a single Type object) contains a non-Type object.");if(h.loadKind&&h.loadKind!=="scalar")throw new re("There is a non-scalar type in the implicit list of a schema. Implicit resolving of such types is not supported.");if(h.multi)throw new re("There is a multi type in the implicit list of a schema. Multi tags can only be listed as explicit.")}),l.forEach(function(h){if(!(h instanceof In))throw new re("Specified list of YAML types (or a single Type object) contains a non-Type object.")});var f=Object.create(yi.prototype);return f.implicit=(this.implicit||[]).concat(u),f.explicit=(this.explicit||[]).concat(l),f.compiledImplicit=Vf(f,"implicit"),f.compiledExplicit=Vf(f,"explicit"),f.compiledTypeMap=P3(f.compiledImplicit,f.compiledExplicit),f};var _s=yi,Es=new In("tag:yaml.org,2002:str",{kind:"scalar",construct:function(r){return r!==null?r:""}}),Ts=new In("tag:yaml.org,2002:seq",{kind:"sequence",construct:function(r){return r!==null?r:[]}}),js=new In("tag:yaml.org,2002:map",{kind:"mapping",construct:function(r){return r!==null?r:{}}}),Ns=new _s({explicit:[Es,Ts,js]});function n5(r){if(r===null)return!0;var i=r.length;return i===1&&r==="~"||i===4&&(r==="null"||r==="Null"||r==="NULL")}function e5(){return null}function t5(r){return r===null}var Cs=new In("tag:yaml.org,2002:null",{kind:"scalar",resolve:n5,construct:e5,predicate:t5,represent:{canonical:function(){return"~"},lowercase:function(){return"null"},uppercase:function(){return"NULL"},camelcase:function(){return"Null"},empty:function(){return""}},defaultStyle:"lowercase"});function r5(r){if(r===null)return!1;var i=r.length;return i===4&&(r==="true"||r==="True"||r==="TRUE")||i===5&&(r==="false"||r==="False"||r==="FALSE")}function o5(r){return r==="true"||r==="True"||r==="TRUE"}function a5(r){return Object.prototype.toString.call(r)==="[object Boolean]"}var Ms=new In("tag:yaml.org,2002:bool",{kind:"scalar",resolve:r5,construct:o5,predicate:a5,represent:{lowercase:function(r){return r?"true":"false"},uppercase:function(r){return r?"TRUE":"FALSE"},camelcase:function(r){return r?"True":"False"}},defaultStyle:"lowercase"});function c5(r){return 48<=r&&r<=57||65<=r&&r<=70||97<=r&&r<=102}function i5(r){return 48<=r&&r<=55}function l5(r){return 48<=r&&r<=57}function u5(r){if(r===null)return!1;var i=r.length,u=0,l=!1,f;if(!i)return!1;if(f=r[u],(f==="-"||f==="+")&&(f=r[++u]),f==="0"){if(u+1===i)return!0;if(f=r[++u],f==="b"){for(u++;u<i;u++)if(f=r[u],f!=="_"){if(f!=="0"&&f!=="1")return!1;l=!0}return l&&f!=="_"}if(f==="x"){for(u++;u<i;u++)if(f=r[u],f!=="_"){if(!c5(r.charCodeAt(u)))return!1;l=!0}return l&&f!=="_"}if(f==="o"){for(u++;u<i;u++)if(f=r[u],f!=="_"){if(!i5(r.charCodeAt(u)))return!1;l=!0}return l&&f!=="_"}}if(f==="_")return!1;for(;u<i;u++)if(f=r[u],f!=="_"){if(!l5(r.charCodeAt(u)))return!1;l=!0}return!(!l||f==="_")}function x5(r){var i=r,u=1,l;if(i.indexOf("_")!==-1&&(i=i.replace(/_/g,"")),l=i[0],(l==="-"||l==="+")&&(l==="-"&&(u=-1),i=i.slice(1),l=i[0]),i==="0")return 0;if(l==="0"){if(i[1]==="b")return u*parseInt(i.slice(2),2);if(i[1]==="x")return u*parseInt(i.slice(2),16);if(i[1]==="o")return u*parseInt(i.slice(2),8)}return u*parseInt(i,10)}function f5(r){return Object.prototype.toString.call(r)==="[object Number]"&&r%1===0&&!Qn.isNegativeZero(r)}var zs=new In("tag:yaml.org,2002:int",{kind:"scalar",resolve:u5,construct:x5,predicate:f5,represent:{binary:function(r){return r>=0?"0b"+r.toString(2):"-0b"+r.toString(2).slice(1)},octal:function(r){return r>=0?"0o"+r.toString(8):"-0o"+r.toString(8).slice(1)},decimal:function(r){return r.toString(10)},hexadecimal:function(r){return r>=0?"0x"+r.toString(16).toUpperCase():"-0x"+r.toString(16).toUpperCase().slice(1)}},defaultStyle:"decimal",styleAliases:{binary:[2,"bin"],octal:[8,"oct"],decimal:[10,"dec"],hexadecimal:[16,"hex"]}}),s5=new RegExp("^(?:[-+]?(?:[0-9][0-9_]*)(?:\\.[0-9_]*)?(?:[eE][-+]?[0-9]+)?|\\.[0-9_]+(?:[eE][-+]?[0-9]+)?|[-+]?\\.(?:inf|Inf|INF)|\\.(?:nan|NaN|NAN))$");function p5(r){return!(r===null||!s5.test(r)||r[r.length-1]==="_")}function y5(r){var i,u;return i=r.replace(/_/g,"").toLowerCase(),u=i[0]==="-"?-1:1,"+-".indexOf(i[0])>=0&&(i=i.slice(1)),i===".inf"?u===1?Number.POSITIVE_INFINITY:Number.NEGATIVE_INFINITY:i===".nan"?NaN:u*parseFloat(i,10)}var h5=/^[-+]?[0-9]+e/;function m5(r,i){var u;if(isNaN(r))switch(i){case"lowercase":return".nan";case"uppercase":return".NAN";case"camelcase":return".NaN"}else if(Number.POSITIVE_INFINITY===r)switch(i){case"lowercase":return".inf";case"uppercase":return".INF";case"camelcase":return".Inf"}else if(Number.NEGATIVE_INFINITY===r)switch(i){case"lowercase":return"-.inf";case"uppercase":return"-.INF";case"camelcase":return"-.Inf"}else if(Qn.isNegativeZero(r))return"-0.0";return u=r.toString(10),h5.test(u)?u.replace("e",".e"):u}function q5(r){return Object.prototype.toString.call(r)==="[object Number]"&&(r%1!==0||Qn.isNegativeZero(r))}var ws=new In("tag:yaml.org,2002:float",{kind:"scalar",resolve:p5,construct:y5,predicate:q5,represent:m5,defaultStyle:"lowercase"}),Rs=Ns.extend({implicit:[Cs,Ms,zs,ws]}),Ds=Rs,Us=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9])-([0-9][0-9])$"),Bs=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9]?)-([0-9][0-9]?)(?:[Tt]|[ \\t]+)([0-9][0-9]?):([0-9][0-9]):([0-9][0-9])(?:\\.([0-9]*))?(?:[ \\t]*(Z|([-+])([0-9][0-9]?)(?::([0-9][0-9]))?))?$");function d5(r){return r===null?!1:Us.exec(r)!==null||Bs.exec(r)!==null}function O5(r){var i,u,l,f,h,y,d,q=0,X=null,E,v,T;if(i=Us.exec(r),i===null&&(i=Bs.exec(r)),i===null)throw new Error("Date resolve error");if(u=+i[1],l=+i[2]-1,f=+i[3],!i[4])return new Date(Date.UTC(u,l,f));if(h=+i[4],y=+i[5],d=+i[6],i[7]){for(q=i[7].slice(0,3);q.length<3;)q+="0";q=+q}return i[9]&&(E=+i[10],v=+(i[11]||0),X=(E*60+v)*6e4,i[9]==="-"&&(X=-X)),T=new Date(Date.UTC(u,l,f,h,y,d,q)),X&&T.setTime(T.getTime()-X),T}function X5(r){return r.toISOString()}var Hs=new In("tag:yaml.org,2002:timestamp",{kind:"scalar",resolve:d5,construct:O5,instanceOf:Date,represent:X5});function v5(r){return r==="<<"||r===null}var Ls=new In("tag:yaml.org,2002:merge",{kind:"scalar",resolve:v5}),Si=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
-\r`;function g5(r){if(r===null)return!1;var i,u,l=0,f=r.length,h=Si;for(u=0;u<f;u++)if(i=h.indexOf(r.charAt(u)),!(i>64)){if(i<0)return!1;l+=6}return l%8===0}function S5(r){var i,u,l=r.replace(/[\r\n=]/g,""),f=l.length,h=Si,y=0,d=[];for(i=0;i<f;i++)i%4===0&&i&&(d.push(y>>16&255),d.push(y>>8&255),d.push(y&255)),y=y<<6|h.indexOf(l.charAt(i));return u=f%4*6,u===0?(d.push(y>>16&255),d.push(y>>8&255),d.push(y&255)):u===18?(d.push(y>>10&255),d.push(y>>2&255)):u===12&&d.push(y>>4&255),new Uint8Array(d)}function b5(r){var i="",u=0,l,f,h=r.length,y=Si;for(l=0;l<h;l++)l%3===0&&l&&(i+=y[u>>18&63],i+=y[u>>12&63],i+=y[u>>6&63],i+=y[u&63]),u=(u<<8)+r[l];return f=h%3,f===0?(i+=y[u>>18&63],i+=y[u>>12&63],i+=y[u>>6&63],i+=y[u&63]):f===2?(i+=y[u>>10&63],i+=y[u>>4&63],i+=y[u<<2&63],i+=y[64]):f===1&&(i+=y[u>>2&63],i+=y[u<<4&63],i+=y[64],i+=y[64]),i}function A5(r){return Object.prototype.toString.call(r)==="[object Uint8Array]"}var Ys=new In("tag:yaml.org,2002:binary",{kind:"scalar",resolve:g5,construct:S5,predicate:A5,represent:b5}),_5=Object.prototype.hasOwnProperty,E5=Object.prototype.toString;function T5(r){if(r===null)return!0;var i=[],u,l,f,h,y,d=r;for(u=0,l=d.length;u<l;u+=1){if(f=d[u],y=!1,E5.call(f)!=="[object Object]")return!1;for(h in f)if(_5.call(f,h))if(!y)y=!0;else return!1;if(!y)return!1;if(i.indexOf(h)===-1)i.push(h);else return!1}return!0}function j5(r){return r!==null?r:[]}var Ks=new In("tag:yaml.org,2002:omap",{kind:"sequence",resolve:T5,construct:j5}),N5=Object.prototype.toString;function C5(r){if(r===null)return!0;var i,u,l,f,h,y=r;for(h=new Array(y.length),i=0,u=y.length;i<u;i+=1){if(l=y[i],N5.call(l)!=="[object Object]"||(f=Object.keys(l),f.length!==1))return!1;h[i]=[f[0],l[f[0]]]}return!0}function M5(r){if(r===null)return[];var i,u,l,f,h,y=r;for(h=new Array(y.length),i=0,u=y.length;i<u;i+=1)l=y[i],f=Object.keys(l),h[i]=[f[0],l[f[0]]];return h}var Gs=new In("tag:yaml.org,2002:pairs",{kind:"sequence",resolve:C5,construct:M5}),z5=Object.prototype.hasOwnProperty;function w5(r){if(r===null)return!0;var i,u=r;for(i in u)if(z5.call(u,i)&&u[i]!==null)return!1;return!0}function R5(r){return r!==null?r:{}}var Qs=new In("tag:yaml.org,2002:set",{kind:"mapping",resolve:w5,construct:R5}),bi=Ds.extend({implicit:[Hs,Ls],explicit:[Ys,Ks,Gs,Qs]}),Ut=Object.prototype.hasOwnProperty,Ea=1,Vs=2,Zs=3,Ta=4,ci=1,D5=2,Zf=3,U5=/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F-\x84\x86-\x9F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?:[^\uD800-\uDBFF]|^)[\uDC00-\uDFFF]/,B5=/[\x85\u2028\u2029]/,H5=/[,\[\]\{\}]/,Fs=/^(?:!|!!|![a-z\-]+!)$/i,ks=/^(?:!|[^,\[\]\{\}])(?:%[0-9a-f]{2}|[0-9a-z\-#;\/\?:@&=\+\$,_\.!~\*'\(\)\[\]])*$/i;function Ff(r){return Object.prototype.toString.call(r)}function Qe(r){return r===10||r===13}function cr(r){return r===9||r===32}function pe(r){return r===9||r===32||r===10||r===13}function kr(r){return r===44||r===91||r===93||r===123||r===125}function L5(r){var i;return 48<=r&&r<=57?r-48:(i=r|32,97<=i&&i<=102?i-97+10:-1)}function Y5(r){return r===120?2:r===117?4:r===85?8:0}function K5(r){return 48<=r&&r<=57?r-48:-1}function kf(r){return r===48?"\0":r===97?"\x07":r===98?"\b":r===116||r===9?"	":r===110?`
-`:r===118?"\v":r===102?"\f":r===114?"\r":r===101?"\x1B":r===32?" ":r===34?'"':r===47?"/":r===92?"\\":r===78?"":r===95?" ":r===76?"\u2028":r===80?"\u2029":""}function G5(r){return r<=65535?String.fromCharCode(r):String.fromCharCode((r-65536>>10)+55296,(r-65536&1023)+56320)}function Js(r,i,u){i==="__proto__"?Object.defineProperty(r,i,{configurable:!0,enumerable:!0,writable:!0,value:u}):r[i]=u}var $s=new Array(256),Ws=new Array(256);for(var Zr=0;Zr<256;Zr++)$s[Zr]=kf(Zr)?1:0,Ws[Zr]=kf(Zr);function Q5(r,i){this.input=r,this.filename=i.filename||null,this.schema=i.schema||bi,this.onWarning=i.onWarning||null,this.legacy=i.legacy||!1,this.json=i.json||!1,this.listener=i.listener||null,this.implicitTypes=this.schema.compiledImplicit,this.typeMap=this.schema.compiledTypeMap,this.length=r.length,this.position=0,this.line=0,this.lineStart=0,this.lineIndent=0,this.firstTabInLine=-1,this.documents=[]}function Is(r,i){var u={name:r.filename,buffer:r.input.slice(0,-1),position:r.position,line:r.line,column:r.position-r.lineStart};return u.snippet=k3(u),new re(i,u)}function I(r,i){throw Is(r,i)}function ja(r,i){r.onWarning&&r.onWarning.call(null,Is(r,i))}var Jf={YAML:function(i,u,l){var f,h,y;i.version!==null&&I(i,"duplication of %YAML directive"),l.length!==1&&I(i,"YAML directive accepts exactly one argument"),f=/^([0-9]+)\.([0-9]+)$/.exec(l[0]),f===null&&I(i,"ill-formed argument of the YAML directive"),h=parseInt(f[1],10),y=parseInt(f[2],10),h!==1&&I(i,"unacceptable YAML version of the document"),i.version=l[0],i.checkLineBreaks=y<2,y!==1&&y!==2&&ja(i,"unsupported YAML version of the document")},TAG:function(i,u,l){var f,h;l.length!==2&&I(i,"TAG directive accepts exactly two arguments"),f=l[0],h=l[1],Fs.test(f)||I(i,"ill-formed tag handle (first argument) of the TAG directive"),Ut.call(i.tagMap,f)&&I(i,'there is a previously declared suffix for "'+f+'" tag handle'),ks.test(h)||I(i,"ill-formed tag prefix (second argument) of the TAG directive");try{h=decodeURIComponent(h)}catch{I(i,"tag prefix is malformed: "+h)}i.tagMap[f]=h}};function Dt(r,i,u,l){var f,h,y,d;if(i<u){if(d=r.input.slice(i,u),l)for(f=0,h=d.length;f<h;f+=1)y=d.charCodeAt(f),y===9||32<=y&&y<=1114111||I(r,"expected valid JSON character");else U5.test(d)&&I(r,"the stream contains non-printable characters");r.result+=d}}function $f(r,i,u,l){var f,h,y,d;for(Qn.isObject(u)||I(r,"cannot merge mappings; the provided source object is unacceptable"),f=Object.keys(u),y=0,d=f.length;y<d;y+=1)h=f[y],Ut.call(i,h)||(Js(i,h,u[h]),l[h]=!0)}function Jr(r,i,u,l,f,h,y,d,q){var X,E;if(Array.isArray(f))for(f=Array.prototype.slice.call(f),X=0,E=f.length;X<E;X+=1)Array.isArray(f[X])&&I(r,"nested arrays are not supported inside keys"),typeof f=="object"&&Ff(f[X])==="[object Object]"&&(f[X]="[object Object]");if(typeof f=="object"&&Ff(f)==="[object Object]"&&(f="[object Object]"),f=String(f),i===null&&(i={}),l==="tag:yaml.org,2002:merge")if(Array.isArray(h))for(X=0,E=h.length;X<E;X+=1)$f(r,i,h[X],u);else $f(r,i,h,u);else!r.json&&!Ut.call(u,f)&&Ut.call(i,f)&&(r.line=y||r.line,r.lineStart=d||r.lineStart,r.position=q||r.position,I(r,"duplicated mapping key")),Js(i,f,h),delete u[f];return i}function Ai(r){var i;i=r.input.charCodeAt(r.position),i===10?r.position++:i===13?(r.position++,r.input.charCodeAt(r.position)===10&&r.position++):I(r,"a line break is expected"),r.line+=1,r.lineStart=r.position,r.firstTabInLine=-1}function Kn(r,i,u){for(var l=0,f=r.input.charCodeAt(r.position);f!==0;){for(;cr(f);)f===9&&r.firstTabInLine===-1&&(r.firstTabInLine=r.position),f=r.input.charCodeAt(++r.position);if(i&&f===35)do f=r.input.charCodeAt(++r.position);while(f!==10&&f!==13&&f!==0);if(Qe(f))for(Ai(r),f=r.input.charCodeAt(r.position),l++,r.lineIndent=0;f===32;)r.lineIndent++,f=r.input.charCodeAt(++r.position);else break}return u!==-1&&l!==0&&r.lineIndent<u&&ja(r,"deficient indentation"),l}function Ma(r){var i=r.position,u;return u=r.input.charCodeAt(i),!!((u===45||u===46)&&u===r.input.charCodeAt(i+1)&&u===r.input.charCodeAt(i+2)&&(i+=3,u=r.input.charCodeAt(i),u===0||pe(u)))}function _i(r,i){i===1?r.result+=" ":i>1&&(r.result+=Qn.repeat(`
-`,i-1))}function V5(r,i,u){var l,f,h,y,d,q,X,E,v=r.kind,T=r.result,C;if(C=r.input.charCodeAt(r.position),pe(C)||kr(C)||C===35||C===38||C===42||C===33||C===124||C===62||C===39||C===34||C===37||C===64||C===96||(C===63||C===45)&&(f=r.input.charCodeAt(r.position+1),pe(f)||u&&kr(f)))return!1;for(r.kind="scalar",r.result="",h=y=r.position,d=!1;C!==0;){if(C===58){if(f=r.input.charCodeAt(r.position+1),pe(f)||u&&kr(f))break}else if(C===35){if(l=r.input.charCodeAt(r.position-1),pe(l))break}else{if(r.position===r.lineStart&&Ma(r)||u&&kr(C))break;if(Qe(C))if(q=r.line,X=r.lineStart,E=r.lineIndent,Kn(r,!1,-1),r.lineIndent>=i){d=!0,C=r.input.charCodeAt(r.position);continue}else{r.position=y,r.line=q,r.lineStart=X,r.lineIndent=E;break}}d&&(Dt(r,h,y,!1),_i(r,r.line-q),h=y=r.position,d=!1),cr(C)||(y=r.position+1),C=r.input.charCodeAt(++r.position)}return Dt(r,h,y,!1),r.result?!0:(r.kind=v,r.result=T,!1)}function Z5(r,i){var u,l,f;if(u=r.input.charCodeAt(r.position),u!==39)return!1;for(r.kind="scalar",r.result="",r.position++,l=f=r.position;(u=r.input.charCodeAt(r.position))!==0;)if(u===39)if(Dt(r,l,r.position,!0),u=r.input.charCodeAt(++r.position),u===39)l=r.position,r.position++,f=r.position;else return!0;else Qe(u)?(Dt(r,l,f,!0),_i(r,Kn(r,!1,i)),l=f=r.position):r.position===r.lineStart&&Ma(r)?I(r,"unexpected end of the document within a single quoted scalar"):(r.position++,f=r.position);I(r,"unexpected end of the stream within a single quoted scalar")}function F5(r,i){var u,l,f,h,y,d;if(d=r.input.charCodeAt(r.position),d!==34)return!1;for(r.kind="scalar",r.result="",r.position++,u=l=r.position;(d=r.input.charCodeAt(r.position))!==0;){if(d===34)return Dt(r,u,r.position,!0),r.position++,!0;if(d===92){if(Dt(r,u,r.position,!0),d=r.input.charCodeAt(++r.position),Qe(d))Kn(r,!1,i);else if(d<256&&$s[d])r.result+=Ws[d],r.position++;else if((y=Y5(d))>0){for(f=y,h=0;f>0;f--)d=r.input.charCodeAt(++r.position),(y=L5(d))>=0?h=(h<<4)+y:I(r,"expected hexadecimal character");r.result+=G5(h),r.position++}else I(r,"unknown escape sequence");u=l=r.position}else Qe(d)?(Dt(r,u,l,!0),_i(r,Kn(r,!1,i)),u=l=r.position):r.position===r.lineStart&&Ma(r)?I(r,"unexpected end of the document within a double quoted scalar"):(r.position++,l=r.position)}I(r,"unexpected end of the stream within a double quoted scalar")}function k5(r,i){var u=!0,l,f,h,y=r.tag,d,q=r.anchor,X,E,v,T,C,D=Object.create(null),B,$,en,Q;if(Q=r.input.charCodeAt(r.position),Q===91)E=93,C=!1,d=[];else if(Q===123)E=125,C=!0,d={};else return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=d),Q=r.input.charCodeAt(++r.position);Q!==0;){if(Kn(r,!0,i),Q=r.input.charCodeAt(r.position),Q===E)return r.position++,r.tag=y,r.anchor=q,r.kind=C?"mapping":"sequence",r.result=d,!0;u?Q===44&&I(r,"expected the node content, but found ','"):I(r,"missed comma between flow collection entries"),$=B=en=null,v=T=!1,Q===63&&(X=r.input.charCodeAt(r.position+1),pe(X)&&(v=T=!0,r.position++,Kn(r,!0,i))),l=r.line,f=r.lineStart,h=r.position,eo(r,i,Ea,!1,!0),$=r.tag,B=r.result,Kn(r,!0,i),Q=r.input.charCodeAt(r.position),(T||r.line===l)&&Q===58&&(v=!0,Q=r.input.charCodeAt(++r.position),Kn(r,!0,i),eo(r,i,Ea,!1,!0),en=r.result),C?Jr(r,d,D,$,B,en,l,f,h):v?d.push(Jr(r,null,D,$,B,en,l,f,h)):d.push(B),Kn(r,!0,i),Q=r.input.charCodeAt(r.position),Q===44?(u=!0,Q=r.input.charCodeAt(++r.position)):u=!1}I(r,"unexpected end of the stream within a flow collection")}function J5(r,i){var u,l,f=ci,h=!1,y=!1,d=i,q=0,X=!1,E,v;if(v=r.input.charCodeAt(r.position),v===124)l=!1;else if(v===62)l=!0;else return!1;for(r.kind="scalar",r.result="";v!==0;)if(v=r.input.charCodeAt(++r.position),v===43||v===45)ci===f?f=v===43?Zf:D5:I(r,"repeat of a chomping mode identifier");else if((E=K5(v))>=0)E===0?I(r,"bad explicit indentation width of a block scalar; it cannot be less than one"):y?I(r,"repeat of an indentation width identifier"):(d=i+E-1,y=!0);else break;if(cr(v)){do v=r.input.charCodeAt(++r.position);while(cr(v));if(v===35)do v=r.input.charCodeAt(++r.position);while(!Qe(v)&&v!==0)}for(;v!==0;){for(Ai(r),r.lineIndent=0,v=r.input.charCodeAt(r.position);(!y||r.lineIndent<d)&&v===32;)r.lineIndent++,v=r.input.charCodeAt(++r.position);if(!y&&r.lineIndent>d&&(d=r.lineIndent),Qe(v)){q++;continue}if(r.lineIndent<d){f===Zf?r.result+=Qn.repeat(`
-`,h?1+q:q):f===ci&&h&&(r.result+=`
-`);break}for(l?cr(v)?(X=!0,r.result+=Qn.repeat(`
-`,h?1+q:q)):X?(X=!1,r.result+=Qn.repeat(`
-`,q+1)):q===0?h&&(r.result+=" "):r.result+=Qn.repeat(`
-`,q):r.result+=Qn.repeat(`
-`,h?1+q:q),h=!0,y=!0,q=0,u=r.position;!Qe(v)&&v!==0;)v=r.input.charCodeAt(++r.position);Dt(r,u,r.position,!1)}return!0}function Wf(r,i){var u,l=r.tag,f=r.anchor,h=[],y,d=!1,q;if(r.firstTabInLine!==-1)return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=h),q=r.input.charCodeAt(r.position);q!==0&&(r.firstTabInLine!==-1&&(r.position=r.firstTabInLine,I(r,"tab characters must not be used in indentation")),!(q!==45||(y=r.input.charCodeAt(r.position+1),!pe(y))));){if(d=!0,r.position++,Kn(r,!0,-1)&&r.lineIndent<=i){h.push(null),q=r.input.charCodeAt(r.position);continue}if(u=r.line,eo(r,i,Zs,!1,!0),h.push(r.result),Kn(r,!0,-1),q=r.input.charCodeAt(r.position),(r.line===u||r.lineIndent>i)&&q!==0)I(r,"bad indentation of a sequence entry");else if(r.lineIndent<i)break}return d?(r.tag=l,r.anchor=f,r.kind="sequence",r.result=h,!0):!1}function $5(r,i,u){var l,f,h,y,d,q,X=r.tag,E=r.anchor,v={},T=Object.create(null),C=null,D=null,B=null,$=!1,en=!1,Q;if(r.firstTabInLine!==-1)return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=v),Q=r.input.charCodeAt(r.position);Q!==0;){if(!$&&r.firstTabInLine!==-1&&(r.position=r.firstTabInLine,I(r,"tab characters must not be used in indentation")),l=r.input.charCodeAt(r.position+1),h=r.line,(Q===63||Q===58)&&pe(l))Q===63?($&&(Jr(r,v,T,C,D,null,y,d,q),C=D=B=null),en=!0,$=!0,f=!0):$?($=!1,f=!0):I(r,"incomplete explicit mapping pair; a key node is missed; or followed by a non-tabulated empty line"),r.position+=1,Q=l;else{if(y=r.line,d=r.lineStart,q=r.position,!eo(r,u,Vs,!1,!0))break;if(r.line===h){for(Q=r.input.charCodeAt(r.position);cr(Q);)Q=r.input.charCodeAt(++r.position);if(Q===58)Q=r.input.charCodeAt(++r.position),pe(Q)||I(r,"a whitespace character is expected after the key-value separator within a block mapping"),$&&(Jr(r,v,T,C,D,null,y,d,q),C=D=B=null),en=!0,$=!1,f=!1,C=r.tag,D=r.result;else if(en)I(r,"can not read an implicit mapping pair; a colon is missed");else return r.tag=X,r.anchor=E,!0}else if(en)I(r,"can not read a block mapping entry; a multiline key may not be an implicit key");else return r.tag=X,r.anchor=E,!0}if((r.line===h||r.lineIndent>i)&&($&&(y=r.line,d=r.lineStart,q=r.position),eo(r,i,Ta,!0,f)&&($?D=r.result:B=r.result),$||(Jr(r,v,T,C,D,B,y,d,q),C=D=B=null),Kn(r,!0,-1),Q=r.input.charCodeAt(r.position)),(r.line===h||r.lineIndent>i)&&Q!==0)I(r,"bad indentation of a mapping entry");else if(r.lineIndent<i)break}return $&&Jr(r,v,T,C,D,null,y,d,q),en&&(r.tag=X,r.anchor=E,r.kind="mapping",r.result=v),en}function W5(r){var i,u=!1,l=!1,f,h,y;if(y=r.input.charCodeAt(r.position),y!==33)return!1;if(r.tag!==null&&I(r,"duplication of a tag property"),y=r.input.charCodeAt(++r.position),y===60?(u=!0,y=r.input.charCodeAt(++r.position)):y===33?(l=!0,f="!!",y=r.input.charCodeAt(++r.position)):f="!",i=r.position,u){do y=r.input.charCodeAt(++r.position);while(y!==0&&y!==62);r.position<r.length?(h=r.input.slice(i,r.position),y=r.input.charCodeAt(++r.position)):I(r,"unexpected end of the stream within a verbatim tag")}else{for(;y!==0&&!pe(y);)y===33&&(l?I(r,"tag suffix cannot contain exclamation marks"):(f=r.input.slice(i-1,r.position+1),Fs.test(f)||I(r,"named tag handle cannot contain such characters"),l=!0,i=r.position+1)),y=r.input.charCodeAt(++r.position);h=r.input.slice(i,r.position),H5.test(h)&&I(r,"tag suffix cannot contain flow indicator characters")}h&&!ks.test(h)&&I(r,"tag name cannot contain such characters: "+h);try{h=decodeURIComponent(h)}catch{I(r,"tag name is malformed: "+h)}return u?r.tag=h:Ut.call(r.tagMap,f)?r.tag=r.tagMap[f]+h:f==="!"?r.tag="!"+h:f==="!!"?r.tag="tag:yaml.org,2002:"+h:I(r,'undeclared tag handle "'+f+'"'),!0}function I5(r){var i,u;if(u=r.input.charCodeAt(r.position),u!==38)return!1;for(r.anchor!==null&&I(r,"duplication of an anchor property"),u=r.input.charCodeAt(++r.position),i=r.position;u!==0&&!pe(u)&&!kr(u);)u=r.input.charCodeAt(++r.position);return r.position===i&&I(r,"name of an anchor node must contain at least one character"),r.anchor=r.input.slice(i,r.position),!0}function P5(r){var i,u,l;if(l=r.input.charCodeAt(r.position),l!==42)return!1;for(l=r.input.charCodeAt(++r.position),i=r.position;l!==0&&!pe(l)&&!kr(l);)l=r.input.charCodeAt(++r.position);return r.position===i&&I(r,"name of an alias node must contain at least one character"),u=r.input.slice(i,r.position),Ut.call(r.anchorMap,u)||I(r,'unidentified alias "'+u+'"'),r.result=r.anchorMap[u],Kn(r,!0,-1),!0}function eo(r,i,u,l,f){var h,y,d,q=1,X=!1,E=!1,v,T,C,D,B,$;if(r.listener!==null&&r.listener("open",r),r.tag=null,r.anchor=null,r.kind=null,r.result=null,h=y=d=Ta===u||Zs===u,l&&Kn(r,!0,-1)&&(X=!0,r.lineIndent>i?q=1:r.lineIndent===i?q=0:r.lineIndent<i&&(q=-1)),q===1)for(;W5(r)||I5(r);)Kn(r,!0,-1)?(X=!0,d=h,r.lineIndent>i?q=1:r.lineIndent===i?q=0:r.lineIndent<i&&(q=-1)):d=!1;if(d&&(d=X||f),(q===1||Ta===u)&&(Ea===u||Vs===u?B=i:B=i+1,$=r.position-r.lineStart,q===1?d&&(Wf(r,$)||$5(r,$,B))||k5(r,B)?E=!0:(y&&J5(r,B)||Z5(r,B)||F5(r,B)?E=!0:P5(r)?(E=!0,(r.tag!==null||r.anchor!==null)&&I(r,"alias node should not have any properties")):V5(r,B,Ea===u)&&(E=!0,r.tag===null&&(r.tag="?")),r.anchor!==null&&(r.anchorMap[r.anchor]=r.result)):q===0&&(E=d&&Wf(r,$))),r.tag===null)r.anchor!==null&&(r.anchorMap[r.anchor]=r.result);else if(r.tag==="?"){for(r.result!==null&&r.kind!=="scalar"&&I(r,'unacceptable node kind for !<?> tag; it should be "scalar", not "'+r.kind+'"'),v=0,T=r.implicitTypes.length;v<T;v+=1)if(D=r.implicitTypes[v],D.resolve(r.result)){r.result=D.construct(r.result),r.tag=D.tag,r.anchor!==null&&(r.anchorMap[r.anchor]=r.result);break}}else if(r.tag!=="!"){if(Ut.call(r.typeMap[r.kind||"fallback"],r.tag))D=r.typeMap[r.kind||"fallback"][r.tag];else for(D=null,C=r.typeMap.multi[r.kind||"fallback"],v=0,T=C.length;v<T;v+=1)if(r.tag.slice(0,C[v].tag.length)===C[v].tag){D=C[v];break}D||I(r,"unknown tag !<"+r.tag+">"),r.result!==null&&D.kind!==r.kind&&I(r,"unacceptable node kind for !<"+r.tag+'> tag; it should be "'+D.kind+'", not "'+r.kind+'"'),D.resolve(r.result,r.tag)?(r.result=D.construct(r.result,r.tag),r.anchor!==null&&(r.anchorMap[r.anchor]=r.result)):I(r,"cannot resolve a node with !<"+r.tag+"> explicit tag")}return r.listener!==null&&r.listener("close",r),r.tag!==null||r.anchor!==null||E}function n6(r){var i=r.position,u,l,f,h=!1,y;for(r.version=null,r.checkLineBreaks=r.legacy,r.tagMap=Object.create(null),r.anchorMap=Object.create(null);(y=r.input.charCodeAt(r.position))!==0&&(Kn(r,!0,-1),y=r.input.charCodeAt(r.position),!(r.lineIndent>0||y!==37));){for(h=!0,y=r.input.charCodeAt(++r.position),u=r.position;y!==0&&!pe(y);)y=r.input.charCodeAt(++r.position);for(l=r.input.slice(u,r.position),f=[],l.length<1&&I(r,"directive name must not be less than one character in length");y!==0;){for(;cr(y);)y=r.input.charCodeAt(++r.position);if(y===35){do y=r.input.charCodeAt(++r.position);while(y!==0&&!Qe(y));break}if(Qe(y))break;for(u=r.position;y!==0&&!pe(y);)y=r.input.charCodeAt(++r.position);f.push(r.input.slice(u,r.position))}y!==0&&Ai(r),Ut.call(Jf,l)?Jf[l](r,l,f):ja(r,'unknown document directive "'+l+'"')}if(Kn(r,!0,-1),r.lineIndent===0&&r.input.charCodeAt(r.position)===45&&r.input.charCodeAt(r.position+1)===45&&r.input.charCodeAt(r.position+2)===45?(r.position+=3,Kn(r,!0,-1)):h&&I(r,"directives end mark is expected"),eo(r,r.lineIndent-1,Ta,!1,!0),Kn(r,!0,-1),r.checkLineBreaks&&B5.test(r.input.slice(i,r.position))&&ja(r,"non-ASCII line breaks are interpreted as content"),r.documents.push(r.result),r.position===r.lineStart&&Ma(r)){r.input.charCodeAt(r.position)===46&&(r.position+=3,Kn(r,!0,-1));return}if(r.position<r.length-1)I(r,"end of the stream or a document separator is expected");else return}function Ps(r,i){r=String(r),i=i||{},r.length!==0&&(r.charCodeAt(r.length-1)!==10&&r.charCodeAt(r.length-1)!==13&&(r+=`
-`),r.charCodeAt(0)===65279&&(r=r.slice(1)));var u=new Q5(r,i),l=r.indexOf("\0");for(l!==-1&&(u.position=l,I(u,"null byte is not allowed in input")),u.input+="\0";u.input.charCodeAt(u.position)===32;)u.lineIndent+=1,u.position+=1;for(;u.position<u.length-1;)n6(u);return u.documents}function e6(r,i,u){i!==null&&typeof i=="object"&&typeof u>"u"&&(u=i,i=null);var l=Ps(r,u);if(typeof i!="function")return l;for(var f=0,h=l.length;f<h;f+=1)i(l[f])}function t6(r,i){var u=Ps(r,i);if(u.length!==0){if(u.length===1)return u[0];throw new re("expected a single document in the stream, but found more")}}var r6=e6,o6=t6,n1={loadAll:r6,load:o6},e1=Object.prototype.toString,t1=Object.prototype.hasOwnProperty,Ei=65279,a6=9,t0=10,c6=13,i6=32,l6=33,u6=34,hi=35,x6=37,f6=38,s6=39,p6=42,r1=44,y6=45,Na=58,h6=61,m6=62,q6=63,d6=64,o1=91,a1=93,O6=96,c1=123,X6=124,i1=125,ee={};ee[0]="\\0";ee[7]="\\a";ee[8]="\\b";ee[9]="\\t";ee[10]="\\n";ee[11]="\\v";ee[12]="\\f";ee[13]="\\r";ee[27]="\\e";ee[34]='\\"';ee[92]="\\\\";ee[133]="\\N";ee[160]="\\_";ee[8232]="\\L";ee[8233]="\\P";var v6=["y","Y","yes","Yes","YES","on","On","ON","n","N","no","No","NO","off","Off","OFF"],g6=/^[-+]?[0-9_]+(?::[0-9_]+)+(?:\.[0-9_]*)?$/;function S6(r,i){var u,l,f,h,y,d,q;if(i===null)return{};for(u={},l=Object.keys(i),f=0,h=l.length;f<h;f+=1)y=l[f],d=String(i[y]),y.slice(0,2)==="!!"&&(y="tag:yaml.org,2002:"+y.slice(2)),q=r.compiledTypeMap.fallback[y],q&&t1.call(q.styleAliases,d)&&(d=q.styleAliases[d]),u[y]=d;return u}function b6(r){var i,u,l;if(i=r.toString(16).toUpperCase(),r<=255)u="x",l=2;else if(r<=65535)u="u",l=4;else if(r<=4294967295)u="U",l=8;else throw new re("code point within a string may not be greater than 0xFFFFFFFF");return"\\"+u+Qn.repeat("0",l-i.length)+i}var A6=1,r0=2;function _6(r){this.schema=r.schema||bi,this.indent=Math.max(1,r.indent||2),this.noArrayIndent=r.noArrayIndent||!1,this.skipInvalid=r.skipInvalid||!1,this.flowLevel=Qn.isNothing(r.flowLevel)?-1:r.flowLevel,this.styleMap=S6(this.schema,r.styles||null),this.sortKeys=r.sortKeys||!1,this.lineWidth=r.lineWidth||80,this.noRefs=r.noRefs||!1,this.noCompatMode=r.noCompatMode||!1,this.condenseFlow=r.condenseFlow||!1,this.quotingType=r.quotingType==='"'?r0:A6,this.forceQuotes=r.forceQuotes||!1,this.replacer=typeof r.replacer=="function"?r.replacer:null,this.implicitTypes=this.schema.compiledImplicit,this.explicitTypes=this.schema.compiledExplicit,this.tag=null,this.result="",this.duplicates=[],this.usedDuplicates=null}function If(r,i){for(var u=Qn.repeat(" ",i),l=0,f=-1,h="",y,d=r.length;l<d;)f=r.indexOf(`
-`,l),f===-1?(y=r.slice(l),l=d):(y=r.slice(l,f+1),l=f+1),y.length&&y!==`
-`&&(h+=u),h+=y;return h}function mi(r,i){return`
-`+Qn.repeat(" ",r.indent*i)}function E6(r,i){var u,l,f;for(u=0,l=r.implicitTypes.length;u<l;u+=1)if(f=r.implicitTypes[u],f.resolve(i))return!0;return!1}function Ca(r){return r===i6||r===a6}function o0(r){return 32<=r&&r<=126||161<=r&&r<=55295&&r!==8232&&r!==8233||57344<=r&&r<=65533&&r!==Ei||65536<=r&&r<=1114111}function Pf(r){return o0(r)&&r!==Ei&&r!==c6&&r!==t0}function ns(r,i,u){var l=Pf(r),f=l&&!Ca(r);return(u?l:l&&r!==r1&&r!==o1&&r!==a1&&r!==c1&&r!==i1)&&r!==hi&&!(i===Na&&!f)||Pf(i)&&!Ca(i)&&r===hi||i===Na&&f}function T6(r){return o0(r)&&r!==Ei&&!Ca(r)&&r!==y6&&r!==q6&&r!==Na&&r!==r1&&r!==o1&&r!==a1&&r!==c1&&r!==i1&&r!==hi&&r!==f6&&r!==p6&&r!==l6&&r!==X6&&r!==h6&&r!==m6&&r!==s6&&r!==u6&&r!==x6&&r!==d6&&r!==O6}function j6(r){return!Ca(r)&&r!==Na}function Io(r,i){var u=r.charCodeAt(i),l;return u>=55296&&u<=56319&&i+1<r.length&&(l=r.charCodeAt(i+1),l>=56320&&l<=57343)?(u-55296)*1024+l-56320+65536:u}function l1(r){var i=/^\n* /;return i.test(r)}var u1=1,qi=2,x1=3,f1=4,Fr=5;function N6(r,i,u,l,f,h,y,d){var q,X=0,E=null,v=!1,T=!1,C=l!==-1,D=-1,B=T6(Io(r,0))&&j6(Io(r,r.length-1));if(i||y)for(q=0;q<r.length;X>=65536?q+=2:q++){if(X=Io(r,q),!o0(X))return Fr;B=B&&ns(X,E,d),E=X}else{for(q=0;q<r.length;X>=65536?q+=2:q++){if(X=Io(r,q),X===t0)v=!0,C&&(T=T||q-D-1>l&&r[D+1]!==" ",D=q);else if(!o0(X))return Fr;B=B&&ns(X,E,d),E=X}T=T||C&&q-D-1>l&&r[D+1]!==" "}return!v&&!T?B&&!y&&!f(r)?u1:h===r0?Fr:qi:u>9&&l1(r)?Fr:y?h===r0?Fr:qi:T?f1:x1}function C6(r,i,u,l,f){r.dump=(function(){if(i.length===0)return r.quotingType===r0?'""':"''";if(!r.noCompatMode&&(v6.indexOf(i)!==-1||g6.test(i)))return r.quotingType===r0?'"'+i+'"':"'"+i+"'";var h=r.indent*Math.max(1,u),y=r.lineWidth===-1?-1:Math.max(Math.min(r.lineWidth,40),r.lineWidth-h),d=l||r.flowLevel>-1&&u>=r.flowLevel;function q(X){return E6(r,X)}switch(N6(i,d,r.indent,y,q,r.quotingType,r.forceQuotes&&!l,f)){case u1:return i;case qi:return"'"+i.replace(/'/g,"''")+"'";case x1:return"|"+es(i,r.indent)+ts(If(i,h));case f1:return">"+es(i,r.indent)+ts(If(M6(i,y),h));case Fr:return'"'+z6(i)+'"';default:throw new re("impossible error: invalid scalar style")}})()}function es(r,i){var u=l1(r)?String(i):"",l=r[r.length-1]===`
-`,f=l&&(r[r.length-2]===`
+`+r.mark.snippet),l+" "+u):l}function e0(r,i){Error.call(this),this.name="YAMLException",this.reason=r,this.mark=i,this.message=Af(this,!1),Error.captureStackTrace?Error.captureStackTrace(this,this.constructor):this.stack=new Error().stack||""}e0.prototype=Object.create(Error.prototype);e0.prototype.constructor=e0;e0.prototype.toString=function(i){return this.name+": "+Af(this,i)};var re=e0;function oi(r,i,u,l,s){var m="",y="",d=Math.floor(s/2)-1;return l-i>d&&(m=" ... ",i=l-d+m.length),u-l>d&&(y=" ...",u=l+d-y.length),{str:m+r.slice(i,u).replace(/\t/g,"→")+y,pos:l-i+m.length}}function ai(r,i){return Gn.repeat(" ",i-r.length)+r}function J3(r,i){if(i=Object.create(i||null),!r.buffer)return null;i.maxLength||(i.maxLength=79),typeof i.indent!="number"&&(i.indent=1),typeof i.linesBefore!="number"&&(i.linesBefore=3),typeof i.linesAfter!="number"&&(i.linesAfter=2);for(var u=/\r?\n|\r|\0/g,l=[0],s=[],m,y=-1;m=u.exec(r.buffer);)s.push(m.index),l.push(m.index+m[0].length),r.position<=m.index&&y<0&&(y=l.length-2);y<0&&(y=l.length-1);var d="",q,X,E=Math.min(r.line+i.linesAfter,s.length).toString().length,g=i.maxLength-(i.indent+E+3);for(q=1;q<=i.linesBefore&&!(y-q<0);q++)X=oi(r.buffer,l[y-q],s[y-q],r.position-(l[y]-l[y-q]),g),d=Gn.repeat(" ",i.indent)+ai((r.line-q+1).toString(),E)+" | "+X.str+`
+`+d;for(X=oi(r.buffer,l[y],s[y],r.position,g),d+=Gn.repeat(" ",i.indent)+ai((r.line+1).toString(),E)+" | "+X.str+`
+`,d+=Gn.repeat("-",i.indent+E+3+X.pos)+`^
+`,q=1;q<=i.linesAfter&&!(y+q>=s.length);q++)X=oi(r.buffer,l[y+q],s[y+q],r.position-(l[y]-l[y+q]),g),d+=Gn.repeat(" ",i.indent)+ai((r.line+q+1).toString(),E)+" | "+X.str+`
+`;return d.replace(/\n$/,"")}var W3=J3,$3=["kind","multi","resolve","construct","instanceOf","predicate","represent","representName","defaultStyle","styleAliases"],I3=["scalar","sequence","mapping"];function P3(r){var i={};return r!==null&&Object.keys(r).forEach(function(u){r[u].forEach(function(l){i[String(l)]=u})}),i}function n5(r,i){if(i=i||{},Object.keys(i).forEach(function(u){if($3.indexOf(u)===-1)throw new re('Unknown option "'+u+'" is met in definition of "'+r+'" YAML type.')}),this.options=i,this.tag=r,this.kind=i.kind||null,this.resolve=i.resolve||function(){return!0},this.construct=i.construct||function(u){return u},this.instanceOf=i.instanceOf||null,this.predicate=i.predicate||null,this.represent=i.represent||null,this.representName=i.representName||null,this.defaultStyle=i.defaultStyle||null,this.multi=i.multi||!1,this.styleAliases=P3(i.styleAliases||null),I3.indexOf(this.kind)===-1)throw new re('Unknown kind "'+this.kind+'" is specified for "'+r+'" YAML type.')}var In=n5;function Gs(r,i){var u=[];return r[i].forEach(function(l){var s=u.length;u.forEach(function(m,y){m.tag===l.tag&&m.kind===l.kind&&m.multi===l.multi&&(s=y)}),u[s]=l}),u}function e5(){var r={scalar:{},sequence:{},mapping:{},fallback:{},multi:{scalar:[],sequence:[],mapping:[],fallback:[]}},i,u;function l(s){s.multi?(r.multi[s.kind].push(s),r.multi.fallback.push(s)):r[s.kind][s.tag]=r.fallback[s.tag]=s}for(i=0,u=arguments.length;i<u;i+=1)arguments[i].forEach(l);return r}function yi(r){return this.extend(r)}yi.prototype.extend=function(i){var u=[],l=[];if(i instanceof In)l.push(i);else if(Array.isArray(i))l=l.concat(i);else if(i&&(Array.isArray(i.implicit)||Array.isArray(i.explicit)))i.implicit&&(u=u.concat(i.implicit)),i.explicit&&(l=l.concat(i.explicit));else throw new re("Schema.extend argument should be a Type, [ Type ], or a schema definition ({ implicit: [...], explicit: [...] })");u.forEach(function(m){if(!(m instanceof In))throw new re("Specified list of YAML types (or a single Type object) contains a non-Type object.");if(m.loadKind&&m.loadKind!=="scalar")throw new re("There is a non-scalar type in the implicit list of a schema. Implicit resolving of such types is not supported.");if(m.multi)throw new re("There is a multi type in the implicit list of a schema. Multi tags can only be listed as explicit.")}),l.forEach(function(m){if(!(m instanceof In))throw new re("Specified list of YAML types (or a single Type object) contains a non-Type object.")});var s=Object.create(yi.prototype);return s.implicit=(this.implicit||[]).concat(u),s.explicit=(this.explicit||[]).concat(l),s.compiledImplicit=Gs(s,"implicit"),s.compiledExplicit=Gs(s,"explicit"),s.compiledTypeMap=e5(s.compiledImplicit,s.compiledExplicit),s};var _f=yi,Ef=new In("tag:yaml.org,2002:str",{kind:"scalar",construct:function(r){return r!==null?r:""}}),Tf=new In("tag:yaml.org,2002:seq",{kind:"sequence",construct:function(r){return r!==null?r:[]}}),Nf=new In("tag:yaml.org,2002:map",{kind:"mapping",construct:function(r){return r!==null?r:{}}}),jf=new _f({explicit:[Ef,Tf,Nf]});function t5(r){if(r===null)return!0;var i=r.length;return i===1&&r==="~"||i===4&&(r==="null"||r==="Null"||r==="NULL")}function r5(){return null}function o5(r){return r===null}var Mf=new In("tag:yaml.org,2002:null",{kind:"scalar",resolve:t5,construct:r5,predicate:o5,represent:{canonical:function(){return"~"},lowercase:function(){return"null"},uppercase:function(){return"NULL"},camelcase:function(){return"Null"},empty:function(){return""}},defaultStyle:"lowercase"});function a5(r){if(r===null)return!1;var i=r.length;return i===4&&(r==="true"||r==="True"||r==="TRUE")||i===5&&(r==="false"||r==="False"||r==="FALSE")}function c5(r){return r==="true"||r==="True"||r==="TRUE"}function i5(r){return Object.prototype.toString.call(r)==="[object Boolean]"}var Cf=new In("tag:yaml.org,2002:bool",{kind:"scalar",resolve:a5,construct:c5,predicate:i5,represent:{lowercase:function(r){return r?"true":"false"},uppercase:function(r){return r?"TRUE":"FALSE"},camelcase:function(r){return r?"True":"False"}},defaultStyle:"lowercase"});function l5(r){return 48<=r&&r<=57||65<=r&&r<=70||97<=r&&r<=102}function u5(r){return 48<=r&&r<=55}function x5(r){return 48<=r&&r<=57}function s5(r){if(r===null)return!1;var i=r.length,u=0,l=!1,s;if(!i)return!1;if(s=r[u],(s==="-"||s==="+")&&(s=r[++u]),s==="0"){if(u+1===i)return!0;if(s=r[++u],s==="b"){for(u++;u<i;u++)if(s=r[u],s!=="_"){if(s!=="0"&&s!=="1")return!1;l=!0}return l&&s!=="_"}if(s==="x"){for(u++;u<i;u++)if(s=r[u],s!=="_"){if(!l5(r.charCodeAt(u)))return!1;l=!0}return l&&s!=="_"}if(s==="o"){for(u++;u<i;u++)if(s=r[u],s!=="_"){if(!u5(r.charCodeAt(u)))return!1;l=!0}return l&&s!=="_"}}if(s==="_")return!1;for(;u<i;u++)if(s=r[u],s!=="_"){if(!x5(r.charCodeAt(u)))return!1;l=!0}return!(!l||s==="_")}function f5(r){var i=r,u=1,l;if(i.indexOf("_")!==-1&&(i=i.replace(/_/g,"")),l=i[0],(l==="-"||l==="+")&&(l==="-"&&(u=-1),i=i.slice(1),l=i[0]),i==="0")return 0;if(l==="0"){if(i[1]==="b")return u*parseInt(i.slice(2),2);if(i[1]==="x")return u*parseInt(i.slice(2),16);if(i[1]==="o")return u*parseInt(i.slice(2),8)}return u*parseInt(i,10)}function p5(r){return Object.prototype.toString.call(r)==="[object Number]"&&r%1===0&&!Gn.isNegativeZero(r)}var zf=new In("tag:yaml.org,2002:int",{kind:"scalar",resolve:s5,construct:f5,predicate:p5,represent:{binary:function(r){return r>=0?"0b"+r.toString(2):"-0b"+r.toString(2).slice(1)},octal:function(r){return r>=0?"0o"+r.toString(8):"-0o"+r.toString(8).slice(1)},decimal:function(r){return r.toString(10)},hexadecimal:function(r){return r>=0?"0x"+r.toString(16).toUpperCase():"-0x"+r.toString(16).toUpperCase().slice(1)}},defaultStyle:"decimal",styleAliases:{binary:[2,"bin"],octal:[8,"oct"],decimal:[10,"dec"],hexadecimal:[16,"hex"]}}),y5=new RegExp("^(?:[-+]?(?:[0-9][0-9_]*)(?:\\.[0-9_]*)?(?:[eE][-+]?[0-9]+)?|\\.[0-9_]+(?:[eE][-+]?[0-9]+)?|[-+]?\\.(?:inf|Inf|INF)|\\.(?:nan|NaN|NAN))$");function m5(r){return!(r===null||!y5.test(r)||r[r.length-1]==="_")}function h5(r){var i,u;return i=r.replace(/_/g,"").toLowerCase(),u=i[0]==="-"?-1:1,"+-".indexOf(i[0])>=0&&(i=i.slice(1)),i===".inf"?u===1?Number.POSITIVE_INFINITY:Number.NEGATIVE_INFINITY:i===".nan"?NaN:u*parseFloat(i,10)}var q5=/^[-+]?[0-9]+e/;function d5(r,i){var u;if(isNaN(r))switch(i){case"lowercase":return".nan";case"uppercase":return".NAN";case"camelcase":return".NaN"}else if(Number.POSITIVE_INFINITY===r)switch(i){case"lowercase":return".inf";case"uppercase":return".INF";case"camelcase":return".Inf"}else if(Number.NEGATIVE_INFINITY===r)switch(i){case"lowercase":return"-.inf";case"uppercase":return"-.INF";case"camelcase":return"-.Inf"}else if(Gn.isNegativeZero(r))return"-0.0";return u=r.toString(10),q5.test(u)?u.replace("e",".e"):u}function O5(r){return Object.prototype.toString.call(r)==="[object Number]"&&(r%1!==0||Gn.isNegativeZero(r))}var wf=new In("tag:yaml.org,2002:float",{kind:"scalar",resolve:m5,construct:h5,predicate:O5,represent:d5,defaultStyle:"lowercase"}),Df=jf.extend({implicit:[Mf,Cf,zf,wf]}),Rf=Df,Bf=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9])-([0-9][0-9])$"),Uf=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9]?)-([0-9][0-9]?)(?:[Tt]|[ \\t]+)([0-9][0-9]?):([0-9][0-9]):([0-9][0-9])(?:\\.([0-9]*))?(?:[ \\t]*(Z|([-+])([0-9][0-9]?)(?::([0-9][0-9]))?))?$");function X5(r){return r===null?!1:Bf.exec(r)!==null||Uf.exec(r)!==null}function g5(r){var i,u,l,s,m,y,d,q=0,X=null,E,g,T;if(i=Bf.exec(r),i===null&&(i=Uf.exec(r)),i===null)throw new Error("Date resolve error");if(u=+i[1],l=+i[2]-1,s=+i[3],!i[4])return new Date(Date.UTC(u,l,s));if(m=+i[4],y=+i[5],d=+i[6],i[7]){for(q=i[7].slice(0,3);q.length<3;)q+="0";q=+q}return i[9]&&(E=+i[10],g=+(i[11]||0),X=(E*60+g)*6e4,i[9]==="-"&&(X=-X)),T=new Date(Date.UTC(u,l,s,m,y,d,q)),X&&T.setTime(T.getTime()-X),T}function v5(r){return r.toISOString()}var Hf=new In("tag:yaml.org,2002:timestamp",{kind:"scalar",resolve:X5,construct:g5,instanceOf:Date,represent:v5});function S5(r){return r==="<<"||r===null}var Lf=new In("tag:yaml.org,2002:merge",{kind:"scalar",resolve:S5}),Si=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
+\r`;function b5(r){if(r===null)return!1;var i,u,l=0,s=r.length,m=Si;for(u=0;u<s;u++)if(i=m.indexOf(r.charAt(u)),!(i>64)){if(i<0)return!1;l+=6}return l%8===0}function A5(r){var i,u,l=r.replace(/[\r\n=]/g,""),s=l.length,m=Si,y=0,d=[];for(i=0;i<s;i++)i%4===0&&i&&(d.push(y>>16&255),d.push(y>>8&255),d.push(y&255)),y=y<<6|m.indexOf(l.charAt(i));return u=s%4*6,u===0?(d.push(y>>16&255),d.push(y>>8&255),d.push(y&255)):u===18?(d.push(y>>10&255),d.push(y>>2&255)):u===12&&d.push(y>>4&255),new Uint8Array(d)}function _5(r){var i="",u=0,l,s,m=r.length,y=Si;for(l=0;l<m;l++)l%3===0&&l&&(i+=y[u>>18&63],i+=y[u>>12&63],i+=y[u>>6&63],i+=y[u&63]),u=(u<<8)+r[l];return s=m%3,s===0?(i+=y[u>>18&63],i+=y[u>>12&63],i+=y[u>>6&63],i+=y[u&63]):s===2?(i+=y[u>>10&63],i+=y[u>>4&63],i+=y[u<<2&63],i+=y[64]):s===1&&(i+=y[u>>2&63],i+=y[u<<4&63],i+=y[64],i+=y[64]),i}function E5(r){return Object.prototype.toString.call(r)==="[object Uint8Array]"}var Kf=new In("tag:yaml.org,2002:binary",{kind:"scalar",resolve:b5,construct:A5,predicate:E5,represent:_5}),T5=Object.prototype.hasOwnProperty,N5=Object.prototype.toString;function j5(r){if(r===null)return!0;var i=[],u,l,s,m,y,d=r;for(u=0,l=d.length;u<l;u+=1){if(s=d[u],y=!1,N5.call(s)!=="[object Object]")return!1;for(m in s)if(T5.call(s,m))if(!y)y=!0;else return!1;if(!y)return!1;if(i.indexOf(m)===-1)i.push(m);else return!1}return!0}function M5(r){return r!==null?r:[]}var Yf=new In("tag:yaml.org,2002:omap",{kind:"sequence",resolve:j5,construct:M5}),C5=Object.prototype.toString;function z5(r){if(r===null)return!0;var i,u,l,s,m,y=r;for(m=new Array(y.length),i=0,u=y.length;i<u;i+=1){if(l=y[i],C5.call(l)!=="[object Object]"||(s=Object.keys(l),s.length!==1))return!1;m[i]=[s[0],l[s[0]]]}return!0}function w5(r){if(r===null)return[];var i,u,l,s,m,y=r;for(m=new Array(y.length),i=0,u=y.length;i<u;i+=1)l=y[i],s=Object.keys(l),m[i]=[s[0],l[s[0]]];return m}var kf=new In("tag:yaml.org,2002:pairs",{kind:"sequence",resolve:z5,construct:w5}),D5=Object.prototype.hasOwnProperty;function R5(r){if(r===null)return!0;var i,u=r;for(i in u)if(D5.call(u,i)&&u[i]!==null)return!1;return!0}function B5(r){return r!==null?r:{}}var Gf=new In("tag:yaml.org,2002:set",{kind:"mapping",resolve:R5,construct:B5}),bi=Rf.extend({implicit:[Hf,Lf],explicit:[Kf,Yf,kf,Gf]}),Bt=Object.prototype.hasOwnProperty,Ea=1,Qf=2,Vf=3,Ta=4,ci=1,U5=2,Qs=3,H5=/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F-\x84\x86-\x9F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?:[^\uD800-\uDBFF]|^)[\uDC00-\uDFFF]/,L5=/[\x85\u2028\u2029]/,K5=/[,\[\]\{\}]/,Zf=/^(?:!|!!|![a-z\-]+!)$/i,Ff=/^(?:!|[^,\[\]\{\}])(?:%[0-9a-f]{2}|[0-9a-z\-#;\/\?:@&=\+\$,_\.!~\*'\(\)\[\]])*$/i;function Vs(r){return Object.prototype.toString.call(r)}function Ge(r){return r===10||r===13}function cr(r){return r===9||r===32}function pe(r){return r===9||r===32||r===10||r===13}function Fr(r){return r===44||r===91||r===93||r===123||r===125}function Y5(r){var i;return 48<=r&&r<=57?r-48:(i=r|32,97<=i&&i<=102?i-97+10:-1)}function k5(r){return r===120?2:r===117?4:r===85?8:0}function G5(r){return 48<=r&&r<=57?r-48:-1}function Zs(r){return r===48?"\0":r===97?"\x07":r===98?"\b":r===116||r===9?"	":r===110?`
+`:r===118?"\v":r===102?"\f":r===114?"\r":r===101?"\x1B":r===32?" ":r===34?'"':r===47?"/":r===92?"\\":r===78?"":r===95?" ":r===76?"\u2028":r===80?"\u2029":""}function Q5(r){return r<=65535?String.fromCharCode(r):String.fromCharCode((r-65536>>10)+55296,(r-65536&1023)+56320)}function Jf(r,i,u){i==="__proto__"?Object.defineProperty(r,i,{configurable:!0,enumerable:!0,writable:!0,value:u}):r[i]=u}var Wf=new Array(256),$f=new Array(256);for(var Vr=0;Vr<256;Vr++)Wf[Vr]=Zs(Vr)?1:0,$f[Vr]=Zs(Vr);function V5(r,i){this.input=r,this.filename=i.filename||null,this.schema=i.schema||bi,this.onWarning=i.onWarning||null,this.legacy=i.legacy||!1,this.json=i.json||!1,this.listener=i.listener||null,this.implicitTypes=this.schema.compiledImplicit,this.typeMap=this.schema.compiledTypeMap,this.length=r.length,this.position=0,this.line=0,this.lineStart=0,this.lineIndent=0,this.firstTabInLine=-1,this.documents=[]}function If(r,i){var u={name:r.filename,buffer:r.input.slice(0,-1),position:r.position,line:r.line,column:r.position-r.lineStart};return u.snippet=W3(u),new re(i,u)}function I(r,i){throw If(r,i)}function Na(r,i){r.onWarning&&r.onWarning.call(null,If(r,i))}var Fs={YAML:function(i,u,l){var s,m,y;i.version!==null&&I(i,"duplication of %YAML directive"),l.length!==1&&I(i,"YAML directive accepts exactly one argument"),s=/^([0-9]+)\.([0-9]+)$/.exec(l[0]),s===null&&I(i,"ill-formed argument of the YAML directive"),m=parseInt(s[1],10),y=parseInt(s[2],10),m!==1&&I(i,"unacceptable YAML version of the document"),i.version=l[0],i.checkLineBreaks=y<2,y!==1&&y!==2&&Na(i,"unsupported YAML version of the document")},TAG:function(i,u,l){var s,m;l.length!==2&&I(i,"TAG directive accepts exactly two arguments"),s=l[0],m=l[1],Zf.test(s)||I(i,"ill-formed tag handle (first argument) of the TAG directive"),Bt.call(i.tagMap,s)&&I(i,'there is a previously declared suffix for "'+s+'" tag handle'),Ff.test(m)||I(i,"ill-formed tag prefix (second argument) of the TAG directive");try{m=decodeURIComponent(m)}catch{I(i,"tag prefix is malformed: "+m)}i.tagMap[s]=m}};function Rt(r,i,u,l){var s,m,y,d;if(i<u){if(d=r.input.slice(i,u),l)for(s=0,m=d.length;s<m;s+=1)y=d.charCodeAt(s),y===9||32<=y&&y<=1114111||I(r,"expected valid JSON character");else H5.test(d)&&I(r,"the stream contains non-printable characters");r.result+=d}}function Js(r,i,u,l){var s,m,y,d;for(Gn.isObject(u)||I(r,"cannot merge mappings; the provided source object is unacceptable"),s=Object.keys(u),y=0,d=s.length;y<d;y+=1)m=s[y],Bt.call(i,m)||(Jf(i,m,u[m]),l[m]=!0)}function Jr(r,i,u,l,s,m,y,d,q){var X,E;if(Array.isArray(s))for(s=Array.prototype.slice.call(s),X=0,E=s.length;X<E;X+=1)Array.isArray(s[X])&&I(r,"nested arrays are not supported inside keys"),typeof s=="object"&&Vs(s[X])==="[object Object]"&&(s[X]="[object Object]");if(typeof s=="object"&&Vs(s)==="[object Object]"&&(s="[object Object]"),s=String(s),i===null&&(i={}),l==="tag:yaml.org,2002:merge")if(Array.isArray(m))for(X=0,E=m.length;X<E;X+=1)Js(r,i,m[X],u);else Js(r,i,m,u);else!r.json&&!Bt.call(u,s)&&Bt.call(i,s)&&(r.line=y||r.line,r.lineStart=d||r.lineStart,r.position=q||r.position,I(r,"duplicated mapping key")),Jf(i,s,m),delete u[s];return i}function Ai(r){var i;i=r.input.charCodeAt(r.position),i===10?r.position++:i===13?(r.position++,r.input.charCodeAt(r.position)===10&&r.position++):I(r,"a line break is expected"),r.line+=1,r.lineStart=r.position,r.firstTabInLine=-1}function Yn(r,i,u){for(var l=0,s=r.input.charCodeAt(r.position);s!==0;){for(;cr(s);)s===9&&r.firstTabInLine===-1&&(r.firstTabInLine=r.position),s=r.input.charCodeAt(++r.position);if(i&&s===35)do s=r.input.charCodeAt(++r.position);while(s!==10&&s!==13&&s!==0);if(Ge(s))for(Ai(r),s=r.input.charCodeAt(r.position),l++,r.lineIndent=0;s===32;)r.lineIndent++,s=r.input.charCodeAt(++r.position);else break}return u!==-1&&l!==0&&r.lineIndent<u&&Na(r,"deficient indentation"),l}function Ca(r){var i=r.position,u;return u=r.input.charCodeAt(i),!!((u===45||u===46)&&u===r.input.charCodeAt(i+1)&&u===r.input.charCodeAt(i+2)&&(i+=3,u=r.input.charCodeAt(i),u===0||pe(u)))}function _i(r,i){i===1?r.result+=" ":i>1&&(r.result+=Gn.repeat(`
+`,i-1))}function Z5(r,i,u){var l,s,m,y,d,q,X,E,g=r.kind,T=r.result,M;if(M=r.input.charCodeAt(r.position),pe(M)||Fr(M)||M===35||M===38||M===42||M===33||M===124||M===62||M===39||M===34||M===37||M===64||M===96||(M===63||M===45)&&(s=r.input.charCodeAt(r.position+1),pe(s)||u&&Fr(s)))return!1;for(r.kind="scalar",r.result="",m=y=r.position,d=!1;M!==0;){if(M===58){if(s=r.input.charCodeAt(r.position+1),pe(s)||u&&Fr(s))break}else if(M===35){if(l=r.input.charCodeAt(r.position-1),pe(l))break}else{if(r.position===r.lineStart&&Ca(r)||u&&Fr(M))break;if(Ge(M))if(q=r.line,X=r.lineStart,E=r.lineIndent,Yn(r,!1,-1),r.lineIndent>=i){d=!0,M=r.input.charCodeAt(r.position);continue}else{r.position=y,r.line=q,r.lineStart=X,r.lineIndent=E;break}}d&&(Rt(r,m,y,!1),_i(r,r.line-q),m=y=r.position,d=!1),cr(M)||(y=r.position+1),M=r.input.charCodeAt(++r.position)}return Rt(r,m,y,!1),r.result?!0:(r.kind=g,r.result=T,!1)}function F5(r,i){var u,l,s;if(u=r.input.charCodeAt(r.position),u!==39)return!1;for(r.kind="scalar",r.result="",r.position++,l=s=r.position;(u=r.input.charCodeAt(r.position))!==0;)if(u===39)if(Rt(r,l,r.position,!0),u=r.input.charCodeAt(++r.position),u===39)l=r.position,r.position++,s=r.position;else return!0;else Ge(u)?(Rt(r,l,s,!0),_i(r,Yn(r,!1,i)),l=s=r.position):r.position===r.lineStart&&Ca(r)?I(r,"unexpected end of the document within a single quoted scalar"):(r.position++,s=r.position);I(r,"unexpected end of the stream within a single quoted scalar")}function J5(r,i){var u,l,s,m,y,d;if(d=r.input.charCodeAt(r.position),d!==34)return!1;for(r.kind="scalar",r.result="",r.position++,u=l=r.position;(d=r.input.charCodeAt(r.position))!==0;){if(d===34)return Rt(r,u,r.position,!0),r.position++,!0;if(d===92){if(Rt(r,u,r.position,!0),d=r.input.charCodeAt(++r.position),Ge(d))Yn(r,!1,i);else if(d<256&&Wf[d])r.result+=$f[d],r.position++;else if((y=k5(d))>0){for(s=y,m=0;s>0;s--)d=r.input.charCodeAt(++r.position),(y=Y5(d))>=0?m=(m<<4)+y:I(r,"expected hexadecimal character");r.result+=Q5(m),r.position++}else I(r,"unknown escape sequence");u=l=r.position}else Ge(d)?(Rt(r,u,l,!0),_i(r,Yn(r,!1,i)),u=l=r.position):r.position===r.lineStart&&Ca(r)?I(r,"unexpected end of the document within a double quoted scalar"):(r.position++,l=r.position)}I(r,"unexpected end of the stream within a double quoted scalar")}function W5(r,i){var u=!0,l,s,m,y=r.tag,d,q=r.anchor,X,E,g,T,M,R=Object.create(null),U,W,en,G;if(G=r.input.charCodeAt(r.position),G===91)E=93,M=!1,d=[];else if(G===123)E=125,M=!0,d={};else return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=d),G=r.input.charCodeAt(++r.position);G!==0;){if(Yn(r,!0,i),G=r.input.charCodeAt(r.position),G===E)return r.position++,r.tag=y,r.anchor=q,r.kind=M?"mapping":"sequence",r.result=d,!0;u?G===44&&I(r,"expected the node content, but found ','"):I(r,"missed comma between flow collection entries"),W=U=en=null,g=T=!1,G===63&&(X=r.input.charCodeAt(r.position+1),pe(X)&&(g=T=!0,r.position++,Yn(r,!0,i))),l=r.line,s=r.lineStart,m=r.position,eo(r,i,Ea,!1,!0),W=r.tag,U=r.result,Yn(r,!0,i),G=r.input.charCodeAt(r.position),(T||r.line===l)&&G===58&&(g=!0,G=r.input.charCodeAt(++r.position),Yn(r,!0,i),eo(r,i,Ea,!1,!0),en=r.result),M?Jr(r,d,R,W,U,en,l,s,m):g?d.push(Jr(r,null,R,W,U,en,l,s,m)):d.push(U),Yn(r,!0,i),G=r.input.charCodeAt(r.position),G===44?(u=!0,G=r.input.charCodeAt(++r.position)):u=!1}I(r,"unexpected end of the stream within a flow collection")}function $5(r,i){var u,l,s=ci,m=!1,y=!1,d=i,q=0,X=!1,E,g;if(g=r.input.charCodeAt(r.position),g===124)l=!1;else if(g===62)l=!0;else return!1;for(r.kind="scalar",r.result="";g!==0;)if(g=r.input.charCodeAt(++r.position),g===43||g===45)ci===s?s=g===43?Qs:U5:I(r,"repeat of a chomping mode identifier");else if((E=G5(g))>=0)E===0?I(r,"bad explicit indentation width of a block scalar; it cannot be less than one"):y?I(r,"repeat of an indentation width identifier"):(d=i+E-1,y=!0);else break;if(cr(g)){do g=r.input.charCodeAt(++r.position);while(cr(g));if(g===35)do g=r.input.charCodeAt(++r.position);while(!Ge(g)&&g!==0)}for(;g!==0;){for(Ai(r),r.lineIndent=0,g=r.input.charCodeAt(r.position);(!y||r.lineIndent<d)&&g===32;)r.lineIndent++,g=r.input.charCodeAt(++r.position);if(!y&&r.lineIndent>d&&(d=r.lineIndent),Ge(g)){q++;continue}if(r.lineIndent<d){s===Qs?r.result+=Gn.repeat(`
+`,m?1+q:q):s===ci&&m&&(r.result+=`
+`);break}for(l?cr(g)?(X=!0,r.result+=Gn.repeat(`
+`,m?1+q:q)):X?(X=!1,r.result+=Gn.repeat(`
+`,q+1)):q===0?m&&(r.result+=" "):r.result+=Gn.repeat(`
+`,q):r.result+=Gn.repeat(`
+`,m?1+q:q),m=!0,y=!0,q=0,u=r.position;!Ge(g)&&g!==0;)g=r.input.charCodeAt(++r.position);Rt(r,u,r.position,!1)}return!0}function Ws(r,i){var u,l=r.tag,s=r.anchor,m=[],y,d=!1,q;if(r.firstTabInLine!==-1)return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=m),q=r.input.charCodeAt(r.position);q!==0&&(r.firstTabInLine!==-1&&(r.position=r.firstTabInLine,I(r,"tab characters must not be used in indentation")),!(q!==45||(y=r.input.charCodeAt(r.position+1),!pe(y))));){if(d=!0,r.position++,Yn(r,!0,-1)&&r.lineIndent<=i){m.push(null),q=r.input.charCodeAt(r.position);continue}if(u=r.line,eo(r,i,Vf,!1,!0),m.push(r.result),Yn(r,!0,-1),q=r.input.charCodeAt(r.position),(r.line===u||r.lineIndent>i)&&q!==0)I(r,"bad indentation of a sequence entry");else if(r.lineIndent<i)break}return d?(r.tag=l,r.anchor=s,r.kind="sequence",r.result=m,!0):!1}function I5(r,i,u){var l,s,m,y,d,q,X=r.tag,E=r.anchor,g={},T=Object.create(null),M=null,R=null,U=null,W=!1,en=!1,G;if(r.firstTabInLine!==-1)return!1;for(r.anchor!==null&&(r.anchorMap[r.anchor]=g),G=r.input.charCodeAt(r.position);G!==0;){if(!W&&r.firstTabInLine!==-1&&(r.position=r.firstTabInLine,I(r,"tab characters must not be used in indentation")),l=r.input.charCodeAt(r.position+1),m=r.line,(G===63||G===58)&&pe(l))G===63?(W&&(Jr(r,g,T,M,R,null,y,d,q),M=R=U=null),en=!0,W=!0,s=!0):W?(W=!1,s=!0):I(r,"incomplete explicit mapping pair; a key node is missed; or followed by a non-tabulated empty line"),r.position+=1,G=l;else{if(y=r.line,d=r.lineStart,q=r.position,!eo(r,u,Qf,!1,!0))break;if(r.line===m){for(G=r.input.charCodeAt(r.position);cr(G);)G=r.input.charCodeAt(++r.position);if(G===58)G=r.input.charCodeAt(++r.position),pe(G)||I(r,"a whitespace character is expected after the key-value separator within a block mapping"),W&&(Jr(r,g,T,M,R,null,y,d,q),M=R=U=null),en=!0,W=!1,s=!1,M=r.tag,R=r.result;else if(en)I(r,"can not read an implicit mapping pair; a colon is missed");else return r.tag=X,r.anchor=E,!0}else if(en)I(r,"can not read a block mapping entry; a multiline key may not be an implicit key");else return r.tag=X,r.anchor=E,!0}if((r.line===m||r.lineIndent>i)&&(W&&(y=r.line,d=r.lineStart,q=r.position),eo(r,i,Ta,!0,s)&&(W?R=r.result:U=r.result),W||(Jr(r,g,T,M,R,U,y,d,q),M=R=U=null),Yn(r,!0,-1),G=r.input.charCodeAt(r.position)),(r.line===m||r.lineIndent>i)&&G!==0)I(r,"bad indentation of a mapping entry");else if(r.lineIndent<i)break}return W&&Jr(r,g,T,M,R,null,y,d,q),en&&(r.tag=X,r.anchor=E,r.kind="mapping",r.result=g),en}function P5(r){var i,u=!1,l=!1,s,m,y;if(y=r.input.charCodeAt(r.position),y!==33)return!1;if(r.tag!==null&&I(r,"duplication of a tag property"),y=r.input.charCodeAt(++r.position),y===60?(u=!0,y=r.input.charCodeAt(++r.position)):y===33?(l=!0,s="!!",y=r.input.charCodeAt(++r.position)):s="!",i=r.position,u){do y=r.input.charCodeAt(++r.position);while(y!==0&&y!==62);r.position<r.length?(m=r.input.slice(i,r.position),y=r.input.charCodeAt(++r.position)):I(r,"unexpected end of the stream within a verbatim tag")}else{for(;y!==0&&!pe(y);)y===33&&(l?I(r,"tag suffix cannot contain exclamation marks"):(s=r.input.slice(i-1,r.position+1),Zf.test(s)||I(r,"named tag handle cannot contain such characters"),l=!0,i=r.position+1)),y=r.input.charCodeAt(++r.position);m=r.input.slice(i,r.position),K5.test(m)&&I(r,"tag suffix cannot contain flow indicator characters")}m&&!Ff.test(m)&&I(r,"tag name cannot contain such characters: "+m);try{m=decodeURIComponent(m)}catch{I(r,"tag name is malformed: "+m)}return u?r.tag=m:Bt.call(r.tagMap,s)?r.tag=r.tagMap[s]+m:s==="!"?r.tag="!"+m:s==="!!"?r.tag="tag:yaml.org,2002:"+m:I(r,'undeclared tag handle "'+s+'"'),!0}function n4(r){var i,u;if(u=r.input.charCodeAt(r.position),u!==38)return!1;for(r.anchor!==null&&I(r,"duplication of an anchor property"),u=r.input.charCodeAt(++r.position),i=r.position;u!==0&&!pe(u)&&!Fr(u);)u=r.input.charCodeAt(++r.position);return r.position===i&&I(r,"name of an anchor node must contain at least one character"),r.anchor=r.input.slice(i,r.position),!0}function e4(r){var i,u,l;if(l=r.input.charCodeAt(r.position),l!==42)return!1;for(l=r.input.charCodeAt(++r.position),i=r.position;l!==0&&!pe(l)&&!Fr(l);)l=r.input.charCodeAt(++r.position);return r.position===i&&I(r,"name of an alias node must contain at least one character"),u=r.input.slice(i,r.position),Bt.call(r.anchorMap,u)||I(r,'unidentified alias "'+u+'"'),r.result=r.anchorMap[u],Yn(r,!0,-1),!0}function eo(r,i,u,l,s){var m,y,d,q=1,X=!1,E=!1,g,T,M,R,U,W;if(r.listener!==null&&r.listener("open",r),r.tag=null,r.anchor=null,r.kind=null,r.result=null,m=y=d=Ta===u||Vf===u,l&&Yn(r,!0,-1)&&(X=!0,r.lineIndent>i?q=1:r.lineIndent===i?q=0:r.lineIndent<i&&(q=-1)),q===1)for(;P5(r)||n4(r);)Yn(r,!0,-1)?(X=!0,d=m,r.lineIndent>i?q=1:r.lineIndent===i?q=0:r.lineIndent<i&&(q=-1)):d=!1;if(d&&(d=X||s),(q===1||Ta===u)&&(Ea===u||Qf===u?U=i:U=i+1,W=r.position-r.lineStart,q===1?d&&(Ws(r,W)||I5(r,W,U))||W5(r,U)?E=!0:(y&&$5(r,U)||F5(r,U)||J5(r,U)?E=!0:e4(r)?(E=!0,(r.tag!==null||r.anchor!==null)&&I(r,"alias node should not have any properties")):Z5(r,U,Ea===u)&&(E=!0,r.tag===null&&(r.tag="?")),r.anchor!==null&&(r.anchorMap[r.anchor]=r.result)):q===0&&(E=d&&Ws(r,W))),r.tag===null)r.anchor!==null&&(r.anchorMap[r.anchor]=r.result);else if(r.tag==="?"){for(r.result!==null&&r.kind!=="scalar"&&I(r,'unacceptable node kind for !<?> tag; it should be "scalar", not "'+r.kind+'"'),g=0,T=r.implicitTypes.length;g<T;g+=1)if(R=r.implicitTypes[g],R.resolve(r.result)){r.result=R.construct(r.result),r.tag=R.tag,r.anchor!==null&&(r.anchorMap[r.anchor]=r.result);break}}else if(r.tag!=="!"){if(Bt.call(r.typeMap[r.kind||"fallback"],r.tag))R=r.typeMap[r.kind||"fallback"][r.tag];else for(R=null,M=r.typeMap.multi[r.kind||"fallback"],g=0,T=M.length;g<T;g+=1)if(r.tag.slice(0,M[g].tag.length)===M[g].tag){R=M[g];break}R||I(r,"unknown tag !<"+r.tag+">"),r.result!==null&&R.kind!==r.kind&&I(r,"unacceptable node kind for !<"+r.tag+'> tag; it should be "'+R.kind+'", not "'+r.kind+'"'),R.resolve(r.result,r.tag)?(r.result=R.construct(r.result,r.tag),r.anchor!==null&&(r.anchorMap[r.anchor]=r.result)):I(r,"cannot resolve a node with !<"+r.tag+"> explicit tag")}return r.listener!==null&&r.listener("close",r),r.tag!==null||r.anchor!==null||E}function t4(r){var i=r.position,u,l,s,m=!1,y;for(r.version=null,r.checkLineBreaks=r.legacy,r.tagMap=Object.create(null),r.anchorMap=Object.create(null);(y=r.input.charCodeAt(r.position))!==0&&(Yn(r,!0,-1),y=r.input.charCodeAt(r.position),!(r.lineIndent>0||y!==37));){for(m=!0,y=r.input.charCodeAt(++r.position),u=r.position;y!==0&&!pe(y);)y=r.input.charCodeAt(++r.position);for(l=r.input.slice(u,r.position),s=[],l.length<1&&I(r,"directive name must not be less than one character in length");y!==0;){for(;cr(y);)y=r.input.charCodeAt(++r.position);if(y===35){do y=r.input.charCodeAt(++r.position);while(y!==0&&!Ge(y));break}if(Ge(y))break;for(u=r.position;y!==0&&!pe(y);)y=r.input.charCodeAt(++r.position);s.push(r.input.slice(u,r.position))}y!==0&&Ai(r),Bt.call(Fs,l)?Fs[l](r,l,s):Na(r,'unknown document directive "'+l+'"')}if(Yn(r,!0,-1),r.lineIndent===0&&r.input.charCodeAt(r.position)===45&&r.input.charCodeAt(r.position+1)===45&&r.input.charCodeAt(r.position+2)===45?(r.position+=3,Yn(r,!0,-1)):m&&I(r,"directives end mark is expected"),eo(r,r.lineIndent-1,Ta,!1,!0),Yn(r,!0,-1),r.checkLineBreaks&&L5.test(r.input.slice(i,r.position))&&Na(r,"non-ASCII line breaks are interpreted as content"),r.documents.push(r.result),r.position===r.lineStart&&Ca(r)){r.input.charCodeAt(r.position)===46&&(r.position+=3,Yn(r,!0,-1));return}if(r.position<r.length-1)I(r,"end of the stream or a document separator is expected");else return}function Pf(r,i){r=String(r),i=i||{},r.length!==0&&(r.charCodeAt(r.length-1)!==10&&r.charCodeAt(r.length-1)!==13&&(r+=`
+`),r.charCodeAt(0)===65279&&(r=r.slice(1)));var u=new V5(r,i),l=r.indexOf("\0");for(l!==-1&&(u.position=l,I(u,"null byte is not allowed in input")),u.input+="\0";u.input.charCodeAt(u.position)===32;)u.lineIndent+=1,u.position+=1;for(;u.position<u.length-1;)t4(u);return u.documents}function r4(r,i,u){i!==null&&typeof i=="object"&&typeof u>"u"&&(u=i,i=null);var l=Pf(r,u);if(typeof i!="function")return l;for(var s=0,m=l.length;s<m;s+=1)i(l[s])}function o4(r,i){var u=Pf(r,i);if(u.length!==0){if(u.length===1)return u[0];throw new re("expected a single document in the stream, but found more")}}var a4=r4,c4=o4,n1={loadAll:a4,load:c4},e1=Object.prototype.toString,t1=Object.prototype.hasOwnProperty,Ei=65279,i4=9,t0=10,l4=13,u4=32,x4=33,s4=34,mi=35,f4=37,p4=38,y4=39,m4=42,r1=44,h4=45,ja=58,q4=61,d4=62,O4=63,X4=64,o1=91,a1=93,g4=96,c1=123,v4=124,i1=125,ee={};ee[0]="\\0";ee[7]="\\a";ee[8]="\\b";ee[9]="\\t";ee[10]="\\n";ee[11]="\\v";ee[12]="\\f";ee[13]="\\r";ee[27]="\\e";ee[34]='\\"';ee[92]="\\\\";ee[133]="\\N";ee[160]="\\_";ee[8232]="\\L";ee[8233]="\\P";var S4=["y","Y","yes","Yes","YES","on","On","ON","n","N","no","No","NO","off","Off","OFF"],b4=/^[-+]?[0-9_]+(?::[0-9_]+)+(?:\.[0-9_]*)?$/;function A4(r,i){var u,l,s,m,y,d,q;if(i===null)return{};for(u={},l=Object.keys(i),s=0,m=l.length;s<m;s+=1)y=l[s],d=String(i[y]),y.slice(0,2)==="!!"&&(y="tag:yaml.org,2002:"+y.slice(2)),q=r.compiledTypeMap.fallback[y],q&&t1.call(q.styleAliases,d)&&(d=q.styleAliases[d]),u[y]=d;return u}function _4(r){var i,u,l;if(i=r.toString(16).toUpperCase(),r<=255)u="x",l=2;else if(r<=65535)u="u",l=4;else if(r<=4294967295)u="U",l=8;else throw new re("code point within a string may not be greater than 0xFFFFFFFF");return"\\"+u+Gn.repeat("0",l-i.length)+i}var E4=1,r0=2;function T4(r){this.schema=r.schema||bi,this.indent=Math.max(1,r.indent||2),this.noArrayIndent=r.noArrayIndent||!1,this.skipInvalid=r.skipInvalid||!1,this.flowLevel=Gn.isNothing(r.flowLevel)?-1:r.flowLevel,this.styleMap=A4(this.schema,r.styles||null),this.sortKeys=r.sortKeys||!1,this.lineWidth=r.lineWidth||80,this.noRefs=r.noRefs||!1,this.noCompatMode=r.noCompatMode||!1,this.condenseFlow=r.condenseFlow||!1,this.quotingType=r.quotingType==='"'?r0:E4,this.forceQuotes=r.forceQuotes||!1,this.replacer=typeof r.replacer=="function"?r.replacer:null,this.implicitTypes=this.schema.compiledImplicit,this.explicitTypes=this.schema.compiledExplicit,this.tag=null,this.result="",this.duplicates=[],this.usedDuplicates=null}function $s(r,i){for(var u=Gn.repeat(" ",i),l=0,s=-1,m="",y,d=r.length;l<d;)s=r.indexOf(`
+`,l),s===-1?(y=r.slice(l),l=d):(y=r.slice(l,s+1),l=s+1),y.length&&y!==`
+`&&(m+=u),m+=y;return m}function hi(r,i){return`
+`+Gn.repeat(" ",r.indent*i)}function N4(r,i){var u,l,s;for(u=0,l=r.implicitTypes.length;u<l;u+=1)if(s=r.implicitTypes[u],s.resolve(i))return!0;return!1}function Ma(r){return r===u4||r===i4}function o0(r){return 32<=r&&r<=126||161<=r&&r<=55295&&r!==8232&&r!==8233||57344<=r&&r<=65533&&r!==Ei||65536<=r&&r<=1114111}function Is(r){return o0(r)&&r!==Ei&&r!==l4&&r!==t0}function Ps(r,i,u){var l=Is(r),s=l&&!Ma(r);return(u?l:l&&r!==r1&&r!==o1&&r!==a1&&r!==c1&&r!==i1)&&r!==mi&&!(i===ja&&!s)||Is(i)&&!Ma(i)&&r===mi||i===ja&&s}function j4(r){return o0(r)&&r!==Ei&&!Ma(r)&&r!==h4&&r!==O4&&r!==ja&&r!==r1&&r!==o1&&r!==a1&&r!==c1&&r!==i1&&r!==mi&&r!==p4&&r!==m4&&r!==x4&&r!==v4&&r!==q4&&r!==d4&&r!==y4&&r!==s4&&r!==f4&&r!==X4&&r!==g4}function M4(r){return!Ma(r)&&r!==ja}function Io(r,i){var u=r.charCodeAt(i),l;return u>=55296&&u<=56319&&i+1<r.length&&(l=r.charCodeAt(i+1),l>=56320&&l<=57343)?(u-55296)*1024+l-56320+65536:u}function l1(r){var i=/^\n* /;return i.test(r)}var u1=1,qi=2,x1=3,s1=4,Zr=5;function C4(r,i,u,l,s,m,y,d){var q,X=0,E=null,g=!1,T=!1,M=l!==-1,R=-1,U=j4(Io(r,0))&&M4(Io(r,r.length-1));if(i||y)for(q=0;q<r.length;X>=65536?q+=2:q++){if(X=Io(r,q),!o0(X))return Zr;U=U&&Ps(X,E,d),E=X}else{for(q=0;q<r.length;X>=65536?q+=2:q++){if(X=Io(r,q),X===t0)g=!0,M&&(T=T||q-R-1>l&&r[R+1]!==" ",R=q);else if(!o0(X))return Zr;U=U&&Ps(X,E,d),E=X}T=T||M&&q-R-1>l&&r[R+1]!==" "}return!g&&!T?U&&!y&&!s(r)?u1:m===r0?Zr:qi:u>9&&l1(r)?Zr:y?m===r0?Zr:qi:T?s1:x1}function z4(r,i,u,l,s){r.dump=(function(){if(i.length===0)return r.quotingType===r0?'""':"''";if(!r.noCompatMode&&(S4.indexOf(i)!==-1||b4.test(i)))return r.quotingType===r0?'"'+i+'"':"'"+i+"'";var m=r.indent*Math.max(1,u),y=r.lineWidth===-1?-1:Math.max(Math.min(r.lineWidth,40),r.lineWidth-m),d=l||r.flowLevel>-1&&u>=r.flowLevel;function q(X){return N4(r,X)}switch(C4(i,d,r.indent,y,q,r.quotingType,r.forceQuotes&&!l,s)){case u1:return i;case qi:return"'"+i.replace(/'/g,"''")+"'";case x1:return"|"+nf(i,r.indent)+ef($s(i,m));case s1:return">"+nf(i,r.indent)+ef($s(w4(i,y),m));case Zr:return'"'+D4(i)+'"';default:throw new re("impossible error: invalid scalar style")}})()}function nf(r,i){var u=l1(r)?String(i):"",l=r[r.length-1]===`
+`,s=l&&(r[r.length-2]===`
 `||r===`
-`),h=f?"+":l?"":"-";return u+h+`
-`}function ts(r){return r[r.length-1]===`
-`?r.slice(0,-1):r}function M6(r,i){for(var u=/(\n+)([^\n]*)/g,l=(function(){var X=r.indexOf(`
-`);return X=X!==-1?X:r.length,u.lastIndex=X,rs(r.slice(0,X),i)})(),f=r[0]===`
-`||r[0]===" ",h,y;y=u.exec(r);){var d=y[1],q=y[2];h=q[0]===" ",l+=d+(!f&&!h&&q!==""?`
-`:"")+rs(q,i),f=h}return l}function rs(r,i){if(r===""||r[0]===" ")return r;for(var u=/ [^ ]/g,l,f=0,h,y=0,d=0,q="";l=u.exec(r);)d=l.index,d-f>i&&(h=y>f?y:d,q+=`
-`+r.slice(f,h),f=h+1),y=d;return q+=`
-`,r.length-f>i&&y>f?q+=r.slice(f,y)+`
-`+r.slice(y+1):q+=r.slice(f),q.slice(1)}function z6(r){for(var i="",u=0,l,f=0;f<r.length;u>=65536?f+=2:f++)u=Io(r,f),l=ee[u],!l&&o0(u)?(i+=r[f],u>=65536&&(i+=r[f+1])):i+=l||b6(u);return i}function w6(r,i,u){var l="",f=r.tag,h,y,d;for(h=0,y=u.length;h<y;h+=1)d=u[h],r.replacer&&(d=r.replacer.call(u,String(h),d)),(xt(r,i,d,!1,!1)||typeof d>"u"&&xt(r,i,null,!1,!1))&&(l!==""&&(l+=","+(r.condenseFlow?"":" ")),l+=r.dump);r.tag=f,r.dump="["+l+"]"}function os(r,i,u,l){var f="",h=r.tag,y,d,q;for(y=0,d=u.length;y<d;y+=1)q=u[y],r.replacer&&(q=r.replacer.call(u,String(y),q)),(xt(r,i+1,q,!0,!0,!1,!0)||typeof q>"u"&&xt(r,i+1,null,!0,!0,!1,!0))&&((!l||f!=="")&&(f+=mi(r,i)),r.dump&&t0===r.dump.charCodeAt(0)?f+="-":f+="- ",f+=r.dump);r.tag=h,r.dump=f||"[]"}function R6(r,i,u){var l="",f=r.tag,h=Object.keys(u),y,d,q,X,E;for(y=0,d=h.length;y<d;y+=1)E="",l!==""&&(E+=", "),r.condenseFlow&&(E+='"'),q=h[y],X=u[q],r.replacer&&(X=r.replacer.call(u,q,X)),xt(r,i,q,!1,!1)&&(r.dump.length>1024&&(E+="? "),E+=r.dump+(r.condenseFlow?'"':"")+":"+(r.condenseFlow?"":" "),xt(r,i,X,!1,!1)&&(E+=r.dump,l+=E));r.tag=f,r.dump="{"+l+"}"}function D6(r,i,u,l){var f="",h=r.tag,y=Object.keys(u),d,q,X,E,v,T;if(r.sortKeys===!0)y.sort();else if(typeof r.sortKeys=="function")y.sort(r.sortKeys);else if(r.sortKeys)throw new re("sortKeys must be a boolean or a function");for(d=0,q=y.length;d<q;d+=1)T="",(!l||f!=="")&&(T+=mi(r,i)),X=y[d],E=u[X],r.replacer&&(E=r.replacer.call(u,X,E)),xt(r,i+1,X,!0,!0,!0)&&(v=r.tag!==null&&r.tag!=="?"||r.dump&&r.dump.length>1024,v&&(r.dump&&t0===r.dump.charCodeAt(0)?T+="?":T+="? "),T+=r.dump,v&&(T+=mi(r,i)),xt(r,i+1,E,!0,v)&&(r.dump&&t0===r.dump.charCodeAt(0)?T+=":":T+=": ",T+=r.dump,f+=T));r.tag=h,r.dump=f||"{}"}function as(r,i,u){var l,f,h,y,d,q;for(f=u?r.explicitTypes:r.implicitTypes,h=0,y=f.length;h<y;h+=1)if(d=f[h],(d.instanceOf||d.predicate)&&(!d.instanceOf||typeof i=="object"&&i instanceof d.instanceOf)&&(!d.predicate||d.predicate(i))){if(u?d.multi&&d.representName?r.tag=d.representName(i):r.tag=d.tag:r.tag="?",d.represent){if(q=r.styleMap[d.tag]||d.defaultStyle,e1.call(d.represent)==="[object Function]")l=d.represent(i,q);else if(t1.call(d.represent,q))l=d.represent[q](i,q);else throw new re("!<"+d.tag+'> tag resolver accepts not "'+q+'" style');r.dump=l}return!0}return!1}function xt(r,i,u,l,f,h,y){r.tag=null,r.dump=u,as(r,u,!1)||as(r,u,!0);var d=e1.call(r.dump),q=l,X;l&&(l=r.flowLevel<0||r.flowLevel>i);var E=d==="[object Object]"||d==="[object Array]",v,T;if(E&&(v=r.duplicates.indexOf(u),T=v!==-1),(r.tag!==null&&r.tag!=="?"||T||r.indent!==2&&i>0)&&(f=!1),T&&r.usedDuplicates[v])r.dump="*ref_"+v;else{if(E&&T&&!r.usedDuplicates[v]&&(r.usedDuplicates[v]=!0),d==="[object Object]")l&&Object.keys(r.dump).length!==0?(D6(r,i,r.dump,f),T&&(r.dump="&ref_"+v+r.dump)):(R6(r,i,r.dump),T&&(r.dump="&ref_"+v+" "+r.dump));else if(d==="[object Array]")l&&r.dump.length!==0?(r.noArrayIndent&&!y&&i>0?os(r,i-1,r.dump,f):os(r,i,r.dump,f),T&&(r.dump="&ref_"+v+r.dump)):(w6(r,i,r.dump),T&&(r.dump="&ref_"+v+" "+r.dump));else if(d==="[object String]")r.tag!=="?"&&C6(r,r.dump,i,h,q);else{if(d==="[object Undefined]")return!1;if(r.skipInvalid)return!1;throw new re("unacceptable kind of an object to dump "+d)}r.tag!==null&&r.tag!=="?"&&(X=encodeURI(r.tag[0]==="!"?r.tag.slice(1):r.tag).replace(/!/g,"%21"),r.tag[0]==="!"?X="!"+X:X.slice(0,18)==="tag:yaml.org,2002:"?X="!!"+X.slice(18):X="!<"+X+">",r.dump=X+" "+r.dump)}return!0}function U6(r,i){var u=[],l=[],f,h;for(di(r,u,l),f=0,h=l.length;f<h;f+=1)i.duplicates.push(u[l[f]]);i.usedDuplicates=new Array(h)}function di(r,i,u){var l,f,h;if(r!==null&&typeof r=="object")if(f=i.indexOf(r),f!==-1)u.indexOf(f)===-1&&u.push(f);else if(i.push(r),Array.isArray(r))for(f=0,h=r.length;f<h;f+=1)di(r[f],i,u);else for(l=Object.keys(r),f=0,h=l.length;f<h;f+=1)di(r[l[f]],i,u)}function B6(r,i){i=i||{};var u=new _6(i);u.noRefs||U6(r,u);var l=r;return u.replacer&&(l=u.replacer.call({"":l},"",l)),xt(u,0,l,!0,!0)?u.dump+`
-`:""}var H6=B6,L6={dump:H6};function Ti(r,i){return function(){throw new Error("Function yaml."+r+" is removed in js-yaml 4. Use yaml."+i+" instead, which is now safe by default.")}}var Y6=In,K6=_s,G6=Ns,Q6=Rs,V6=Ds,Z6=bi,F6=n1.load,k6=n1.loadAll,J6=L6.dump,$6=re,W6={binary:Ys,float:ws,map:js,null:Cs,pairs:Gs,set:Qs,timestamp:Hs,bool:Ms,int:zs,merge:Ls,omap:Ks,seq:Ts,str:Es},I6=Ti("safeLoad","load"),P6=Ti("safeLoadAll","loadAll"),n4=Ti("safeDump","dump"),s1={Type:Y6,Schema:K6,FAILSAFE_SCHEMA:G6,JSON_SCHEMA:Q6,CORE_SCHEMA:V6,DEFAULT_SCHEMA:Z6,load:F6,loadAll:k6,dump:J6,YAMLException:$6,types:W6,safeLoad:I6,safeLoadAll:P6,safeDump:n4};function e4(r){const i={id:crypto.randomUUID(),year:String(r.year??""),no:String(r.no??""),question:String(r.question??""),reference:String(r.reference??""),explanation:String(r.explanation??"")};if(r.type==="choice"){if(!Array.isArray(r.options)||r.options.length!==5)throw new Error(`[${i.year}년 ${i.no}번] 5지선다 문제는 options 5개가 필요합니다.`);const u=r.options.map(f=>({text:String(f.text??""),...f.correct?{correct:!0}:{}}));if(!u.some(f=>f.correct))throw new Error(`[${i.year}년 ${i.no}번] correct: true 인 보기가 없습니다.`);return{...i,type:"choice",options:u}}if(r.type==="ox"){if(r.correct===void 0)throw new Error(`[${i.year}년 ${i.no}번] OX 문제에 correct 필드가 필요합니다.`);return{...i,type:"ox",correct:!!r.correct}}if(r.type==="short-answer"){if(!r.answer&&r.answer!==0)throw new Error(`[${i.year}년 ${i.no}번] 단답형 문제에 answer 필드가 필요합니다.`);return{...i,type:"short-answer",answer:String(r.answer)}}throw new Error(`[${i.year}년 ${i.no}번] type은 choice | ox | short-answer 중 하나여야 합니다.`)}function p1(r){const i=[];let u;try{u=s1.load(r)}catch(f){return{problems:[],errors:[`YAML 파싱 오류: ${f.message}`]}}if(!Array.isArray(u))return{problems:[],errors:["YAML 최상위 값은 배열이어야 합니다."]};const l=[];for(const f of u)try{l.push(e4(f))}catch(h){i.push(h.message)}return{problems:l,errors:i}}function t4(r){const i=r.map(u=>{const{id:l,...f}=u;return f.type==="choice"?{...f,options:f.options.map(h=>h.correct?{text:h.text,correct:!0}:{text:h.text})}:f});return s1.dump(i,{lineWidth:120})}const r4=Object.assign({"../input/2023년 제26회/1차_1교시.yaml":d3,"../input/2023년 제26회/1차_2교시.yaml":O3,"../input/2023년 제26회/2차_시험.yaml":X3,"../input/2023년 제26회/민법_OX_2023.yaml":v3,"../input/2023년 제26회/시설개론_OX_2023.yaml":g3,"../input/2024년 제27회/1차_1교시.yaml":S3,"../input/2024년 제27회/1차_2교시.yaml":b3,"../input/2024년 제27회/2차_시험.yaml":A3,"../input/2024년 제27회/민법_OX_2024.yaml":_3,"../input/2025년 제28회/1차_1교시.yaml":E3,"../input/2025년 제28회/1차_2교시.yaml":T3,"../input/2025년 제28회/2차_시험.yaml":j3,"../input/2025년 제28회/민법_OX_2025.yaml":N3,"../input/2026년 제29회/1차_1교시.yaml":C3,"../input/2026년 제29회/1차_2교시.yaml":M3,"../input/2026년 제29회/2차_시험.yaml":z3,"../input/2026년 제29회/민법_OX_2026.yaml":w3,"../input/2026년 제29회/시설개론_OX_2026.yaml":R3});let ii=null;function y1(){if(ii)return ii;const r=[],i=Object.entries(r4).sort(([u],[l])=>u.localeCompare(l,"ko"));for(const[u,l]of i){const{problems:f,errors:h}=p1(l);h.length>0&&console.error(`[${u}] 문제 로드 오류`,h),r.push(...f.map(y=>({...y,id:`yaml:${_a(y)}`})))}return ii=r,r}const h1="housing-manager-problems",m1="housing-manager-known-sets",o4="housing-manager-wrong-ids",q1="housing-manager-progress",d1="housing-manager-plan",O1="housing-manager-settings",X1="housing-manager-mock-session",v1="housing-manager-mock-results";function Bt(r){try{const i=localStorage.getItem(r);return i?JSON.parse(i):null}catch{return null}}function ir(r,i){localStorage.setItem(r,JSON.stringify(i))}function a4(){const r=y1(),i=Bt(h1);if(!i)return r;const u=Bt(m1),l=c4(i,r,u);if(l.length===0&&u)return i;const f=[...i,...l];try{g1(f)}catch(h){console.error("새 문제를 저장하지 못했습니다.",h)}return f}function g1(r){ir(h1,r),ir(m1,[...new Set(y1().map(si))])}function c4(r,i,u){const l=y=>`${y.type}|${_a(y)}`,f=new Map(r.map(y=>[l(y),y])),h=new Set(u??i.filter(y=>{var d;return((d=f.get(l(y)))==null?void 0:d.question.trim())===y.question.trim()}).map(si));return h.size===0?[]:i.filter(y=>!h.has(si(y))&&!f.has(l(y)))}function i4(r){const i=Bt(q1);if(i)return i;const u=hs(r),l=(Bt(o4)??[]).map(f=>u.get(f)??f);return i3(new Set(l),$r())}const l4=r=>ir(q1,r),u4=()=>Bt(d1),x4=r=>ir(d1,r),f4=()=>Bt(O1)??{exam:1,date:null},s4=r=>ir(O1,r),p4=()=>Bt(X1),y4=r=>ir(X1,r),h4=()=>Bt(v1)??[],m4=r=>ir(v1,r),q4=[{id:"today",label:"오늘",icon:s.jsx("path",{d:"M4 21V9l8-6 8 6v12h-6v-6h-4v6z"})},{id:"list",label:"문제",icon:s.jsx("path",{d:"M5 3h14v18H5zM9 8h6M9 12h6M9 16h3"})},{id:"mock",label:"모의고사",icon:s.jsxs(s.Fragment,{children:[s.jsx("circle",{cx:"12",cy:"13",r:"8"}),s.jsx("path",{d:"M12 9v4l3 2M9 2h6"})]})},{id:"review",label:"오답",icon:s.jsx("path",{d:"M4 12a8 8 0 1 0 3-6.2M4 4v5h5"})}];function d4({current:r,dueCount:i,onSelect:u}){return s.jsx("nav",{className:"bottom-nav","aria-label":"주 메뉴",children:q4.map(l=>s.jsxs("button",{type:"button","aria-current":r===l.id?"page":void 0,onClick:()=>u(l.id),children:[s.jsx("svg",{width:"24",height:"24",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"2",strokeLinecap:"round",strokeLinejoin:"round","aria-hidden":"true",children:l.icon}),s.jsxs("span",{children:[l.label,l.id==="review"&&i>0&&` ${i}`]})]},l.id))})}function O4({problems:r,exam:i,session:u,results:l,onStart:f,onResume:h,onOpenResult:y}){const[d,q]=W.useState(i),X=u3(r,d),E=Pr[d].map(v=>`${v.name} ${v.minutes}분`).join(", ");return s.jsxs("div",{className:"page",children:[s.jsxs("header",{className:"hero",children:[s.jsx("h1",{children:"모의고사"}),s.jsx("p",{children:"실제 시험과 같은 문제와 시간으로 풀어요."}),u&&s.jsxs("button",{type:"button",className:"big-btn light",onClick:h,children:[n0(u)," ",Pr[u.exam][u.part].name," 이어서 풀기"]})]}),s.jsxs("main",{className:"page-body",children:[s.jsx("div",{className:"segments",role:"group","aria-label":"시험 차수",children:[1,2].map(v=>s.jsxs("button",{type:"button","aria-pressed":d===v,onClick:()=>q(v),children:[v,"차 시험"]},v))}),s.jsx("ul",{className:"rows",children:X.map(v=>s.jsx("li",{children:s.jsxs("button",{type:"button",onClick:()=>f(v,d),children:[s.jsxs("span",{children:[s.jsxs("strong",{children:[v,"년 기출"]}),s.jsx("small",{children:E})]}),s.jsx("b",{children:"시작"})]})},v))}),X.length===0&&s.jsx("p",{children:"모든 과목이 갖춰진 기출이 없어요."}),l.length>0&&s.jsxs(s.Fragment,{children:[s.jsx("h2",{children:"지난 결과"}),s.jsx("ul",{className:"rows",children:l.map(v=>{const T=vs(r,v),{passed:C}=gs(v.exam,T);return s.jsx("li",{children:s.jsxs("button",{type:"button",onClick:()=>y(v),children:[s.jsxs("span",{children:[s.jsx("strong",{children:n0(v)}),s.jsx("small",{children:ss(v.date)})]}),s.jsxs("b",{className:C?"":"bad",children:["평균 ",Po(T.average),"점"]})]})},v.id)})})]})]})]})}function X4({problems:r,result:i,onStart:u,onBack:l}){const f=vs(r,i),{title:h,detail:y}=gs(i.exam,f),d=f.subjects.filter(q=>q.unanswered>0);return s.jsxs("div",{className:"page",children:[s.jsxs("header",{className:"hero",children:[s.jsxs("div",{className:"hero-top",children:[s.jsx("button",{type:"button",className:"text-btn",onClick:l,children:"모의고사 목록"}),s.jsxs("span",{children:[n0(i),", ",ss(i.date)]})]}),s.jsx("h1",{children:h}),s.jsx("p",{children:y})]}),s.jsxs("main",{className:"page-body",children:[s.jsx("dl",{className:"score-bars",children:f.subjects.map(q=>s.jsxs("div",{children:[s.jsx("dt",{children:q.short}),s.jsxs("dd",{children:[s.jsx("span",{className:"track",children:s.jsx("span",{className:q.score<ut?"fail":"",style:{width:`${q.score}%`}})}),s.jsx("b",{children:Po(q.score)})]})]},q.name))}),s.jsx("p",{className:"fail-line","aria-hidden":"true",children:s.jsxs("span",{children:["과락 ",ut,"점"]})}),d.length>0&&s.jsxs("p",{className:"notice",children:["답하지 않은 문제가 있어요: ",d.map(q=>`${q.short} ${q.unanswered}개`).join(", ")]}),f.wrong.length>0&&s.jsxs(s.Fragment,{children:[s.jsxs("button",{type:"button",className:"big-btn",onClick:()=>u(f.wrong),children:["틀린 ",f.wrong.length,"문제 다시 풀기"]}),s.jsx("p",{className:"notice",children:"틀린 문제는 내일부터 오답 복습에도 나와요."})]}),f.weakUnits.length>0&&s.jsxs(s.Fragment,{children:[s.jsx("h2",{children:"많이 틀린 단원"}),s.jsx("ul",{className:"rows",children:f.weakUnits.map(q=>{const X=r.filter(E=>E.type!=="ox"&&ar(E)===q.subject&&He(E.reference).unit===q.unit);return s.jsx("li",{children:s.jsxs("button",{type:"button",onClick:()=>u(X),children:[s.jsxs("span",{children:[s.jsx("strong",{children:q.unit}),s.jsxs("small",{children:[q.subject,", ",q.total,"문제 중 ",q.wrong,"개 틀림"]})]}),s.jsxs("b",{children:[X.length,"문제 풀기"]})]})},q.subject+q.unit)})})]})]})]})}const v4=r=>/^\s*\|.*\|\s*$/.test(r),cs=r=>/^\s*\|[\s:|-]*-[\s:|-]*\|\s*$/.test(r),g4=r=>r.trim().slice(1,-1).split("|").map(i=>i.trim());function S4(r){const i=r.findIndex(cs),u=r.filter(f=>!cs(f)).map(g4);let l=Math.max(i,0);for(;l<u.length-1&&u[l][0]==="";)l++;return{head:u.slice(0,l),body:u.slice(l)}}function b4(r){const i=[];return r.forEach((u,l)=>{u===""&&l>1?i[i.length-1].span++:i.push({text:u,span:1})}),i}function A4({head:r,body:i}){return s.jsx("div",{className:"data-table",tabIndex:0,role:"region","aria-label":"자료 표",children:s.jsxs("table",{children:[r.length>0&&s.jsx("thead",{children:r.map((u,l)=>s.jsx("tr",{children:(r.length>1?b4(u):u.map(f=>({text:f,span:1}))).map((f,h)=>s.jsx("th",{scope:f.span>1?"colgroup":"col",colSpan:f.span,children:f.text},h))},l))}),s.jsx("tbody",{children:i.map((u,l)=>s.jsx("tr",{children:u.map((f,h)=>s.jsx("td",{children:f},h))},l))})]})})}function S1({text:r}){const i=[];for(const u of r.split(`
-`)){const l=v4(u),f=i[i.length-1];(f==null?void 0:f.table)===l?f.lines.push(u):i.push({table:l,lines:[u]})}return s.jsx(s.Fragment,{children:i.map((u,l)=>{if(u.table&&u.lines.length>1)return s.jsx(A4,{...S4(u.lines)},l);const f=u.lines.join(`
-`).trim();return f&&s.jsx("p",{children:f},l)})})}function li(r){return r.trim().replace(/\n?\(\d{4}년 제\d+회 .*\)$/,"").trim()}function is(r){const i=r.explanation.match(/번 ([1-5])번 선지/);return i&&r.no.endsWith(`-${i[1]}`)?Number(i[1])-1:-1}function _4({text:r}){const i=r.split(/((?:옳지|적합하지|적절하지|해당하지|허용되지|포함되지) ?(?:않은|않는)|아닌|틀린|잘못된)(?= 것)/);return s.jsx(s.Fragment,{children:i.map((u,l)=>l%2?s.jsx("u",{children:u},l):u)})}function E4(r){const i=r.trim().replace(/\(\s*([ㄱ-ㅎ])\s*\)/g,"( $1 )"),u=i.indexOf(`
+`),m=s?"+":l?"":"-";return u+m+`
+`}function ef(r){return r[r.length-1]===`
+`?r.slice(0,-1):r}function w4(r,i){for(var u=/(\n+)([^\n]*)/g,l=(function(){var X=r.indexOf(`
+`);return X=X!==-1?X:r.length,u.lastIndex=X,tf(r.slice(0,X),i)})(),s=r[0]===`
+`||r[0]===" ",m,y;y=u.exec(r);){var d=y[1],q=y[2];m=q[0]===" ",l+=d+(!s&&!m&&q!==""?`
+`:"")+tf(q,i),s=m}return l}function tf(r,i){if(r===""||r[0]===" ")return r;for(var u=/ [^ ]/g,l,s=0,m,y=0,d=0,q="";l=u.exec(r);)d=l.index,d-s>i&&(m=y>s?y:d,q+=`
+`+r.slice(s,m),s=m+1),y=d;return q+=`
+`,r.length-s>i&&y>s?q+=r.slice(s,y)+`
+`+r.slice(y+1):q+=r.slice(s),q.slice(1)}function D4(r){for(var i="",u=0,l,s=0;s<r.length;u>=65536?s+=2:s++)u=Io(r,s),l=ee[u],!l&&o0(u)?(i+=r[s],u>=65536&&(i+=r[s+1])):i+=l||_4(u);return i}function R4(r,i,u){var l="",s=r.tag,m,y,d;for(m=0,y=u.length;m<y;m+=1)d=u[m],r.replacer&&(d=r.replacer.call(u,String(m),d)),(xt(r,i,d,!1,!1)||typeof d>"u"&&xt(r,i,null,!1,!1))&&(l!==""&&(l+=","+(r.condenseFlow?"":" ")),l+=r.dump);r.tag=s,r.dump="["+l+"]"}function rf(r,i,u,l){var s="",m=r.tag,y,d,q;for(y=0,d=u.length;y<d;y+=1)q=u[y],r.replacer&&(q=r.replacer.call(u,String(y),q)),(xt(r,i+1,q,!0,!0,!1,!0)||typeof q>"u"&&xt(r,i+1,null,!0,!0,!1,!0))&&((!l||s!=="")&&(s+=hi(r,i)),r.dump&&t0===r.dump.charCodeAt(0)?s+="-":s+="- ",s+=r.dump);r.tag=m,r.dump=s||"[]"}function B4(r,i,u){var l="",s=r.tag,m=Object.keys(u),y,d,q,X,E;for(y=0,d=m.length;y<d;y+=1)E="",l!==""&&(E+=", "),r.condenseFlow&&(E+='"'),q=m[y],X=u[q],r.replacer&&(X=r.replacer.call(u,q,X)),xt(r,i,q,!1,!1)&&(r.dump.length>1024&&(E+="? "),E+=r.dump+(r.condenseFlow?'"':"")+":"+(r.condenseFlow?"":" "),xt(r,i,X,!1,!1)&&(E+=r.dump,l+=E));r.tag=s,r.dump="{"+l+"}"}function U4(r,i,u,l){var s="",m=r.tag,y=Object.keys(u),d,q,X,E,g,T;if(r.sortKeys===!0)y.sort();else if(typeof r.sortKeys=="function")y.sort(r.sortKeys);else if(r.sortKeys)throw new re("sortKeys must be a boolean or a function");for(d=0,q=y.length;d<q;d+=1)T="",(!l||s!=="")&&(T+=hi(r,i)),X=y[d],E=u[X],r.replacer&&(E=r.replacer.call(u,X,E)),xt(r,i+1,X,!0,!0,!0)&&(g=r.tag!==null&&r.tag!=="?"||r.dump&&r.dump.length>1024,g&&(r.dump&&t0===r.dump.charCodeAt(0)?T+="?":T+="? "),T+=r.dump,g&&(T+=hi(r,i)),xt(r,i+1,E,!0,g)&&(r.dump&&t0===r.dump.charCodeAt(0)?T+=":":T+=": ",T+=r.dump,s+=T));r.tag=m,r.dump=s||"{}"}function of(r,i,u){var l,s,m,y,d,q;for(s=u?r.explicitTypes:r.implicitTypes,m=0,y=s.length;m<y;m+=1)if(d=s[m],(d.instanceOf||d.predicate)&&(!d.instanceOf||typeof i=="object"&&i instanceof d.instanceOf)&&(!d.predicate||d.predicate(i))){if(u?d.multi&&d.representName?r.tag=d.representName(i):r.tag=d.tag:r.tag="?",d.represent){if(q=r.styleMap[d.tag]||d.defaultStyle,e1.call(d.represent)==="[object Function]")l=d.represent(i,q);else if(t1.call(d.represent,q))l=d.represent[q](i,q);else throw new re("!<"+d.tag+'> tag resolver accepts not "'+q+'" style');r.dump=l}return!0}return!1}function xt(r,i,u,l,s,m,y){r.tag=null,r.dump=u,of(r,u,!1)||of(r,u,!0);var d=e1.call(r.dump),q=l,X;l&&(l=r.flowLevel<0||r.flowLevel>i);var E=d==="[object Object]"||d==="[object Array]",g,T;if(E&&(g=r.duplicates.indexOf(u),T=g!==-1),(r.tag!==null&&r.tag!=="?"||T||r.indent!==2&&i>0)&&(s=!1),T&&r.usedDuplicates[g])r.dump="*ref_"+g;else{if(E&&T&&!r.usedDuplicates[g]&&(r.usedDuplicates[g]=!0),d==="[object Object]")l&&Object.keys(r.dump).length!==0?(U4(r,i,r.dump,s),T&&(r.dump="&ref_"+g+r.dump)):(B4(r,i,r.dump),T&&(r.dump="&ref_"+g+" "+r.dump));else if(d==="[object Array]")l&&r.dump.length!==0?(r.noArrayIndent&&!y&&i>0?rf(r,i-1,r.dump,s):rf(r,i,r.dump,s),T&&(r.dump="&ref_"+g+r.dump)):(R4(r,i,r.dump),T&&(r.dump="&ref_"+g+" "+r.dump));else if(d==="[object String]")r.tag!=="?"&&z4(r,r.dump,i,m,q);else{if(d==="[object Undefined]")return!1;if(r.skipInvalid)return!1;throw new re("unacceptable kind of an object to dump "+d)}r.tag!==null&&r.tag!=="?"&&(X=encodeURI(r.tag[0]==="!"?r.tag.slice(1):r.tag).replace(/!/g,"%21"),r.tag[0]==="!"?X="!"+X:X.slice(0,18)==="tag:yaml.org,2002:"?X="!!"+X.slice(18):X="!<"+X+">",r.dump=X+" "+r.dump)}return!0}function H4(r,i){var u=[],l=[],s,m;for(di(r,u,l),s=0,m=l.length;s<m;s+=1)i.duplicates.push(u[l[s]]);i.usedDuplicates=new Array(m)}function di(r,i,u){var l,s,m;if(r!==null&&typeof r=="object")if(s=i.indexOf(r),s!==-1)u.indexOf(s)===-1&&u.push(s);else if(i.push(r),Array.isArray(r))for(s=0,m=r.length;s<m;s+=1)di(r[s],i,u);else for(l=Object.keys(r),s=0,m=l.length;s<m;s+=1)di(r[l[s]],i,u)}function L4(r,i){i=i||{};var u=new T4(i);u.noRefs||H4(r,u);var l=r;return u.replacer&&(l=u.replacer.call({"":l},"",l)),xt(u,0,l,!0,!0)?u.dump+`
+`:""}var K4=L4,Y4={dump:K4};function Ti(r,i){return function(){throw new Error("Function yaml."+r+" is removed in js-yaml 4. Use yaml."+i+" instead, which is now safe by default.")}}var k4=In,G4=_f,Q4=jf,V4=Df,Z4=Rf,F4=bi,J4=n1.load,W4=n1.loadAll,$4=Y4.dump,I4=re,P4={binary:Kf,float:wf,map:Nf,null:Mf,pairs:kf,set:Gf,timestamp:Hf,bool:Cf,int:zf,merge:Lf,omap:Yf,seq:Tf,str:Ef},n6=Ti("safeLoad","load"),e6=Ti("safeLoadAll","loadAll"),t6=Ti("safeDump","dump"),f1={Type:k4,Schema:G4,FAILSAFE_SCHEMA:Q4,JSON_SCHEMA:V4,CORE_SCHEMA:Z4,DEFAULT_SCHEMA:F4,load:J4,loadAll:W4,dump:$4,YAMLException:I4,types:P4,safeLoad:n6,safeLoadAll:e6,safeDump:t6};function r6(r){const i={id:crypto.randomUUID(),year:String(r.year??""),no:String(r.no??""),question:String(r.question??""),reference:String(r.reference??""),explanation:String(r.explanation??"")};if(r.type==="choice"){if(!Array.isArray(r.options)||r.options.length!==5)throw new Error(`[${i.year}년 ${i.no}번] 5지선다 문제는 options 5개가 필요합니다.`);const u=r.options.map(s=>({text:String(s.text??""),...s.correct?{correct:!0}:{}}));if(!u.some(s=>s.correct))throw new Error(`[${i.year}년 ${i.no}번] correct: true 인 보기가 없습니다.`);return{...i,type:"choice",options:u}}if(r.type==="ox"){if(r.correct===void 0)throw new Error(`[${i.year}년 ${i.no}번] OX 문제에 correct 필드가 필요합니다.`);return{...i,type:"ox",correct:!!r.correct}}if(r.type==="short-answer"){if(!r.answer&&r.answer!==0)throw new Error(`[${i.year}년 ${i.no}번] 단답형 문제에 answer 필드가 필요합니다.`);return{...i,type:"short-answer",answer:String(r.answer)}}throw new Error(`[${i.year}년 ${i.no}번] type은 choice | ox | short-answer 중 하나여야 합니다.`)}function p1(r){const i=[];let u;try{u=f1.load(r)}catch(s){return{problems:[],errors:[`YAML 파싱 오류: ${s.message}`]}}if(!Array.isArray(u))return{problems:[],errors:["YAML 최상위 값은 배열이어야 합니다."]};const l=[];for(const s of u)try{l.push(r6(s))}catch(m){i.push(m.message)}return{problems:l,errors:i}}function o6(r){const i=r.map(u=>{const{id:l,...s}=u;return s.type==="choice"?{...s,options:s.options.map(m=>m.correct?{text:m.text,correct:!0}:{text:m.text})}:s});return f1.dump(i,{lineWidth:120})}const a6=Object.assign({"../input/2023년 제26회/1차_1교시.yaml":d3,"../input/2023년 제26회/1차_2교시.yaml":O3,"../input/2023년 제26회/2차_시험.yaml":X3,"../input/2023년 제26회/민법_OX_2023.yaml":g3,"../input/2023년 제26회/시설개론_OX_2023.yaml":v3,"../input/2024년 제27회/1차_1교시.yaml":S3,"../input/2024년 제27회/1차_2교시.yaml":b3,"../input/2024년 제27회/2차_시험.yaml":A3,"../input/2024년 제27회/민법_OX_2024.yaml":_3,"../input/2024년 제27회/시설개론_OX_2024.yaml":E3,"../input/2025년 제28회/1차_1교시.yaml":T3,"../input/2025년 제28회/1차_2교시.yaml":N3,"../input/2025년 제28회/2차_시험.yaml":j3,"../input/2025년 제28회/민법_OX_2025.yaml":M3,"../input/2025년 제28회/시설개론_OX_2025.yaml":C3,"../input/2026년 제29회/1차_1교시.yaml":z3,"../input/2026년 제29회/1차_2교시.yaml":w3,"../input/2026년 제29회/2차_시험.yaml":D3,"../input/2026년 제29회/민법_OX_2026.yaml":R3,"../input/2026년 제29회/시설개론_OX_2026.yaml":B3});let ii=null;function y1(){if(ii)return ii;const r=[],i=Object.entries(a6).sort(([u],[l])=>u.localeCompare(l,"ko"));for(const[u,l]of i){const{problems:s,errors:m}=p1(l);m.length>0&&console.error(`[${u}] 문제 로드 오류`,m),r.push(...s.map(y=>({...y,id:`yaml:${_a(y)}`})))}return ii=r,r}const m1="housing-manager-problems",h1="housing-manager-known-sets",c6="housing-manager-wrong-ids",q1="housing-manager-progress",d1="housing-manager-plan",O1="housing-manager-settings",X1="housing-manager-mock-session",g1="housing-manager-mock-results";function Ut(r){try{const i=localStorage.getItem(r);return i?JSON.parse(i):null}catch{return null}}function ir(r,i){localStorage.setItem(r,JSON.stringify(i))}function i6(){const r=y1(),i=Ut(m1);if(!i)return r;const u=Ut(h1),l=l6(i,r,u);if(l.length===0&&u)return i;const s=[...i,...l];try{v1(s)}catch(m){console.error("새 문제를 저장하지 못했습니다.",m)}return s}function v1(r){ir(m1,r),ir(h1,[...new Set(y1().map(fi))])}function l6(r,i,u){const l=y=>`${y.type}|${_a(y)}`,s=new Map(r.map(y=>[l(y),y])),m=new Set(u??i.filter(y=>{var d;return((d=s.get(l(y)))==null?void 0:d.question.trim())===y.question.trim()}).map(fi));return m.size===0?[]:i.filter(y=>!m.has(fi(y))&&!s.has(l(y)))}function u6(r){const i=Ut(q1);if(i)return i;const u=mf(r),l=(Ut(c6)??[]).map(s=>u.get(s)??s);return i3(new Set(l),Wr())}const x6=r=>ir(q1,r),s6=()=>Ut(d1),f6=r=>ir(d1,r),p6=()=>Ut(O1)??{exam:1,date:null},y6=r=>ir(O1,r),m6=()=>Ut(X1),h6=r=>ir(X1,r),q6=()=>Ut(g1)??[],d6=r=>ir(g1,r),O6=[{id:"today",label:"오늘",icon:f.jsx("path",{d:"M4 21V9l8-6 8 6v12h-6v-6h-4v6z"})},{id:"list",label:"문제",icon:f.jsx("path",{d:"M5 3h14v18H5zM9 8h6M9 12h6M9 16h3"})},{id:"mock",label:"모의고사",icon:f.jsxs(f.Fragment,{children:[f.jsx("circle",{cx:"12",cy:"13",r:"8"}),f.jsx("path",{d:"M12 9v4l3 2M9 2h6"})]})},{id:"review",label:"오답",icon:f.jsx("path",{d:"M4 12a8 8 0 1 0 3-6.2M4 4v5h5"})}];function X6({current:r,dueCount:i,onSelect:u}){return f.jsx("nav",{className:"bottom-nav","aria-label":"주 메뉴",children:O6.map(l=>f.jsxs("button",{type:"button","aria-current":r===l.id?"page":void 0,onClick:()=>u(l.id),children:[f.jsx("svg",{width:"24",height:"24",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"2",strokeLinecap:"round",strokeLinejoin:"round","aria-hidden":"true",children:l.icon}),f.jsxs("span",{children:[l.label,l.id==="review"&&i>0&&` ${i}`]})]},l.id))})}function g6({problems:r,exam:i,session:u,results:l,onStart:s,onResume:m,onOpenResult:y}){const[d,q]=$.useState(i),X=u3(r,d),E=Pr[d].map(g=>`${g.name} ${g.minutes}분`).join(", ");return f.jsxs("div",{className:"page",children:[f.jsxs("header",{className:"hero",children:[f.jsx("h1",{children:"모의고사"}),f.jsx("p",{children:"실제 시험과 같은 문제와 시간으로 풀어요."}),u&&f.jsxs("button",{type:"button",className:"big-btn light",onClick:m,children:[n0(u)," ",Pr[u.exam][u.part].name," 이어서 풀기"]})]}),f.jsxs("main",{className:"page-body",children:[f.jsx("div",{className:"segments",role:"group","aria-label":"시험 차수",children:[1,2].map(g=>f.jsxs("button",{type:"button","aria-pressed":d===g,onClick:()=>q(g),children:[g,"차 시험"]},g))}),f.jsx("ul",{className:"rows",children:X.map(g=>f.jsx("li",{children:f.jsxs("button",{type:"button",onClick:()=>s(g,d),children:[f.jsxs("span",{children:[f.jsxs("strong",{children:[g,"년 기출"]}),f.jsx("small",{children:E})]}),f.jsx("b",{children:"시작"})]})},g))}),X.length===0&&f.jsx("p",{children:"모든 과목이 갖춰진 기출이 없어요."}),l.length>0&&f.jsxs(f.Fragment,{children:[f.jsx("h2",{children:"지난 결과"}),f.jsx("ul",{className:"rows",children:l.map(g=>{const T=gf(r,g),{passed:M}=vf(g.exam,T);return f.jsx("li",{children:f.jsxs("button",{type:"button",onClick:()=>y(g),children:[f.jsxs("span",{children:[f.jsx("strong",{children:n0(g)}),f.jsx("small",{children:ff(g.date)})]}),f.jsxs("b",{className:M?"":"bad",children:["평균 ",Po(T.average),"점"]})]})},g.id)})})]})]})]})}function v6({problems:r,result:i,onStart:u,onBack:l}){const s=gf(r,i),{title:m,detail:y}=vf(i.exam,s),d=s.subjects.filter(q=>q.unanswered>0);return f.jsxs("div",{className:"page",children:[f.jsxs("header",{className:"hero",children:[f.jsxs("div",{className:"hero-top",children:[f.jsx("button",{type:"button",className:"text-btn",onClick:l,children:"모의고사 목록"}),f.jsxs("span",{children:[n0(i),", ",ff(i.date)]})]}),f.jsx("h1",{children:m}),f.jsx("p",{children:y})]}),f.jsxs("main",{className:"page-body",children:[f.jsx("dl",{className:"score-bars",children:s.subjects.map(q=>f.jsxs("div",{children:[f.jsx("dt",{children:q.short}),f.jsxs("dd",{children:[f.jsx("span",{className:"track",children:f.jsx("span",{className:q.score<ut?"fail":"",style:{width:`${q.score}%`}})}),f.jsx("b",{children:Po(q.score)})]})]},q.name))}),f.jsx("p",{className:"fail-line","aria-hidden":"true",children:f.jsxs("span",{children:["과락 ",ut,"점"]})}),d.length>0&&f.jsxs("p",{className:"notice",children:["답하지 않은 문제가 있어요: ",d.map(q=>`${q.short} ${q.unanswered}개`).join(", ")]}),s.wrong.length>0&&f.jsxs(f.Fragment,{children:[f.jsxs("button",{type:"button",className:"big-btn",onClick:()=>u(s.wrong),children:["틀린 ",s.wrong.length,"문제 다시 풀기"]}),f.jsx("p",{className:"notice",children:"틀린 문제는 내일부터 오답 복습에도 나와요."})]}),s.weakUnits.length>0&&f.jsxs(f.Fragment,{children:[f.jsx("h2",{children:"많이 틀린 단원"}),f.jsx("ul",{className:"rows",children:s.weakUnits.map(q=>{const X=r.filter(E=>E.type!=="ox"&&ar(E)===q.subject&&He(E.reference).unit===q.unit);return f.jsx("li",{children:f.jsxs("button",{type:"button",onClick:()=>u(X),children:[f.jsxs("span",{children:[f.jsx("strong",{children:q.unit}),f.jsxs("small",{children:[q.subject,", ",q.total,"문제 중 ",q.wrong,"개 틀림"]})]}),f.jsxs("b",{children:[X.length,"문제 풀기"]})]})},q.subject+q.unit)})})]})]})]})}const S6=r=>/^\s*\|.*\|\s*$/.test(r),af=r=>/^\s*\|[\s:|-]*-[\s:|-]*\|\s*$/.test(r),b6=r=>r.trim().slice(1,-1).split("|").map(i=>i.trim());function A6(r){const i=r.findIndex(af),u=r.filter(s=>!af(s)).map(b6);let l=Math.max(i,0);for(;l<u.length-1&&u[l][0]==="";)l++;return{head:u.slice(0,l),body:u.slice(l)}}function _6(r){const i=[];return r.forEach((u,l)=>{u===""&&l>1?i[i.length-1].span++:i.push({text:u,span:1})}),i}function E6({head:r,body:i}){return f.jsx("div",{className:"data-table",tabIndex:0,role:"region","aria-label":"자료 표",children:f.jsxs("table",{children:[r.length>0&&f.jsx("thead",{children:r.map((u,l)=>f.jsx("tr",{children:(r.length>1?_6(u):u.map(s=>({text:s,span:1}))).map((s,m)=>f.jsx("th",{scope:s.span>1?"colgroup":"col",colSpan:s.span,children:s.text},m))},l))}),f.jsx("tbody",{children:i.map((u,l)=>f.jsx("tr",{children:u.map((s,m)=>f.jsx("td",{children:s},m))},l))})]})})}function S1({text:r}){const i=[];for(const u of r.split(`
+`)){const l=S6(u),s=i[i.length-1];(s==null?void 0:s.table)===l?s.lines.push(u):i.push({table:l,lines:[u]})}return f.jsx(f.Fragment,{children:i.map((u,l)=>{if(u.table&&u.lines.length>1)return f.jsx(E6,{...A6(u.lines)},l);const s=u.lines.join(`
+`).trim();return s&&f.jsx("p",{children:s},l)})})}function li(r){return r.trim().replace(/\n?\(\d{4}년 제\d+회 .*\)$/,"").trim()}function cf(r){const i=r.explanation.match(/번 ([1-5])번 선지/);return i&&r.no.endsWith(`-${i[1]}`)?Number(i[1])-1:-1}function T6({text:r}){const i=r.split(/((?:옳지|적합하지|적절하지|해당하지|허용되지|포함되지) ?(?:않은|않는)|아닌|틀린|잘못된)(?= 것)/);return f.jsx(f.Fragment,{children:i.map((u,l)=>l%2?f.jsx("u",{children:u},l):u)})}function N6(r){const i=r.trim().replace(/\(\s*([ㄱ-ㅎ])\s*\)/g,"( $1 )"),u=i.indexOf(`
 
-`);return u<0?{ask:i,passage:""}:{ask:i.slice(0,u),passage:i.slice(u).trim()}}function b1({problem:r,oxNotes:i=[],answer:u,revealed:l=!1,accepted:f=!1,showUnit:h=!0,onAnswer:y,onAccept:d}){const q=f||a0(r,u),{ask:X,passage:E}=E4(r.question),{subject:v,unit:T}=He(r.reference),C=r.type==="short-answer"?Xi(r.answer):[],D=Array.isArray(u)?u:C.map(()=>""),B=new Map(i.map(Y=>[is(Y),Y])),$=i.filter(Y=>is(Y)<0),en=/옳|맞|틀린|잘못된/.test(r.question),Q=li(r.explanation);function tn(){return r.type==="choice"?`정답은 ${r.options.findIndex(Y=>Y.correct)+1}번이에요`:r.type==="ox"?`정답은 ${r.correct?"O":"X"}예요`:C.length===1?"정답을 확인하세요":`${C.length}개 중 ${C.filter((Y,V)=>Aa(D[V],Y,r.question)).length}개 맞았어요`}function un(){return f?"맞은 것으로 처리했어요":q?"정답이에요":`${u===null?"":"오답, "}${tn()}`}function on(Y,V){return l?V?"right":Y?"wrong":"":Y?"picked":""}return s.jsxs("main",{className:"qz-body",children:[s.jsxs("p",{className:"qz-source",children:[[v,h&&T].filter(Boolean).join(", ")," (",ys(r),")"]}),s.jsx("h1",{className:"qz-question",children:s.jsx(_4,{text:X})}),E&&s.jsx("div",{className:"qz-passage",children:s.jsx(S1,{text:E})}),s.jsx("div",{role:"status",children:l&&s.jsx("p",{className:`qz-result ${q?"right":"wrong"}`,children:un()})}),r.type==="choice"&&s.jsx("div",{className:"qz-options",children:r.options.map((Y,V)=>{const U=B.get(V),vn=on(u===V,!!Y.correct);return s.jsxs("button",{type:"button",className:`qz-option ${vn}`,"aria-pressed":u===V,disabled:l,onClick:()=>y(V),children:[s.jsx("span",{className:"qz-num",children:V+1}),s.jsxs("span",{children:[l&&vn&&s.jsx("span",{className:"sr-only",children:vn==="right"?"정답 보기: ":"내가 고른 오답: "}),Y.text,l&&(U==null?void 0:U.type)==="ox"&&s.jsxs("span",{className:"qz-note",children:[en&&s.jsx("b",{className:U.correct?"true":"false",children:U.correct?"맞는 설명. ":"틀린 설명. "}),li(U.explanation)]})]})]},V)})}),r.type==="ox"&&s.jsx("div",{className:"qz-ox",children:[!0,!1].map(Y=>s.jsx("button",{type:"button",className:on(u===Y,r.correct===Y),"aria-pressed":u===Y,disabled:l,onClick:()=>y(Y),children:Y?"O":"X"},String(Y)))}),C.map((Y,V)=>{const U=f||Aa(D[V],Y,r.question);return s.jsxs("div",{className:`qz-blank ${l?U?"right":"wrong":""}`,children:[s.jsx("label",{htmlFor:`blank-${V}`,children:Y.label?`( ${Y.label} )`:"답"}),s.jsx("input",{id:`blank-${V}`,type:"text",autoComplete:"off",enterKeyHint:V+1<C.length?"next":"done",value:D[V],readOnly:l,onChange:vn=>y(D.map((ye,gn)=>gn===V?vn.target.value:ye))}),l&&s.jsx("p",{children:U&&!f?"맞았어요":`정답: ${Y.answer}`})]},V)}),C.length>0&&!l&&s.jsx("p",{className:"qz-hint",children:"띄어쓰기나 단위를 붙여 써도 맞은 것으로 채점해요."}),C.length>0&&l&&d&&!q&&u!==null&&s.jsx("button",{type:"button",className:"qz-link",onClick:d,children:"표현만 달라요, 맞은 것으로 하기"}),l&&Q&&s.jsxs("section",{className:"qz-explain",children:[s.jsx("h2",{children:"해설"}),s.jsx("p",{children:Q})]}),l&&$.length>0&&s.jsxs("section",{className:"qz-explain",children:[s.jsx("h2",{children:"하나씩 살펴보기"}),s.jsx("ul",{children:$.map(Y=>Y.type==="ox"&&s.jsxs("li",{children:[s.jsx("b",{className:Y.correct?"true":"false",children:Y.correct?"O":"X"}),s.jsxs("span",{children:[Y.question,s.jsx("span",{className:"qz-note",children:li(Y.explanation)})]})]},Y.id))})]}),l&&!Q&&i.length===0&&s.jsx("p",{className:"qz-hint",children:"아직 해설이 없는 문제예요."})]})}const T4=300;function j4(r){const i=Math.ceil(r);return`${Math.floor(i/60)}:${String(i%60).padStart(2,"0")}`}function N4({session:r,problems:i,onChange:u,onSubmitPart:l,onExit:f}){const{started:h,index:y,answers:d,remaining:q}=r,[X,E]=W.useState(!1),[v,T]=W.useState(!1),C=Pr[r.exam][r.part],D=W.useRef({onChange:u,onSubmitPart:l});W.useEffect(()=>{D.current={onChange:u,onSubmitPart:l}}),W.useEffect(()=>{if(!h)return;let tn=Date.now();const un=setInterval(()=>{const on=Date.now(),Y=document.hidden?0:Math.min(on-tn,3e3)/1e3;tn=on,Y>0&&D.current.onChange(V=>({...V,remaining:Math.max(0,V.remaining-Y)}))},1e3);return()=>clearInterval(un)},[h,r.part]);const B=h&&q<=0;if(W.useEffect(()=>{B&&(E(!1),T(!1),D.current.onSubmitPart())},[B]),W.useEffect(()=>{window.scrollTo(0,0)},[y,X,h]),!h)return s.jsxs("div",{className:"qz qz-panel",children:[s.jsxs("h1",{children:[n0(r)," ",C.name]}),s.jsxs("p",{children:[C.subjects.join(", "),s.jsx("br",{}),i.length,"문제, ",C.minutes,"분"]}),s.jsx("p",{className:"qz-hint",children:"다른 화면으로 가면 시간이 멈추고, 시간이 다 되면 자동으로 제출돼요. 채점은 마지막 교시를 낸 뒤에 해요."}),s.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>u(tn=>({...tn,started:!0})),children:[C.name," 시작하기"]}),s.jsx("button",{type:"button",className:"qz-btn",onClick:f,children:"나중에 하기"})]});const $=i[Math.min(y,i.length-1)],en=i.filter(tn=>!Wr(d[tn.id])).length,Q=tn=>{u(un=>({...un,index:tn})),E(!1),T(!1)};return s.jsxs("div",{className:"qz",children:[s.jsxs("header",{className:"qz-top",children:[s.jsxs("div",{children:[s.jsx("button",{type:"button",className:"qz-link",onClick:f,children:"나가기"}),s.jsxs("span",{children:[n0(r)," ",C.name]}),s.jsx("strong",{className:`mock-clock ${q<=T4?"low":""}`,role:"timer","aria-label":"남은 시간",children:j4(q)})]}),s.jsx("div",{className:"qz-bar",children:s.jsx("span",{style:{width:`${(i.length-en)/i.length*100}%`}})})]}),X?s.jsxs(s.Fragment,{children:[s.jsxs("main",{className:"qz-body",children:[s.jsx("h1",{className:"qz-question",children:en>0?`안 푼 문제가 ${en}개 있어요`:"모든 문제에 답했어요"}),C.subjects.map(tn=>{var un;return s.jsxs("section",{className:"sheet",children:[s.jsx("h2",{children:(un=Ir.find(on=>on.name===tn))==null?void 0:un.short}),s.jsx("div",{children:i.map((on,Y)=>{if(ar(on)!==tn)return null;const V=d[on.id],U=typeof V=="number"?V+1:Wr(V)?"씀":"";return s.jsxs("button",{type:"button",className:U?"filled":"","aria-current":on===$||void 0,"aria-label":`${on.no}번, ${U?"답함":"안 풂"}`,onClick:()=>Q(Y),children:[on.no,s.jsx("b",{children:U||"·"})]},on.id)})})]},tn)})]}),s.jsx("footer",{className:"qz-foot",children:v?s.jsxs("div",{className:"mock-confirm",role:"alert",children:[s.jsxs("p",{children:[en>0?`안 푼 ${en}문제는 틀린 것으로 채점돼요. `:"","제출하면 고칠 수 없어요."]}),s.jsxs("div",{children:[s.jsx("button",{type:"button",className:"qz-btn",onClick:()=>T(!1),children:"취소"},"cancel"),s.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>{T(!1),E(!1),l()},children:"제출하기"},"submit")]})]}):s.jsxs(s.Fragment,{children:[s.jsx("button",{type:"button",className:"qz-btn",onClick:()=>E(!1),children:"계속 풀기"},"back"),s.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>T(!0),children:[C.name," 끝내기"]},"ask")]})})]}):s.jsxs(s.Fragment,{children:[s.jsx(b1,{problem:$,answer:d[$.id]??null,showUnit:!1,onAnswer:tn=>u(un=>{const on={...un.answers};return typeof tn=="number"&&on[$.id]===tn?delete on[$.id]:on[$.id]=tn,{...un,answers:on}})},$.id),s.jsxs("footer",{className:"qz-foot",children:[s.jsx("button",{type:"button",className:"qz-btn",disabled:y===0,onClick:()=>Q(y-1),children:"이전"}),s.jsx("button",{type:"button",className:"qz-btn",onClick:()=>E(!0),children:"답안지"}),s.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>y+1<i.length?Q(y+1):E(!0),children:"다음"})]})]})]})}function C4({problem:r,showAnswer:i=!0}){return s.jsxs("div",{className:"problem-detail",children:[s.jsxs("div",{className:"detail-question",children:[s.jsx("strong",{children:"문제"}),s.jsx(S1,{text:r.question})]}),r.type==="choice"&&s.jsx("ol",{className:"options-list",children:r.options.map((u,l)=>s.jsxs("li",{className:i&&u.correct?"correct-option":"",children:[i&&u.correct&&s.jsx("span",{className:"correct-mark",children:"✓ "}),u.text]},l))}),r.type==="ox"&&i&&s.jsxs("p",{className:"ox-answer",children:["정답: ",s.jsx("strong",{children:r.correct?"O":"X"})]}),r.type==="short-answer"&&i&&s.jsxs("p",{className:"short-answer",children:["정답: ",s.jsx("strong",{children:r.answer})]}),i&&r.explanation&&s.jsxs("div",{className:"explanation",children:[s.jsx("strong",{children:"해설"}),s.jsx("p",{children:r.explanation})]}),r.reference&&s.jsxs("p",{className:"reference",children:["참조: ",r.reference]})]})}function M4({problems:r,wrongIds:i,onEdit:u,onDelete:l,onQuiz:f}){const[h,y]=W.useState(""),[d,q]=W.useState(""),[X,E]=W.useState(""),[v,T]=W.useState(!1),[C,D]=W.useState(""),[B,$]=W.useState(null),en=[...new Set(r.filter(U=>U.type!=="ox").map(U=>U.year))].sort((U,vn)=>vn.localeCompare(U)),Q=[...new Set(r.map(U=>He(U.reference).subject).filter(Boolean))].sort((U,vn)=>U.localeCompare(vn,"ko")),tn=[...new Set(r.map(U=>He(U.reference)).filter(U=>!d||U.subject===d).map(U=>U.unit).filter(Boolean))].sort((U,vn)=>U.localeCompare(vn,"ko"));function un(U){q(U),E("")}const on=r.filter(U=>U.type!=="ox"&&i.has(U.id)).length,Y=r.filter(U=>{const vn=He(U.reference);return!(U.type==="ox"||h&&U.year!==h||d&&vn.subject!==d||X&&vn.unit!==X||v&&!i.has(U.id)||C&&!U.question.includes(C)&&!U.reference.includes(C)&&!U.no.includes(C))}),V={choice:"5지선다",ox:"O/X","short-answer":"단답형"};return s.jsxs("div",{className:"problem-list",children:[s.jsxs("div",{className:"filters",children:[s.jsx("input",{type:"text",placeholder:"문제 검색...",value:C,onChange:U=>D(U.target.value),className:"search-input"}),s.jsxs("select",{value:h,onChange:U=>y(U.target.value),children:[s.jsx("option",{value:"",children:"전체 연도"}),en.map(U=>s.jsxs("option",{value:U,children:[U,"년"]},U))]}),s.jsxs("select",{value:d,onChange:U=>un(U.target.value),children:[s.jsx("option",{value:"",children:"전체 과목"}),Q.map(U=>s.jsx("option",{value:U,children:U},U))]}),s.jsxs("select",{value:X,onChange:U=>E(U.target.value),disabled:tn.length===0,children:[s.jsx("option",{value:"",children:"전체 단원"}),tn.map(U=>s.jsx("option",{value:U,children:U},U))]}),s.jsxs("button",{className:`btn-filter-wrong ${v?"active":""}`,onClick:()=>T(U=>!U),disabled:on===0,children:["오답만 (",on,")"]}),s.jsxs("span",{className:"count",children:[Y.length,"문제"]}),s.jsx("button",{className:"btn-quiz-filtered",disabled:Y.length===0,onClick:()=>{f(Y,d==="민법"||d==="공동주택시설개론"||d==="")},children:"검색 결과로 퀴즈"})]}),Y.length===0?s.jsx("p",{className:"empty",children:"문제가 없습니다."}):s.jsx("ul",{className:"problem-items",children:Y.map(U=>s.jsxs("li",{className:"problem-item",children:[s.jsxs("div",{className:"problem-header",onClick:()=>$(B===U.id?null:U.id),children:[s.jsxs("div",{className:"problem-meta",children:[s.jsxs("span",{className:"badge year",children:[U.year,"년"]}),s.jsx("span",{className:"badge type",children:V[U.type]}),s.jsxs("span",{className:"problem-no",children:["제",U.no,"번"]}),i.has(U.id)&&s.jsx("span",{className:"badge wrong",children:"오답"})]}),s.jsxs("p",{className:"problem-question-preview",children:[U.question.slice(0,80),U.question.length>80?"...":""]}),s.jsx("span",{className:"expand-icon",children:B===U.id?"▲":"▼"})]}),B===U.id&&s.jsxs("div",{className:"problem-expanded",children:[s.jsx(C4,{problem:U}),s.jsxs("div",{className:"problem-actions",children:[s.jsx("button",{className:"btn-edit",onClick:()=>u(U),children:"편집"}),s.jsx("button",{className:"btn-delete",onClick:()=>l(U.id),children:"삭제"})]})]})]},U.id))})]})}function z4(r){const i={year:"",no:"",type:"choice",question:"",reference:"",explanation:"",options:["","","","",""],correctOption:0,oxCorrect:!0,answer:""};if(!r)return i;const u={...i,year:r.year,no:r.no,type:r.type,question:r.question,reference:r.reference,explanation:r.explanation};return r.type==="choice"?(u.options=r.options.map(l=>l.text),u.correctOption=r.options.findIndex(l=>l.correct===!0)):r.type==="ox"?u.oxCorrect=r.correct:r.type==="short-answer"&&(u.answer=r.answer),u}function w4({initial:r,onSubmit:i,onCancel:u}){const[l,f]=W.useState(()=>z4(r)),[h,y]=W.useState([]);function d(T,C){f(D=>({...D,[T]:C}))}function q(T,C){const D=[...l.options];D[T]=C,f(B=>({...B,options:D}))}function X(){const T=[];return l.year.trim()||T.push("연도를 입력하세요."),l.no.trim()||T.push("문제번호를 입력하세요."),l.question.trim()||T.push("문제를 입력하세요."),l.type==="choice"&&l.options.some(C=>!C.trim())&&T.push("5개 보기를 모두 입력하세요."),l.type==="short-answer"&&!l.answer.trim()&&T.push("정답을 입력하세요."),y(T),T.length===0}function E(){const T={id:(r==null?void 0:r.id)??crypto.randomUUID(),year:l.year.trim(),no:l.no.trim(),question:l.question.trim(),reference:l.reference.trim(),explanation:l.explanation.trim()};if(l.type==="choice"){const C=l.options.map((D,B)=>({text:D.trim(),...B===l.correctOption?{correct:!0}:{}}));return{...T,type:"choice",options:C}}return l.type==="ox"?{...T,type:"ox",correct:l.oxCorrect}:{...T,type:"short-answer",answer:l.answer.trim()}}function v(T){T.preventDefault(),X()&&i(E())}return s.jsxs("form",{className:"problem-form",onSubmit:v,children:[s.jsx("h2",{children:r?"문제 편집":"문제 추가"}),h.length>0&&s.jsx("ul",{className:"form-errors",children:h.map((T,C)=>s.jsx("li",{children:T},C))}),s.jsxs("div",{className:"form-row",children:[s.jsxs("label",{children:["연도",s.jsx("input",{type:"text",placeholder:"예: 2023",value:l.year,onChange:T=>d("year",T.target.value)})]}),s.jsxs("label",{children:["문제번호",s.jsx("input",{type:"text",placeholder:"예: 1",value:l.no,onChange:T=>d("no",T.target.value)})]}),s.jsxs("label",{children:["유형",s.jsxs("select",{value:l.type,onChange:T=>d("type",T.target.value),children:[s.jsx("option",{value:"choice",children:"5지선다"}),s.jsx("option",{value:"ox",children:"O/X"}),s.jsx("option",{value:"short-answer",children:"단답형"})]})]})]}),s.jsxs("label",{className:"form-block",children:["문제 ",s.jsx("span",{className:"hint",children:"(markdown 지원)"}),s.jsx("textarea",{rows:3,value:l.question,onChange:T=>d("question",T.target.value),placeholder:"문제를 입력하세요..."})]}),l.type==="choice"&&s.jsxs("div",{className:"options-form",children:[s.jsx("p",{className:"form-label",children:"보기 (정답 선택)"}),l.options.map((T,C)=>s.jsxs("div",{className:"option-row",children:[s.jsx("input",{type:"radio",name:"correct",checked:l.correctOption===C,onChange:()=>d("correctOption",C)}),s.jsx("span",{className:"option-num",children:C+1}),s.jsx("input",{type:"text",value:T,onChange:D=>q(C,D.target.value),placeholder:`보기 ${C+1}`})]},C))]}),l.type==="ox"&&s.jsxs("div",{className:"ox-form",children:[s.jsx("p",{className:"form-label",children:"정답"}),s.jsxs("label",{children:[s.jsx("input",{type:"radio",checked:l.oxCorrect===!0,onChange:()=>d("oxCorrect",!0)}),"O (옳음)"]}),s.jsxs("label",{children:[s.jsx("input",{type:"radio",checked:l.oxCorrect===!1,onChange:()=>d("oxCorrect",!1)}),"X (틀림)"]})]}),l.type==="short-answer"&&s.jsxs("label",{className:"form-block",children:["정답",s.jsx("input",{type:"text",value:l.answer,onChange:T=>d("answer",T.target.value),placeholder:"정답을 입력하세요..."})]}),s.jsxs("label",{className:"form-block",children:["참조",s.jsx("input",{type:"text",value:l.reference,onChange:T=>d("reference",T.target.value),placeholder:"예: 공동주택관리법 제2조"})]}),s.jsxs("label",{className:"form-block",children:["해설 ",s.jsx("span",{className:"hint",children:"(markdown 지원)"}),s.jsx("textarea",{rows:4,value:l.explanation,onChange:T=>d("explanation",T.target.value),placeholder:"해설을 입력하세요..."})]}),s.jsxs("div",{className:"form-actions",children:[s.jsx("button",{type:"submit",className:"btn-primary",children:r?"저장":"추가"}),s.jsx("button",{type:"button",className:"btn-cancel",onClick:u,children:"취소"})]})]})}function R4({problem:r,oxNotes:i,answer:u,revealed:l,accepted:f,canAccept:h,isLast:y,onAnswer:d,onSubmit:q,onAccept:X,onRetry:E,onNext:v}){return s.jsxs("form",{className:"qz-form",onSubmit:T=>{T.preventDefault(),!l&&Wr(u)&&q(u)},children:[s.jsx(b1,{problem:r,oxNotes:i,answer:u,revealed:l,accepted:f,onAnswer:d,onAccept:h?X:void 0}),s.jsx("footer",{className:"qz-foot",children:l?s.jsxs(s.Fragment,{children:[s.jsx("button",{type:"button",className:"qz-btn",onClick:E,children:"다시 풀기"},"retry"),s.jsx("button",{type:"button",className:"qz-btn primary",onClick:v,children:y?"결과 보기":"다음 문제"},"next")]}):s.jsxs(s.Fragment,{children:[s.jsx("button",{type:"button",className:"qz-btn",onClick:()=>q(null),children:"모르겠어요"},"skip"),s.jsx("button",{type:"submit",className:"qz-btn primary",disabled:!Wr(u),children:"정답 확인"},"check")]})})]})}function D4(r){return/않은|아닌|틀린|잘못된|옳지/.test(r)}function U4(r){const i=D4(r.question);return r.options.map((u,l)=>({id:`${r.id}-ox-${l}`,year:r.year,no:`${r.no}-${l+1}`,type:"ox",question:u.text,reference:r.reference,explanation:`[원문] ${r.question}
+`);return u<0?{ask:i,passage:""}:{ask:i.slice(0,u),passage:i.slice(u).trim()}}function b1({problem:r,oxNotes:i=[],answer:u,revealed:l=!1,accepted:s=!1,showUnit:m=!0,onAnswer:y,onAccept:d}){const q=s||a0(r,u),{ask:X,passage:E}=N6(r.question),{subject:g,unit:T}=He(r.reference),M=r.type==="short-answer"?Xi(r.answer):[],R=Array.isArray(u)?u:M.map(()=>""),U=new Map(i.map(K=>[cf(K),K])),W=i.filter(K=>cf(K)<0),en=/옳|맞|틀린|잘못된/.test(r.question),G=li(r.explanation);function tn(){return r.type==="choice"?`정답은 ${r.options.findIndex(K=>K.correct)+1}번이에요`:r.type==="ox"?`정답은 ${r.correct?"O":"X"}예요`:M.length===1?"정답을 확인하세요":`${M.length}개 중 ${M.filter((K,Q)=>Aa(R[Q],K,r.question)).length}개 맞았어요`}function un(){return s?"맞은 것으로 처리했어요":q?"정답이에요":`${u===null?"":"오답, "}${tn()}`}function on(K,Q){return l?Q?"right":K?"wrong":"":K?"picked":""}return f.jsxs("main",{className:"qz-body",children:[f.jsxs("p",{className:"qz-source",children:[[g,m&&T].filter(Boolean).join(", ")," (",yf(r),")"]}),f.jsx("h1",{className:"qz-question",children:f.jsx(T6,{text:X})}),E&&f.jsx("div",{className:"qz-passage",children:f.jsx(S1,{text:E})}),f.jsx("div",{role:"status",children:l&&f.jsx("p",{className:`qz-result ${q?"right":"wrong"}`,children:un()})}),r.type==="choice"&&f.jsx("div",{className:"qz-options",children:r.options.map((K,Q)=>{const B=U.get(Q),gn=on(u===Q,!!K.correct);return f.jsxs("button",{type:"button",className:`qz-option ${gn}`,"aria-pressed":u===Q,disabled:l,onClick:()=>y(Q),children:[f.jsx("span",{className:"qz-num",children:Q+1}),f.jsxs("span",{children:[l&&gn&&f.jsx("span",{className:"sr-only",children:gn==="right"?"정답 보기: ":"내가 고른 오답: "}),K.text,l&&(B==null?void 0:B.type)==="ox"&&f.jsxs("span",{className:"qz-note",children:[en&&f.jsx("b",{className:B.correct?"true":"false",children:B.correct?"맞는 설명. ":"틀린 설명. "}),li(B.explanation)]})]})]},Q)})}),r.type==="ox"&&f.jsx("div",{className:"qz-ox",children:[!0,!1].map(K=>f.jsx("button",{type:"button",className:on(u===K,r.correct===K),"aria-pressed":u===K,disabled:l,onClick:()=>y(K),children:K?"O":"X"},String(K)))}),M.map((K,Q)=>{const B=s||Aa(R[Q],K,r.question);return f.jsxs("div",{className:`qz-blank ${l?B?"right":"wrong":""}`,children:[f.jsx("label",{htmlFor:`blank-${Q}`,children:K.label?`( ${K.label} )`:"답"}),f.jsx("input",{id:`blank-${Q}`,type:"text",autoComplete:"off",enterKeyHint:Q+1<M.length?"next":"done",value:R[Q],readOnly:l,onChange:gn=>y(R.map((ye,vn)=>vn===Q?gn.target.value:ye))}),l&&f.jsx("p",{children:B&&!s?"맞았어요":`정답: ${K.answer}`})]},Q)}),M.length>0&&!l&&f.jsx("p",{className:"qz-hint",children:"띄어쓰기나 단위를 붙여 써도 맞은 것으로 채점해요."}),M.length>0&&l&&d&&!q&&u!==null&&f.jsx("button",{type:"button",className:"qz-link",onClick:d,children:"표현만 달라요, 맞은 것으로 하기"}),l&&G&&f.jsxs("section",{className:"qz-explain",children:[f.jsx("h2",{children:"해설"}),f.jsx("p",{children:G})]}),l&&W.length>0&&f.jsxs("section",{className:"qz-explain",children:[f.jsx("h2",{children:"하나씩 살펴보기"}),f.jsx("ul",{children:W.map(K=>K.type==="ox"&&f.jsxs("li",{children:[f.jsx("b",{className:K.correct?"true":"false",children:K.correct?"O":"X"}),f.jsxs("span",{children:[K.question,f.jsx("span",{className:"qz-note",children:li(K.explanation)})]})]},K.id))})]}),l&&!G&&i.length===0&&f.jsx("p",{className:"qz-hint",children:"아직 해설이 없는 문제예요."})]})}const j6=300;function M6(r){const i=Math.ceil(r);return`${Math.floor(i/60)}:${String(i%60).padStart(2,"0")}`}function C6({session:r,problems:i,onChange:u,onSubmitPart:l,onExit:s}){const{started:m,index:y,answers:d,remaining:q}=r,[X,E]=$.useState(!1),[g,T]=$.useState(!1),M=Pr[r.exam][r.part],R=$.useRef({onChange:u,onSubmitPart:l});$.useEffect(()=>{R.current={onChange:u,onSubmitPart:l}}),$.useEffect(()=>{if(!m)return;let tn=Date.now();const un=setInterval(()=>{const on=Date.now(),K=document.hidden?0:Math.min(on-tn,3e3)/1e3;tn=on,K>0&&R.current.onChange(Q=>({...Q,remaining:Math.max(0,Q.remaining-K)}))},1e3);return()=>clearInterval(un)},[m,r.part]);const U=m&&q<=0;if($.useEffect(()=>{U&&(E(!1),T(!1),R.current.onSubmitPart())},[U]),$.useEffect(()=>{window.scrollTo(0,0)},[y,X,m]),!m)return f.jsxs("div",{className:"qz qz-panel",children:[f.jsxs("h1",{children:[n0(r)," ",M.name]}),f.jsxs("p",{children:[M.subjects.join(", "),f.jsx("br",{}),i.length,"문제, ",M.minutes,"분"]}),f.jsx("p",{className:"qz-hint",children:"다른 화면으로 가면 시간이 멈추고, 시간이 다 되면 자동으로 제출돼요. 채점은 마지막 교시를 낸 뒤에 해요."}),f.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>u(tn=>({...tn,started:!0})),children:[M.name," 시작하기"]}),f.jsx("button",{type:"button",className:"qz-btn",onClick:s,children:"나중에 하기"})]});const W=i[Math.min(y,i.length-1)],en=i.filter(tn=>!$r(d[tn.id])).length,G=tn=>{u(un=>({...un,index:tn})),E(!1),T(!1)};return f.jsxs("div",{className:"qz",children:[f.jsxs("header",{className:"qz-top",children:[f.jsxs("div",{children:[f.jsx("button",{type:"button",className:"qz-link",onClick:s,children:"나가기"}),f.jsxs("span",{children:[n0(r)," ",M.name]}),f.jsx("strong",{className:`mock-clock ${q<=j6?"low":""}`,role:"timer","aria-label":"남은 시간",children:M6(q)})]}),f.jsx("div",{className:"qz-bar",children:f.jsx("span",{style:{width:`${(i.length-en)/i.length*100}%`}})})]}),X?f.jsxs(f.Fragment,{children:[f.jsxs("main",{className:"qz-body",children:[f.jsx("h1",{className:"qz-question",children:en>0?`안 푼 문제가 ${en}개 있어요`:"모든 문제에 답했어요"}),M.subjects.map(tn=>{var un;return f.jsxs("section",{className:"sheet",children:[f.jsx("h2",{children:(un=Ir.find(on=>on.name===tn))==null?void 0:un.short}),f.jsx("div",{children:i.map((on,K)=>{if(ar(on)!==tn)return null;const Q=d[on.id],B=typeof Q=="number"?Q+1:$r(Q)?"씀":"";return f.jsxs("button",{type:"button",className:B?"filled":"","aria-current":on===W||void 0,"aria-label":`${on.no}번, ${B?"답함":"안 풂"}`,onClick:()=>G(K),children:[on.no,f.jsx("b",{children:B||"·"})]},on.id)})})]},tn)})]}),f.jsx("footer",{className:"qz-foot",children:g?f.jsxs("div",{className:"mock-confirm",role:"alert",children:[f.jsxs("p",{children:[en>0?`안 푼 ${en}문제는 틀린 것으로 채점돼요. `:"","제출하면 고칠 수 없어요."]}),f.jsxs("div",{children:[f.jsx("button",{type:"button",className:"qz-btn",onClick:()=>T(!1),children:"취소"},"cancel"),f.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>{T(!1),E(!1),l()},children:"제출하기"},"submit")]})]}):f.jsxs(f.Fragment,{children:[f.jsx("button",{type:"button",className:"qz-btn",onClick:()=>E(!1),children:"계속 풀기"},"back"),f.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>T(!0),children:[M.name," 끝내기"]},"ask")]})})]}):f.jsxs(f.Fragment,{children:[f.jsx(b1,{problem:W,answer:d[W.id]??null,showUnit:!1,onAnswer:tn=>u(un=>{const on={...un.answers};return typeof tn=="number"&&on[W.id]===tn?delete on[W.id]:on[W.id]=tn,{...un,answers:on}})},W.id),f.jsxs("footer",{className:"qz-foot",children:[f.jsx("button",{type:"button",className:"qz-btn",disabled:y===0,onClick:()=>G(y-1),children:"이전"}),f.jsx("button",{type:"button",className:"qz-btn",onClick:()=>E(!0),children:"답안지"}),f.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>y+1<i.length?G(y+1):E(!0),children:"다음"})]})]})]})}function z6({problem:r,showAnswer:i=!0}){return f.jsxs("div",{className:"problem-detail",children:[f.jsxs("div",{className:"detail-question",children:[f.jsx("strong",{children:"문제"}),f.jsx(S1,{text:r.question})]}),r.type==="choice"&&f.jsx("ol",{className:"options-list",children:r.options.map((u,l)=>f.jsxs("li",{className:i&&u.correct?"correct-option":"",children:[i&&u.correct&&f.jsx("span",{className:"correct-mark",children:"✓ "}),u.text]},l))}),r.type==="ox"&&i&&f.jsxs("p",{className:"ox-answer",children:["정답: ",f.jsx("strong",{children:r.correct?"O":"X"})]}),r.type==="short-answer"&&i&&f.jsxs("p",{className:"short-answer",children:["정답: ",f.jsx("strong",{children:r.answer})]}),i&&r.explanation&&f.jsxs("div",{className:"explanation",children:[f.jsx("strong",{children:"해설"}),f.jsx("p",{children:r.explanation})]}),r.reference&&f.jsxs("p",{className:"reference",children:["참조: ",r.reference]})]})}function w6({problems:r,wrongIds:i,onEdit:u,onDelete:l,onQuiz:s}){const[m,y]=$.useState(""),[d,q]=$.useState(""),[X,E]=$.useState(""),[g,T]=$.useState(!1),[M,R]=$.useState(""),[U,W]=$.useState(null),en=[...new Set(r.filter(B=>B.type!=="ox").map(B=>B.year))].sort((B,gn)=>gn.localeCompare(B)),G=[...new Set(r.map(B=>He(B.reference).subject).filter(Boolean))].sort((B,gn)=>B.localeCompare(gn,"ko")),tn=[...new Set(r.map(B=>He(B.reference)).filter(B=>!d||B.subject===d).map(B=>B.unit).filter(Boolean))].sort((B,gn)=>B.localeCompare(gn,"ko"));function un(B){q(B),E("")}const on=r.filter(B=>B.type!=="ox"&&i.has(B.id)).length,K=r.filter(B=>{const gn=He(B.reference);return!(B.type==="ox"||m&&B.year!==m||d&&gn.subject!==d||X&&gn.unit!==X||g&&!i.has(B.id)||M&&!B.question.includes(M)&&!B.reference.includes(M)&&!B.no.includes(M))}),Q={choice:"5지선다",ox:"O/X","short-answer":"단답형"};return f.jsxs("div",{className:"problem-list",children:[f.jsxs("div",{className:"filters",children:[f.jsx("input",{type:"text",placeholder:"문제 검색...",value:M,onChange:B=>R(B.target.value),className:"search-input"}),f.jsxs("select",{value:m,onChange:B=>y(B.target.value),children:[f.jsx("option",{value:"",children:"전체 연도"}),en.map(B=>f.jsxs("option",{value:B,children:[B,"년"]},B))]}),f.jsxs("select",{value:d,onChange:B=>un(B.target.value),children:[f.jsx("option",{value:"",children:"전체 과목"}),G.map(B=>f.jsx("option",{value:B,children:B},B))]}),f.jsxs("select",{value:X,onChange:B=>E(B.target.value),disabled:tn.length===0,children:[f.jsx("option",{value:"",children:"전체 단원"}),tn.map(B=>f.jsx("option",{value:B,children:B},B))]}),f.jsxs("button",{className:`btn-filter-wrong ${g?"active":""}`,onClick:()=>T(B=>!B),disabled:on===0,children:["오답만 (",on,")"]}),f.jsxs("span",{className:"count",children:[K.length,"문제"]}),f.jsx("button",{className:"btn-quiz-filtered",disabled:K.length===0,onClick:()=>{s(K,d==="민법"||d==="공동주택시설개론"||d==="")},children:"검색 결과로 퀴즈"})]}),K.length===0?f.jsx("p",{className:"empty",children:"문제가 없습니다."}):f.jsx("ul",{className:"problem-items",children:K.map(B=>f.jsxs("li",{className:"problem-item",children:[f.jsxs("div",{className:"problem-header",onClick:()=>W(U===B.id?null:B.id),children:[f.jsxs("div",{className:"problem-meta",children:[f.jsxs("span",{className:"badge year",children:[B.year,"년"]}),f.jsx("span",{className:"badge type",children:Q[B.type]}),f.jsxs("span",{className:"problem-no",children:["제",B.no,"번"]}),i.has(B.id)&&f.jsx("span",{className:"badge wrong",children:"오답"})]}),f.jsxs("p",{className:"problem-question-preview",children:[B.question.slice(0,80),B.question.length>80?"...":""]}),f.jsx("span",{className:"expand-icon",children:U===B.id?"▲":"▼"})]}),U===B.id&&f.jsxs("div",{className:"problem-expanded",children:[f.jsx(z6,{problem:B}),f.jsxs("div",{className:"problem-actions",children:[f.jsx("button",{className:"btn-edit",onClick:()=>u(B),children:"편집"}),f.jsx("button",{className:"btn-delete",onClick:()=>l(B.id),children:"삭제"})]})]})]},B.id))})]})}function D6(r){const i={year:"",no:"",type:"choice",question:"",reference:"",explanation:"",options:["","","","",""],correctOption:0,oxCorrect:!0,answer:""};if(!r)return i;const u={...i,year:r.year,no:r.no,type:r.type,question:r.question,reference:r.reference,explanation:r.explanation};return r.type==="choice"?(u.options=r.options.map(l=>l.text),u.correctOption=r.options.findIndex(l=>l.correct===!0)):r.type==="ox"?u.oxCorrect=r.correct:r.type==="short-answer"&&(u.answer=r.answer),u}function R6({initial:r,onSubmit:i,onCancel:u}){const[l,s]=$.useState(()=>D6(r)),[m,y]=$.useState([]);function d(T,M){s(R=>({...R,[T]:M}))}function q(T,M){const R=[...l.options];R[T]=M,s(U=>({...U,options:R}))}function X(){const T=[];return l.year.trim()||T.push("연도를 입력하세요."),l.no.trim()||T.push("문제번호를 입력하세요."),l.question.trim()||T.push("문제를 입력하세요."),l.type==="choice"&&l.options.some(M=>!M.trim())&&T.push("5개 보기를 모두 입력하세요."),l.type==="short-answer"&&!l.answer.trim()&&T.push("정답을 입력하세요."),y(T),T.length===0}function E(){const T={id:(r==null?void 0:r.id)??crypto.randomUUID(),year:l.year.trim(),no:l.no.trim(),question:l.question.trim(),reference:l.reference.trim(),explanation:l.explanation.trim()};if(l.type==="choice"){const M=l.options.map((R,U)=>({text:R.trim(),...U===l.correctOption?{correct:!0}:{}}));return{...T,type:"choice",options:M}}return l.type==="ox"?{...T,type:"ox",correct:l.oxCorrect}:{...T,type:"short-answer",answer:l.answer.trim()}}function g(T){T.preventDefault(),X()&&i(E())}return f.jsxs("form",{className:"problem-form",onSubmit:g,children:[f.jsx("h2",{children:r?"문제 편집":"문제 추가"}),m.length>0&&f.jsx("ul",{className:"form-errors",children:m.map((T,M)=>f.jsx("li",{children:T},M))}),f.jsxs("div",{className:"form-row",children:[f.jsxs("label",{children:["연도",f.jsx("input",{type:"text",placeholder:"예: 2023",value:l.year,onChange:T=>d("year",T.target.value)})]}),f.jsxs("label",{children:["문제번호",f.jsx("input",{type:"text",placeholder:"예: 1",value:l.no,onChange:T=>d("no",T.target.value)})]}),f.jsxs("label",{children:["유형",f.jsxs("select",{value:l.type,onChange:T=>d("type",T.target.value),children:[f.jsx("option",{value:"choice",children:"5지선다"}),f.jsx("option",{value:"ox",children:"O/X"}),f.jsx("option",{value:"short-answer",children:"단답형"})]})]})]}),f.jsxs("label",{className:"form-block",children:["문제 ",f.jsx("span",{className:"hint",children:"(markdown 지원)"}),f.jsx("textarea",{rows:3,value:l.question,onChange:T=>d("question",T.target.value),placeholder:"문제를 입력하세요..."})]}),l.type==="choice"&&f.jsxs("div",{className:"options-form",children:[f.jsx("p",{className:"form-label",children:"보기 (정답 선택)"}),l.options.map((T,M)=>f.jsxs("div",{className:"option-row",children:[f.jsx("input",{type:"radio",name:"correct",checked:l.correctOption===M,onChange:()=>d("correctOption",M)}),f.jsx("span",{className:"option-num",children:M+1}),f.jsx("input",{type:"text",value:T,onChange:R=>q(M,R.target.value),placeholder:`보기 ${M+1}`})]},M))]}),l.type==="ox"&&f.jsxs("div",{className:"ox-form",children:[f.jsx("p",{className:"form-label",children:"정답"}),f.jsxs("label",{children:[f.jsx("input",{type:"radio",checked:l.oxCorrect===!0,onChange:()=>d("oxCorrect",!0)}),"O (옳음)"]}),f.jsxs("label",{children:[f.jsx("input",{type:"radio",checked:l.oxCorrect===!1,onChange:()=>d("oxCorrect",!1)}),"X (틀림)"]})]}),l.type==="short-answer"&&f.jsxs("label",{className:"form-block",children:["정답",f.jsx("input",{type:"text",value:l.answer,onChange:T=>d("answer",T.target.value),placeholder:"정답을 입력하세요..."})]}),f.jsxs("label",{className:"form-block",children:["참조",f.jsx("input",{type:"text",value:l.reference,onChange:T=>d("reference",T.target.value),placeholder:"예: 공동주택관리법 제2조"})]}),f.jsxs("label",{className:"form-block",children:["해설 ",f.jsx("span",{className:"hint",children:"(markdown 지원)"}),f.jsx("textarea",{rows:4,value:l.explanation,onChange:T=>d("explanation",T.target.value),placeholder:"해설을 입력하세요..."})]}),f.jsxs("div",{className:"form-actions",children:[f.jsx("button",{type:"submit",className:"btn-primary",children:r?"저장":"추가"}),f.jsx("button",{type:"button",className:"btn-cancel",onClick:u,children:"취소"})]})]})}function B6({problem:r,oxNotes:i,answer:u,revealed:l,accepted:s,canAccept:m,isLast:y,onAnswer:d,onSubmit:q,onAccept:X,onRetry:E,onNext:g}){return f.jsxs("form",{className:"qz-form",onSubmit:T=>{T.preventDefault(),!l&&$r(u)&&q(u)},children:[f.jsx(b1,{problem:r,oxNotes:i,answer:u,revealed:l,accepted:s,onAnswer:d,onAccept:m?X:void 0}),f.jsx("footer",{className:"qz-foot",children:l?f.jsxs(f.Fragment,{children:[f.jsx("button",{type:"button",className:"qz-btn",onClick:E,children:"다시 풀기"},"retry"),f.jsx("button",{type:"button",className:"qz-btn primary",onClick:g,children:y?"결과 보기":"다음 문제"},"next")]}):f.jsxs(f.Fragment,{children:[f.jsx("button",{type:"button",className:"qz-btn",onClick:()=>q(null),children:"모르겠어요"},"skip"),f.jsx("button",{type:"submit",className:"qz-btn primary",disabled:!$r(u),children:"정답 확인"},"check")]})})]})}function U6(r){return/않은|아닌|틀린|잘못된|옳지/.test(r)}function H6(r){const i=U6(r.question);return r.options.map((u,l)=>({id:`${r.id}-ox-${l}`,year:r.year,no:`${r.no}-${l+1}`,type:"ox",question:u.text,reference:r.reference,explanation:`[원문] ${r.question}
 
-${r.explanation??""}`.trim(),correct:i?!u.correct:!!u.correct}))}function B4(r){return r.options.every(i=>/^[ㄱ-ㅎ,\s]+$/.test(i.text.trim()))}function ls(r){return r.type==="choice"&&!B4(r)&&r.reference.includes("민법")&&/않은|아닌|틀린|잘못된|옳지|옳은/.test(r.question)}function H4({problems:r,oxByParent:i,oxParentIds:u,isMinjub:l,shuffle:f,progress:h,onRecord:y,onExit:d,onRetryWrong:q}){const X=l?r.filter(G=>i.has(G.id)||ls(G)).length:0,[E,v]=W.useState(X===0),[T,C]=W.useState(!1),D=W.useMemo(()=>{if(!E)return[];const G=[];for(const J of r){const rn=T?i.get(J.id)??(ls(J)?U4(J):void 0):void 0;rn?G.push(...rn.map(mn=>({problem:mn,sourceId:J.id,recordId:J.id}))):G.push({problem:J,sourceId:J.id,recordId:u.get(J.id)??J.id})}return f?G.sort(()=>Math.random()-.5):G},[E,T,r,i,u,f]),[B,$]=W.useState(0),[en,Q]=W.useState(null),[tn,un]=W.useState(!1),[on,Y]=W.useState(null),[V,U]=W.useState(),[vn,ye]=W.useState(!1),[gn,zn]=W.useState(0),[oe,ae]=W.useState([]),[Pn,M]=W.useState(!1),H=W.useRef(null);W.useEffect(()=>{var G;window.scrollTo(0,0),(G=H.current)==null||G.focus({preventScroll:!0})},[B,tn,Pn,E]);const F=D[B],xn=D.length;if(!E)return s.jsxs("div",{className:"qz qz-panel",ref:H,tabIndex:-1,children:[s.jsx("h1",{children:"어떻게 풀까요?"}),s.jsxs("label",{className:"qz-check",children:[s.jsx("input",{type:"checkbox",checked:T,onChange:G=>C(G.target.checked)}),s.jsxs("span",{children:[s.jsx("strong",{children:"보기를 하나씩 O/X로 풀기"}),s.jsxs("small",{children:[X,"문제의 보기를 각각 O/X 문제로 바꿉니다"]})]})]}),s.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>v(!0),children:"시작하기"}),s.jsx("button",{type:"button",className:"qz-btn",onClick:d,children:"취소"})]});function qn(G,J){const rn=F.recordId!==F.problem.id;y(F.problem.id,F.recordId,qs(G,J,$r(),rn))}function m(G){if(Q(G),un(!0),on!==null)return;const J=a0(F.problem,G),rn=h[F.recordId];Y(J),U(rn),qn(rn,J),J?zn(gn+1):ae([...oe,F])}function N(){ae(oe.filter(G=>G!==F)),Y(!0),ye(!0),zn(gn+1),qn(V,!0)}function L(){Q(null),un(!1),ye(!1)}function K(){if(B+1>=xn){M(!0);return}L(),Y(null),$(B+1)}if(Pn){const G=new Set(oe.map(rn=>rn.sourceId)),J=r.filter(rn=>G.has(rn.id));return s.jsxs("div",{className:"qz qz-panel",ref:H,tabIndex:-1,children:[s.jsxs("h1",{children:[xn,"문제 중 ",gn,"문제 맞혔어요"]}),s.jsxs("p",{className:"qz-score",children:[Math.round(gn/xn*100),"점"]}),oe.length>0&&s.jsx("p",{children:"틀린 문제는 내일 오답 복습에 다시 나와요."}),J.length>0&&s.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>q(J),children:["틀린 ",J.length,"문제 다시 풀기"]}),s.jsx("button",{type:"button",className:"qz-btn",onClick:d,children:"돌아가기"})]})}return s.jsxs("div",{className:"qz",ref:H,tabIndex:-1,children:[s.jsxs("header",{className:"qz-top",children:[s.jsxs("div",{children:[s.jsx("button",{type:"button",className:"qz-link",onClick:d,children:"그만하기"}),s.jsxs("span",{children:[B+1," / ",xn]})]}),s.jsx("div",{className:"qz-bar",children:s.jsx("span",{style:{width:`${(B+1)/xn*100}%`}})})]}),s.jsx(R4,{problem:F.problem,oxNotes:i.get(F.problem.id)??[],answer:en,revealed:tn,accepted:vn,canAccept:on===!1,isLast:B+1>=xn,onAnswer:Q,onSubmit:m,onAccept:N,onRetry:L,onNext:K},F.problem.id)]})}const L4=2,Y4=10;function K4({problems:r,progress:i,today:u,onStart:l}){const f=vi(r,i,u),y=r.filter(v=>pi(i[v.id])).map(v=>fs(u,i[v.id].due)),d=[{label:"내일",count:y.filter(v=>v===1).length},{label:"2~3일 뒤",count:y.filter(v=>v===2||v===3).length},{label:"4일 뒤부터",count:y.filter(v=>v>3).length},{label:"다 외움",count:r.filter(v=>l3(i[v.id])).length,done:!0}],q=Math.max(1,...d.map(v=>v.count)),X=r.filter(v=>pi(i[v.id])&&i[v.id].wrongCount>=L4).sort((v,T)=>i[T.id].wrongCount-i[v.id].wrongCount).slice(0,Y4),E=d.every(v=>v.count===0)&&f.length===0;return s.jsxs("div",{className:"page",children:[s.jsxs("header",{className:"hero",children:[s.jsx("h1",{children:f.length>0?`오늘 복습할 문제 ${f.length}개`:E?"아직 틀린 문제가 없어요":"오늘 복습은 끝났어요"}),s.jsx("p",{children:E?"문제를 풀다 틀리면 여기에 모여요.":"맞히면 3일, 7일 뒤에 다시 나오고, 틀리면 내일 다시 나와요."}),f.length>0&&s.jsx("button",{type:"button",className:"big-btn light",onClick:()=>l(f),children:"복습 시작하기"})]}),!E&&s.jsxs("main",{className:"page-body",children:[s.jsx("h2",{children:"다음에 나올 때"}),s.jsx("dl",{className:"bars",children:d.map(v=>s.jsxs("div",{children:[s.jsx("dt",{children:v.label}),s.jsxs("dd",{children:[s.jsx("span",{className:"bar",children:s.jsx("span",{className:v.done?"done":"",style:{width:`${v.count/q*100}%`}})}),s.jsx("b",{children:v.count})]})]},v.label))}),X.length>0&&s.jsxs(s.Fragment,{children:[s.jsx("h2",{children:"자주 틀리는 문제"}),s.jsx("ul",{className:"frequent",children:X.map(v=>s.jsx("li",{children:s.jsxs("button",{type:"button",onClick:()=>l([v]),children:[s.jsxs("span",{children:[s.jsx("strong",{children:v.question.trim().split(`
-`)[0]}),s.jsxs("small",{children:[He(v.reference).subject," ",ys(v)]})]}),s.jsxs("b",{children:[i[v.id].wrongCount,"번 틀림"]})]})},v.id))})]})]})]})}const or=50,us=10,ui=250,xs=10;function G4({scores:r}){const i=r.map(u=>`${u.short} ${u.score===null?"점수 없음":`${u.score}점`}`).join(", ");return s.jsxs("svg",{className:"skyline",viewBox:"0 12 390 290",role:"img","aria-label":`과목별 예상 점수. ${i}. 과락 ${ut}점, 평균 ${Re}점`,children:[s.jsx("defs",{children:[["off","#0d5358"],["on","#ffe27a"]].map(([u,l])=>s.jsx("pattern",{id:`win-${u}`,width:"12.5",height:xs,patternUnits:"userSpaceOnUse",children:s.jsx("rect",{x:"3",y:"2.5",width:"6.5",height:"5.5",fill:l})},u))}),r.map((u,l)=>{const f=14+l*(or+us)+(u.exam===2?us:0),h=Math.round((u.score??0)/5)*xs;return s.jsxs("g",{transform:`translate(${f} ${ui-200})`,children:[s.jsx("rect",{x:"16",y:"-8",width:"18",height:"8",fill:"#2f8084"}),s.jsx("rect",{width:or,height:"200",fill:"#25757a"}),s.jsx("rect",{x:or-6,width:"6",height:"200",fill:"#1b6266"}),s.jsx("rect",{width:or,height:"200",fill:"url(#win-off)"}),s.jsx("rect",{y:200-h,width:or,height:h,fill:"url(#win-on)"}),s.jsx("text",{className:"score",x:or/2,y:"-14",style:u.score!==null&&u.score<ut?{fill:"#ffb39e"}:void 0,children:u.score??"–"}),s.jsx("text",{className:"name",x:or/2,y:"220",children:u.short})]},u.name)}),s.jsx("rect",{y:ui,width:"390",height:"2",fill:"#2f8084"}),[[Re,"평균"],[ut,"과락"]].map(([u,l])=>s.jsxs("g",{transform:`translate(0 ${ui-u*2})`,children:[s.jsx("path",{d:"M0 0H390",stroke:"#fff",strokeWidth:"1.5",strokeDasharray:"5 4"}),s.jsx("rect",{x:"330",y:"-11",width:"60",height:"22",fill:"#fff"}),s.jsxs("text",{className:"line",x:"360",y:"5",children:[l," ",u]})]},u)),s.jsx("text",{className:"exam",x:"99",y:"291",children:"1차 시험"}),s.jsx("text",{className:"exam",x:"259",y:"291",children:"2차 시험"})]})}const Q4={1:"2027-06-26",2:"2027-09-18"};function V4(r,i){const u=i.filter(y=>y.exam===r),l=u.filter(y=>y.score===null);if(l.length>0)return{title:`${r}차 예상 점수를 알아볼까요?`,detail:`${l.map(y=>`${y.short} ${ds-y.answered}문제`).join(", ")}만 더 풀면 나와요`};const f=u.filter(y=>y.score<ut);if(f.length>0)return{title:`${f.map(y=>y.short).join(", ")} 과락을 먼저 막아야 해요`,detail:`한 과목이라도 ${ut}점이 안 되면 불합격이에요`};const h=u.reduce((y,d)=>y+d.score,0)/u.length;return h<Re?{title:`${r}차 합격선까지 평균 ${Math.ceil(Re-h)}점 모자라요`,detail:`지금 예상 평균은 ${Math.floor(h)}점이에요`}:{title:`${r}차 합격선 ${Re}점을 넘었어요`,detail:r===1?`지금 예상 평균은 ${Math.floor(h)}점이에요`:"2차는 상대평가라 더 높을수록 안전해요"}}function Z4(r){const[,i,u]=r.split("-").map(Number);return`${i}월 ${u}일`}function F4({problems:r,progress:i,plan:u,settings:l,today:f,onSettingsChange:h,onStart:y,onMore:d}){const[q,X]=W.useState(!1),E=Os(r,i),{title:v,detail:T}=V4(l.exam,E),C=l.date??Q4[l.exam],D=fs(f,C),B=new Set(r.map(Q=>Q.id)),$=new Set(u.done),en=m3(u,r);return s.jsxs("div",{className:"page",children:[s.jsxs("header",{className:"hero",children:[s.jsxs("div",{className:"hero-top",children:[s.jsxs("strong",{children:[l.exam,"차 시험",D>0?` D-${D}`:D===0?" 오늘":""]}),s.jsx("button",{type:"button",className:"text-btn","aria-expanded":q,onClick:()=>X(!q),children:q?"닫기":D<0?"시험일 정하기":`${l.date?"시험일":"예상일"} ${Z4(C)} 바꾸기`})]}),q&&s.jsxs("div",{className:"exam-form",children:[s.jsx("label",{htmlFor:"exam",children:"준비하는 시험"}),s.jsxs("select",{id:"exam",value:l.exam,onChange:Q=>h({exam:Number(Q.target.value),date:null}),children:[s.jsx("option",{value:1,children:"1차 시험"}),s.jsx("option",{value:2,children:"2차 시험"})]}),s.jsx("label",{htmlFor:"exam-date",children:"시험일"}),s.jsx("input",{id:"exam-date",type:"date",value:C,min:f,onChange:Q=>h({...l,date:Q.target.value||null})})]}),s.jsx("h1",{children:v}),s.jsx("p",{children:T}),s.jsx(G4,{scores:E})]}),s.jsxs("main",{className:"page-body",children:[s.jsx("h2",{children:en.length>0?`오늘 할 공부, 약 ${q3(en)}분`:"오늘 공부를 모두 마쳤어요"}),s.jsx("ul",{className:"tasks",children:u.tasks.map((Q,tn)=>{const un=Q.ids.filter(Y=>B.has(Y)),on=un.filter(Y=>$.has(Y)).length;return s.jsxs("li",{children:[s.jsxs("span",{children:[s.jsx("strong",{children:Q.title}),s.jsx("small",{children:Q.description})]}),s.jsx("b",{children:on===0?`${un.length}문제`:on===un.length?"완료":`${on}/${un.length}`})]},tn)})}),en.length>0?s.jsx("button",{type:"button",className:"big-btn",onClick:()=>y(en),children:u.done.length>0?"이어서 풀기":"시작하기"}):s.jsx("button",{type:"button",className:"big-btn",onClick:d,children:"더 풀기"})]})]})}function k4({problems:r,onImport:i}){const u=W.useRef(null),[l,f]=W.useState(null),[h,y]=W.useState("merge");function d(E){var C;const v=(C=E.target.files)==null?void 0:C[0];if(!v)return;const T=new FileReader;T.onload=D=>{var $;const B=($=D.target)==null?void 0:$.result;f(p1(B))},T.readAsText(v,"utf-8")}function q(){!l||l.problems.length===0||(i(l.problems,h),f(null),u.current&&(u.current.value=""))}function X(){const E=t4(r),v=new Blob([E],{type:"text/yaml;charset=utf-8"}),T=URL.createObjectURL(v),C=document.createElement("a");C.href=T,C.download="problems.yaml",C.click(),URL.revokeObjectURL(T)}return s.jsxs("div",{className:"yaml-panel",children:[s.jsxs("div",{className:"yaml-section",children:[s.jsx("h3",{children:"YAML 가져오기"}),s.jsxs("div",{className:"import-row",children:[s.jsx("input",{ref:u,type:"file",accept:".yaml,.yml",onChange:d,className:"file-input"}),s.jsxs("label",{className:"mode-label",children:[s.jsx("input",{type:"radio",value:"merge",checked:h==="merge",onChange:()=>y("merge")}),"기존 문제에 추가"]}),s.jsxs("label",{className:"mode-label",children:[s.jsx("input",{type:"radio",value:"replace",checked:h==="replace",onChange:()=>y("replace")}),"전체 교체"]})]}),l&&s.jsxs("div",{className:"import-preview",children:[l.errors.length>0&&s.jsx("ul",{className:"import-errors",children:l.errors.map((E,v)=>s.jsx("li",{children:E},v))}),l.problems.length>0&&s.jsxs("p",{className:"import-ok",children:[l.problems.length,"개 문제를 읽었습니다.",l.errors.length>0&&` (오류 ${l.errors.length}개는 건너뜁니다)`]}),s.jsxs("div",{className:"import-actions",children:[s.jsx("button",{className:"btn-primary",disabled:l.problems.length===0,onClick:q,children:"가져오기"}),s.jsx("button",{className:"btn-cancel",onClick:()=>{f(null),u.current&&(u.current.value="")},children:"취소"})]})]})]}),s.jsxs("div",{className:"yaml-section",children:[s.jsx("h3",{children:"YAML 내보내기"}),s.jsxs("p",{className:"yaml-desc",children:["현재 ",r.length,"개 문제를 YAML 파일로 다운로드합니다."]}),s.jsx("button",{className:"btn-export",disabled:r.length===0,onClick:X,children:"problems.yaml 다운로드"})]}),s.jsxs("div",{className:"yaml-section yaml-schema",children:[s.jsx("h3",{children:"YAML 포맷 예시"}),s.jsx("pre",{className:"yaml-example",children:J4})]})]})}const J4=`# 5지선다
+${r.explanation??""}`.trim(),correct:i?!u.correct:!!u.correct}))}function L6(r){return r.options.every(i=>/^[ㄱ-ㅎ,\s]+$/.test(i.text.trim()))}function lf(r){return r.type==="choice"&&!L6(r)&&r.reference.includes("민법")&&/않은|아닌|틀린|잘못된|옳지|옳은/.test(r.question)}function K6({problems:r,oxByParent:i,oxParentIds:u,isMinjub:l,shuffle:s,progress:m,onRecord:y,onExit:d,onRetryWrong:q}){const X=l?r.filter(k=>i.has(k.id)||lf(k)).length:0,[E,g]=$.useState(X===0),[T,M]=$.useState(!1),R=$.useMemo(()=>{if(!E)return[];const k=[];for(const J of r){const rn=T?i.get(J.id)??(lf(J)?H6(J):void 0):void 0;rn?k.push(...rn.map(hn=>({problem:hn,sourceId:J.id,recordId:J.id}))):k.push({problem:J,sourceId:J.id,recordId:u.get(J.id)??J.id})}return s?k.sort(()=>Math.random()-.5):k},[E,T,r,i,u,s]),[U,W]=$.useState(0),[en,G]=$.useState(null),[tn,un]=$.useState(!1),[on,K]=$.useState(null),[Q,B]=$.useState(),[gn,ye]=$.useState(!1),[vn,zn]=$.useState(0),[oe,ae]=$.useState([]),[Pn,C]=$.useState(!1),H=$.useRef(null);$.useEffect(()=>{var k;window.scrollTo(0,0),(k=H.current)==null||k.focus({preventScroll:!0})},[U,tn,Pn,E]);const Z=R[U],xn=R.length;if(!E)return f.jsxs("div",{className:"qz qz-panel",ref:H,tabIndex:-1,children:[f.jsx("h1",{children:"어떻게 풀까요?"}),f.jsxs("label",{className:"qz-check",children:[f.jsx("input",{type:"checkbox",checked:T,onChange:k=>M(k.target.checked)}),f.jsxs("span",{children:[f.jsx("strong",{children:"보기를 하나씩 O/X로 풀기"}),f.jsxs("small",{children:[X,"문제의 보기를 각각 O/X 문제로 바꿉니다"]})]})]}),f.jsx("button",{type:"button",className:"qz-btn primary",onClick:()=>g(!0),children:"시작하기"}),f.jsx("button",{type:"button",className:"qz-btn",onClick:d,children:"취소"})]});function qn(k,J){const rn=Z.recordId!==Z.problem.id;y(Z.problem.id,Z.recordId,qf(k,J,Wr(),rn))}function h(k){if(G(k),un(!0),on!==null)return;const J=a0(Z.problem,k),rn=m[Z.recordId];K(J),B(rn),qn(rn,J),J?zn(vn+1):ae([...oe,Z])}function j(){ae(oe.filter(k=>k!==Z)),K(!0),ye(!0),zn(vn+1),qn(Q,!0)}function L(){G(null),un(!1),ye(!1)}function Y(){if(U+1>=xn){C(!0);return}L(),K(null),W(U+1)}if(Pn){const k=new Set(oe.map(rn=>rn.sourceId)),J=r.filter(rn=>k.has(rn.id));return f.jsxs("div",{className:"qz qz-panel",ref:H,tabIndex:-1,children:[f.jsxs("h1",{children:[xn,"문제 중 ",vn,"문제 맞혔어요"]}),f.jsxs("p",{className:"qz-score",children:[Math.round(vn/xn*100),"점"]}),oe.length>0&&f.jsx("p",{children:"틀린 문제는 내일 오답 복습에 다시 나와요."}),J.length>0&&f.jsxs("button",{type:"button",className:"qz-btn primary",onClick:()=>q(J),children:["틀린 ",J.length,"문제 다시 풀기"]}),f.jsx("button",{type:"button",className:"qz-btn",onClick:d,children:"돌아가기"})]})}return f.jsxs("div",{className:"qz",ref:H,tabIndex:-1,children:[f.jsxs("header",{className:"qz-top",children:[f.jsxs("div",{children:[f.jsx("button",{type:"button",className:"qz-link",onClick:d,children:"그만하기"}),f.jsxs("span",{children:[U+1," / ",xn]})]}),f.jsx("div",{className:"qz-bar",children:f.jsx("span",{style:{width:`${(U+1)/xn*100}%`}})})]}),f.jsx(B6,{problem:Z.problem,oxNotes:i.get(Z.problem.id)??[],answer:en,revealed:tn,accepted:gn,canAccept:on===!1,isLast:U+1>=xn,onAnswer:G,onSubmit:h,onAccept:j,onRetry:L,onNext:Y},Z.problem.id)]})}const Y6=2,k6=10;function G6({problems:r,progress:i,today:u,onStart:l}){const s=gi(r,i,u),y=r.filter(g=>pi(i[g.id])).map(g=>sf(u,i[g.id].due)),d=[{label:"내일",count:y.filter(g=>g===1).length},{label:"2~3일 뒤",count:y.filter(g=>g===2||g===3).length},{label:"4일 뒤부터",count:y.filter(g=>g>3).length},{label:"다 외움",count:r.filter(g=>l3(i[g.id])).length,done:!0}],q=Math.max(1,...d.map(g=>g.count)),X=r.filter(g=>pi(i[g.id])&&i[g.id].wrongCount>=Y6).sort((g,T)=>i[T.id].wrongCount-i[g.id].wrongCount).slice(0,k6),E=d.every(g=>g.count===0)&&s.length===0;return f.jsxs("div",{className:"page",children:[f.jsxs("header",{className:"hero",children:[f.jsx("h1",{children:s.length>0?`오늘 복습할 문제 ${s.length}개`:E?"아직 틀린 문제가 없어요":"오늘 복습은 끝났어요"}),f.jsx("p",{children:E?"문제를 풀다 틀리면 여기에 모여요.":"맞히면 3일, 7일 뒤에 다시 나오고, 틀리면 내일 다시 나와요."}),s.length>0&&f.jsx("button",{type:"button",className:"big-btn light",onClick:()=>l(s),children:"복습 시작하기"})]}),!E&&f.jsxs("main",{className:"page-body",children:[f.jsx("h2",{children:"다음에 나올 때"}),f.jsx("dl",{className:"bars",children:d.map(g=>f.jsxs("div",{children:[f.jsx("dt",{children:g.label}),f.jsxs("dd",{children:[f.jsx("span",{className:"bar",children:f.jsx("span",{className:g.done?"done":"",style:{width:`${g.count/q*100}%`}})}),f.jsx("b",{children:g.count})]})]},g.label))}),X.length>0&&f.jsxs(f.Fragment,{children:[f.jsx("h2",{children:"자주 틀리는 문제"}),f.jsx("ul",{className:"frequent",children:X.map(g=>f.jsx("li",{children:f.jsxs("button",{type:"button",onClick:()=>l([g]),children:[f.jsxs("span",{children:[f.jsx("strong",{children:g.question.trim().split(`
+`)[0]}),f.jsxs("small",{children:[He(g.reference).subject," ",yf(g)]})]}),f.jsxs("b",{children:[i[g.id].wrongCount,"번 틀림"]})]})},g.id))})]})]})]})}const or=50,uf=10,ui=250,xf=10;function Q6({scores:r}){const i=r.map(u=>`${u.short} ${u.score===null?"점수 없음":`${u.score}점`}`).join(", ");return f.jsxs("svg",{className:"skyline",viewBox:"0 12 390 290",role:"img","aria-label":`과목별 예상 점수. ${i}. 과락 ${ut}점, 평균 ${De}점`,children:[f.jsx("defs",{children:[["off","#0d5358"],["on","#ffe27a"]].map(([u,l])=>f.jsx("pattern",{id:`win-${u}`,width:"12.5",height:xf,patternUnits:"userSpaceOnUse",children:f.jsx("rect",{x:"3",y:"2.5",width:"6.5",height:"5.5",fill:l})},u))}),r.map((u,l)=>{const s=14+l*(or+uf)+(u.exam===2?uf:0),m=Math.round((u.score??0)/5)*xf;return f.jsxs("g",{transform:`translate(${s} ${ui-200})`,children:[f.jsx("rect",{x:"16",y:"-8",width:"18",height:"8",fill:"#2f8084"}),f.jsx("rect",{width:or,height:"200",fill:"#25757a"}),f.jsx("rect",{x:or-6,width:"6",height:"200",fill:"#1b6266"}),f.jsx("rect",{width:or,height:"200",fill:"url(#win-off)"}),f.jsx("rect",{y:200-m,width:or,height:m,fill:"url(#win-on)"}),f.jsx("text",{className:"score",x:or/2,y:"-14",style:u.score!==null&&u.score<ut?{fill:"#ffb39e"}:void 0,children:u.score??"–"}),f.jsx("text",{className:"name",x:or/2,y:"220",children:u.short})]},u.name)}),f.jsx("rect",{y:ui,width:"390",height:"2",fill:"#2f8084"}),[[De,"평균"],[ut,"과락"]].map(([u,l])=>f.jsxs("g",{transform:`translate(0 ${ui-u*2})`,children:[f.jsx("path",{d:"M0 0H390",stroke:"#fff",strokeWidth:"1.5",strokeDasharray:"5 4"}),f.jsx("rect",{x:"330",y:"-11",width:"60",height:"22",fill:"#fff"}),f.jsxs("text",{className:"line",x:"360",y:"5",children:[l," ",u]})]},u)),f.jsx("text",{className:"exam",x:"99",y:"291",children:"1차 시험"}),f.jsx("text",{className:"exam",x:"259",y:"291",children:"2차 시험"})]})}const V6={1:"2027-06-26",2:"2027-09-18"};function Z6(r,i){const u=i.filter(y=>y.exam===r),l=u.filter(y=>y.score===null);if(l.length>0)return{title:`${r}차 예상 점수를 알아볼까요?`,detail:`${l.map(y=>`${y.short} ${df-y.answered}문제`).join(", ")}만 더 풀면 나와요`};const s=u.filter(y=>y.score<ut);if(s.length>0)return{title:`${s.map(y=>y.short).join(", ")} 과락을 먼저 막아야 해요`,detail:`한 과목이라도 ${ut}점이 안 되면 불합격이에요`};const m=u.reduce((y,d)=>y+d.score,0)/u.length;return m<De?{title:`${r}차 합격선까지 평균 ${Math.ceil(De-m)}점 모자라요`,detail:`지금 예상 평균은 ${Math.floor(m)}점이에요`}:{title:`${r}차 합격선 ${De}점을 넘었어요`,detail:r===1?`지금 예상 평균은 ${Math.floor(m)}점이에요`:"2차는 상대평가라 더 높을수록 안전해요"}}function F6(r){const[,i,u]=r.split("-").map(Number);return`${i}월 ${u}일`}function J6({problems:r,progress:i,plan:u,settings:l,today:s,onSettingsChange:m,onStart:y,onMore:d}){const[q,X]=$.useState(!1),E=Of(r,i),{title:g,detail:T}=Z6(l.exam,E),M=l.date??V6[l.exam],R=sf(s,M),U=new Set(r.map(G=>G.id)),W=new Set(u.done),en=h3(u,r);return f.jsxs("div",{className:"page",children:[f.jsxs("header",{className:"hero",children:[f.jsxs("div",{className:"hero-top",children:[f.jsxs("strong",{children:[l.exam,"차 시험",R>0?` D-${R}`:R===0?" 오늘":""]}),f.jsx("button",{type:"button",className:"text-btn","aria-expanded":q,onClick:()=>X(!q),children:q?"닫기":R<0?"시험일 정하기":`${l.date?"시험일":"예상일"} ${F6(M)} 바꾸기`})]}),q&&f.jsxs("div",{className:"exam-form",children:[f.jsx("label",{htmlFor:"exam",children:"준비하는 시험"}),f.jsxs("select",{id:"exam",value:l.exam,onChange:G=>m({exam:Number(G.target.value),date:null}),children:[f.jsx("option",{value:1,children:"1차 시험"}),f.jsx("option",{value:2,children:"2차 시험"})]}),f.jsx("label",{htmlFor:"exam-date",children:"시험일"}),f.jsx("input",{id:"exam-date",type:"date",value:M,min:s,onChange:G=>m({...l,date:G.target.value||null})})]}),f.jsx("h1",{children:g}),f.jsx("p",{children:T}),f.jsx(Q6,{scores:E})]}),f.jsxs("main",{className:"page-body",children:[f.jsx("h2",{children:en.length>0?`오늘 할 공부, 약 ${q3(en)}분`:"오늘 공부를 모두 마쳤어요"}),f.jsx("ul",{className:"tasks",children:u.tasks.map((G,tn)=>{const un=G.ids.filter(K=>U.has(K)),on=un.filter(K=>W.has(K)).length;return f.jsxs("li",{children:[f.jsxs("span",{children:[f.jsx("strong",{children:G.title}),f.jsx("small",{children:G.description})]}),f.jsx("b",{children:on===0?`${un.length}문제`:on===un.length?"완료":`${on}/${un.length}`})]},tn)})}),en.length>0?f.jsx("button",{type:"button",className:"big-btn",onClick:()=>y(en),children:u.done.length>0?"이어서 풀기":"시작하기"}):f.jsx("button",{type:"button",className:"big-btn",onClick:d,children:"더 풀기"})]})]})}function W6({problems:r,onImport:i}){const u=$.useRef(null),[l,s]=$.useState(null),[m,y]=$.useState("merge");function d(E){var M;const g=(M=E.target.files)==null?void 0:M[0];if(!g)return;const T=new FileReader;T.onload=R=>{var W;const U=(W=R.target)==null?void 0:W.result;s(p1(U))},T.readAsText(g,"utf-8")}function q(){!l||l.problems.length===0||(i(l.problems,m),s(null),u.current&&(u.current.value=""))}function X(){const E=o6(r),g=new Blob([E],{type:"text/yaml;charset=utf-8"}),T=URL.createObjectURL(g),M=document.createElement("a");M.href=T,M.download="problems.yaml",M.click(),URL.revokeObjectURL(T)}return f.jsxs("div",{className:"yaml-panel",children:[f.jsxs("div",{className:"yaml-section",children:[f.jsx("h3",{children:"YAML 가져오기"}),f.jsxs("div",{className:"import-row",children:[f.jsx("input",{ref:u,type:"file",accept:".yaml,.yml",onChange:d,className:"file-input"}),f.jsxs("label",{className:"mode-label",children:[f.jsx("input",{type:"radio",value:"merge",checked:m==="merge",onChange:()=>y("merge")}),"기존 문제에 추가"]}),f.jsxs("label",{className:"mode-label",children:[f.jsx("input",{type:"radio",value:"replace",checked:m==="replace",onChange:()=>y("replace")}),"전체 교체"]})]}),l&&f.jsxs("div",{className:"import-preview",children:[l.errors.length>0&&f.jsx("ul",{className:"import-errors",children:l.errors.map((E,g)=>f.jsx("li",{children:E},g))}),l.problems.length>0&&f.jsxs("p",{className:"import-ok",children:[l.problems.length,"개 문제를 읽었습니다.",l.errors.length>0&&` (오류 ${l.errors.length}개는 건너뜁니다)`]}),f.jsxs("div",{className:"import-actions",children:[f.jsx("button",{className:"btn-primary",disabled:l.problems.length===0,onClick:q,children:"가져오기"}),f.jsx("button",{className:"btn-cancel",onClick:()=>{s(null),u.current&&(u.current.value="")},children:"취소"})]})]})]}),f.jsxs("div",{className:"yaml-section",children:[f.jsx("h3",{children:"YAML 내보내기"}),f.jsxs("p",{className:"yaml-desc",children:["현재 ",r.length,"개 문제를 YAML 파일로 다운로드합니다."]}),f.jsx("button",{className:"btn-export",disabled:r.length===0,onClick:X,children:"problems.yaml 다운로드"})]}),f.jsxs("div",{className:"yaml-section yaml-schema",children:[f.jsx("h3",{children:"YAML 포맷 예시"}),f.jsx("pre",{className:"yaml-example",children:$6})]})]})}const $6=`# 5지선다
 - year: "2023"
   no: "1"
   type: choice
@@ -25777,4 +29747,4 @@ ${r.explanation??""}`.trim(),correct:i?!u.correct:!!u.correct}))}function B4(r){
   question: 의무관리대상 공동주택의 안전점검 주기는?
   reference: 공동주택관리법 제33조
   explanation: 2년마다 안전점검을 실시합니다.
-  answer: 2년`;function $4(){const[r,i]=W.useState(a4),[u,l]=W.useState(()=>i4(r)),[f,h]=W.useState(f4),[y,d]=W.useState(()=>$r()),[q,X]=W.useState(()=>{const m=u4();return(m==null?void 0:m.date)===y&&m.exam===f.exam?m:ba(r,u,y,f.exam)}),[E,v]=W.useState("today"),[T,C]=W.useState(null),[D,B]=W.useState(p4),[$,en]=W.useState(!1),[Q,tn]=W.useState(h4),[un,on]=W.useState(null),[Y,V]=W.useState(null);W.useEffect(()=>l4(u),[u]),W.useEffect(()=>x4(q),[q]),W.useEffect(()=>s4(f),[f]),W.useEffect(()=>y4(D),[D]),W.useEffect(()=>m4(Q),[Q]),W.useEffect(()=>{const m=()=>d($r());return document.addEventListener("visibilitychange",m),()=>document.removeEventListener("visibilitychange",m)},[]),q.date!==y&&!Y&&X(ba(r,u,y,f.exam));const U=W.useMemo(()=>hs(r),[r]),vn=W.useMemo(()=>c3(r,U),[r,U]),ye=W.useMemo(()=>new Set(Object.keys(u).filter(m=>pi(u[m]))),[u]);function gn(m){v(m),on(null),window.scrollTo(0,0)}function zn(m,N={}){V({problems:m,isMinjub:N.isMinjub??!1,shuffle:N.shuffle??!1,round:((Y==null?void 0:Y.round)??0)+1})}function oe(m,N,L){l(K=>({...K,[N]:L})),X(K=>K.done.includes(m)||!K.tasks.some(G=>G.ids.includes(m))?K:{...K,done:[...K.done,m]})}function ae(m,N){D&&!confirm("풀던 모의고사가 있어요. 지우고 새로 시작할까요?")||(B({id:Date.now(),year:m,exam:N,part:0,started:!1,index:0,answers:{},remaining:Pr[N][0].minutes*60}),en(!0))}function Pn(m){const N=Pr[m.exam];if(m.part+1<N.length){const mn=m.part+1;B({...m,part:mn,started:!1,index:0,remaining:N[mn].minutes*60});return}const L=$r(),K=N.flatMap((mn,Tn)=>Gf(r,m,Tn)),G={...u};for(const mn of K)G[mn.id]=qs(G[mn.id],a0(mn,m.answers[mn.id]??null),L);l(G);const J=new Set(K.filter(mn=>Wr(m.answers[mn.id])).map(mn=>mn.id));X(mn=>({...mn,done:[...new Set([...mn.done,...mn.tasks.flatMap(Tn=>Tn.ids).filter(Tn=>J.has(Tn))])]}));const rn={id:m.id,year:m.year,exam:m.exam,date:L,answers:m.answers};tn([rn,...Q]),B(null),en(!1),gn("mock"),on(rn)}function M(m){m.exam!==f.exam&&X(ba(r,u,y,m.exam)),h(m)}function H(m){i(m),g1(m)}function F(m){H(E==="edit"?r.map(N=>N.id===m.id?m:N):[...r,m]),C(null),gn("list")}function xn(m){confirm("이 문제를 삭제하시겠습니까?")&&H(r.filter(N=>N.id!==m))}if(Y)return s.jsx(H4,{problems:Y.problems,shuffle:Y.shuffle,oxByParent:vn,oxParentIds:U,isMinjub:Y.isMinjub,progress:u,onRecord:oe,onExit:()=>{V(null),window.scrollTo(0,0)},onRetryWrong:m=>zn(m)},Y.round);if(D&&$)return s.jsx(N4,{session:D,problems:Gf(r,D,D.part),onChange:m=>B(N=>N&&m(N)),onSubmitPart:()=>Pn(D),onExit:()=>{en(!1),gn("mock")}});const qn=E==="add"||E==="edit"||E==="yaml"?"list":E;return s.jsxs(s.Fragment,{children:[E==="today"&&s.jsx(F4,{problems:r,progress:u,plan:q,settings:f,today:y,onSettingsChange:M,onStart:m=>zn(m),onMore:()=>X(ba(r,u,y,f.exam))}),E==="review"&&s.jsx(K4,{problems:r,progress:u,today:y,onStart:m=>zn(m)}),E==="mock"&&(un?s.jsx(X4,{problems:r,result:un,onStart:m=>zn(m),onBack:()=>gn("mock")}):s.jsx(O4,{problems:r,exam:f.exam,session:D,results:Q,onStart:ae,onResume:()=>en(!0),onOpenResult:m=>{on(m),window.scrollTo(0,0)}})),qn==="list"&&s.jsxs("div",{className:"app",children:[s.jsxs("header",{className:"app-header",children:[s.jsx("h1",{children:"문제"}),s.jsx("nav",{children:E==="list"?s.jsxs(s.Fragment,{children:[s.jsx("button",{onClick:()=>{C(null),gn("add")},children:"문제 추가"}),s.jsx("button",{onClick:()=>gn("yaml"),children:"가져오기·내보내기"})]}):s.jsx("button",{onClick:()=>{C(null),gn("list")},children:"목록으로"})})]}),s.jsxs("main",{className:"app-main",children:[E==="list"&&s.jsx(M4,{problems:r,wrongIds:ye,onEdit:m=>{C(m),gn("edit")},onDelete:xn,onQuiz:(m,N)=>zn(m,{isMinjub:N,shuffle:!0})}),(E==="add"||E==="edit")&&s.jsx(w4,{initial:T,onSubmit:F,onCancel:()=>{C(null),gn("list")}}),E==="yaml"&&s.jsx(k4,{problems:r,onImport:(m,N)=>{H(N==="replace"?m:[...r,...m]),gn("list")}})]})]}),s.jsx(d4,{current:qn,dueCount:vi(r,u,y).length,onSelect:gn})]})}r3.createRoot(document.getElementById("root")).render(s.jsx(W.StrictMode,{children:s.jsx($4,{})}));
+  answer: 2년`;function I6(){const[r,i]=$.useState(i6),[u,l]=$.useState(()=>u6(r)),[s,m]=$.useState(p6),[y,d]=$.useState(()=>Wr()),[q,X]=$.useState(()=>{const h=s6();return(h==null?void 0:h.date)===y&&h.exam===s.exam?h:ba(r,u,y,s.exam)}),[E,g]=$.useState("today"),[T,M]=$.useState(null),[R,U]=$.useState(m6),[W,en]=$.useState(!1),[G,tn]=$.useState(q6),[un,on]=$.useState(null),[K,Q]=$.useState(null);$.useEffect(()=>x6(u),[u]),$.useEffect(()=>f6(q),[q]),$.useEffect(()=>y6(s),[s]),$.useEffect(()=>h6(R),[R]),$.useEffect(()=>d6(G),[G]),$.useEffect(()=>{const h=()=>d(Wr());return document.addEventListener("visibilitychange",h),()=>document.removeEventListener("visibilitychange",h)},[]),q.date!==y&&!K&&X(ba(r,u,y,s.exam));const B=$.useMemo(()=>mf(r),[r]),gn=$.useMemo(()=>c3(r,B),[r,B]),ye=$.useMemo(()=>new Set(Object.keys(u).filter(h=>pi(u[h]))),[u]);function vn(h){g(h),on(null),window.scrollTo(0,0)}function zn(h,j={}){Q({problems:h,isMinjub:j.isMinjub??!1,shuffle:j.shuffle??!1,round:((K==null?void 0:K.round)??0)+1})}function oe(h,j,L){l(Y=>({...Y,[j]:L})),X(Y=>Y.done.includes(h)||!Y.tasks.some(k=>k.ids.includes(h))?Y:{...Y,done:[...Y.done,h]})}function ae(h,j){R&&!confirm("풀던 모의고사가 있어요. 지우고 새로 시작할까요?")||(U({id:Date.now(),year:h,exam:j,part:0,started:!1,index:0,answers:{},remaining:Pr[j][0].minutes*60}),en(!0))}function Pn(h){const j=Pr[h.exam];if(h.part+1<j.length){const hn=h.part+1;U({...h,part:hn,started:!1,index:0,remaining:j[hn].minutes*60});return}const L=Wr(),Y=j.flatMap((hn,Tn)=>Ys(r,h,Tn)),k={...u};for(const hn of Y)k[hn.id]=qf(k[hn.id],a0(hn,h.answers[hn.id]??null),L);l(k);const J=new Set(Y.filter(hn=>$r(h.answers[hn.id])).map(hn=>hn.id));X(hn=>({...hn,done:[...new Set([...hn.done,...hn.tasks.flatMap(Tn=>Tn.ids).filter(Tn=>J.has(Tn))])]}));const rn={id:h.id,year:h.year,exam:h.exam,date:L,answers:h.answers};tn([rn,...G]),U(null),en(!1),vn("mock"),on(rn)}function C(h){h.exam!==s.exam&&X(ba(r,u,y,h.exam)),m(h)}function H(h){i(h),v1(h)}function Z(h){H(E==="edit"?r.map(j=>j.id===h.id?h:j):[...r,h]),M(null),vn("list")}function xn(h){confirm("이 문제를 삭제하시겠습니까?")&&H(r.filter(j=>j.id!==h))}if(K)return f.jsx(K6,{problems:K.problems,shuffle:K.shuffle,oxByParent:gn,oxParentIds:B,isMinjub:K.isMinjub,progress:u,onRecord:oe,onExit:()=>{Q(null),window.scrollTo(0,0)},onRetryWrong:h=>zn(h)},K.round);if(R&&W)return f.jsx(C6,{session:R,problems:Ys(r,R,R.part),onChange:h=>U(j=>j&&h(j)),onSubmitPart:()=>Pn(R),onExit:()=>{en(!1),vn("mock")}});const qn=E==="add"||E==="edit"||E==="yaml"?"list":E;return f.jsxs(f.Fragment,{children:[E==="today"&&f.jsx(J6,{problems:r,progress:u,plan:q,settings:s,today:y,onSettingsChange:C,onStart:h=>zn(h),onMore:()=>X(ba(r,u,y,s.exam))}),E==="review"&&f.jsx(G6,{problems:r,progress:u,today:y,onStart:h=>zn(h)}),E==="mock"&&(un?f.jsx(v6,{problems:r,result:un,onStart:h=>zn(h),onBack:()=>vn("mock")}):f.jsx(g6,{problems:r,exam:s.exam,session:R,results:G,onStart:ae,onResume:()=>en(!0),onOpenResult:h=>{on(h),window.scrollTo(0,0)}})),qn==="list"&&f.jsxs("div",{className:"app",children:[f.jsxs("header",{className:"app-header",children:[f.jsx("h1",{children:"문제"}),f.jsx("nav",{children:E==="list"?f.jsxs(f.Fragment,{children:[f.jsx("button",{onClick:()=>{M(null),vn("add")},children:"문제 추가"}),f.jsx("button",{onClick:()=>vn("yaml"),children:"가져오기·내보내기"})]}):f.jsx("button",{onClick:()=>{M(null),vn("list")},children:"목록으로"})})]}),f.jsxs("main",{className:"app-main",children:[E==="list"&&f.jsx(w6,{problems:r,wrongIds:ye,onEdit:h=>{M(h),vn("edit")},onDelete:xn,onQuiz:(h,j)=>zn(h,{isMinjub:j,shuffle:!0})}),(E==="add"||E==="edit")&&f.jsx(R6,{initial:T,onSubmit:Z,onCancel:()=>{M(null),vn("list")}}),E==="yaml"&&f.jsx(W6,{problems:r,onImport:(h,j)=>{H(j==="replace"?h:[...r,...h]),vn("list")}})]})]}),f.jsx(X6,{current:qn,dueCount:gi(r,u,y).length,onSelect:vn})]})}r3.createRoot(document.getElementById("root")).render(f.jsx($.StrictMode,{children:f.jsx(I6,{})}));
