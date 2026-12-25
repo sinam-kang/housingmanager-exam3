@@ -21421,6 +21421,7 @@ Error generating stack: `+o.message+`
   correct: false
   explanation: |
     압송뿜칠기계로 바르는 두께가 20 mm를 넘으면 초벌, 재벌, 정벌 3회로 나누어 뿜칠바름을 한다.
+    초벌, 정벌 2회로 하는 것은 두께가 20 mm 이하일 때다. 이때는 재벌을 생략한다.
     (2025년 제28회 50번 2번 선지 - 오답)
 
 - year: "시설OX25"
